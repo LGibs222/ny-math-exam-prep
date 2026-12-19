@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CST Mathematics (222) Night-Before Study Guide</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --ink:#161210; --muted:#5b534c; --line:#d9cfbf; --paper:#fffdf7; --green:#1f6b3a; --red:#a8302a; --gold:#b8862b; --wash:#f6efe0; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: #efe7d6; color: var(--ink); font: 15px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; background: var(--paper); padding: 28px 32px 36px; }
+  header { border-bottom: 4px solid var(--ink); padding-bottom: 14px; margin-bottom: 18px; }
+  .brand { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--green); }
+  h1 { font-size: 27px; line-height: 1.15; margin: 6px 0 4px; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 0; font-size: 14px; }
+  h2 { font-size: 16px; margin: 22px 0 8px; padding: 5px 10px; background: var(--ink); color: #fff; border-left: 6px solid var(--gold); letter-spacing: .02em; break-after: avoid; }
+  h3 { font-size: 13px; margin: 0 0 5px; text-transform: uppercase; letter-spacing: .08em; color: var(--green); }
+  p { margin: 0 0 8px; }
+  ul { margin: 0; padding-left: 18px; }
+  li { margin: 0 0 3px; }
+  b { font-weight: 700; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 4px 0 8px; }
+  th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); border-bottom: 2px solid var(--ink); }
+  td.n { white-space: nowrap; font-weight: 700; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 8px; }
+  .fact { background: var(--wash); border-top: 3px solid var(--gold); padding: 8px 10px; }
+  .fact .k { font-size: 10.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+  .fact .v { font-size: 17px; font-weight: 800; line-height: 1.2; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .card { border: 1px solid var(--line); border-top: 3px solid var(--green); padding: 9px 12px 10px; background: #fff; break-inside: avoid; }
+  .card li { font-size: 13.5px; }
+  .m { font-family: "Cambria Math", Cambria, Georgia, serif; white-space: nowrap; }
+  .traps { counter-reset: t; list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+  .traps li { counter-increment: t; position: relative; padding: 5px 0 5px 30px; border-bottom: 1px solid var(--line); font-size: 13.5px; break-inside: avoid; }
+  .traps li::before { content: counter(t); position: absolute; left: 0; top: 5px; width: 22px; height: 22px; border-radius: 50%; background: var(--red); color: #fff; font-size: 12px; font-weight: 700; text-align: center; line-height: 22px; }
+  .fix { color: var(--green); font-weight: 600; }
+  .frame { border: 1px solid var(--line); border-left: 6px solid var(--red); background: #fff; padding: 10px 14px; break-inside: avoid; }
+  .frame p { margin-bottom: 6px; font-size: 13.5px; }
+  .frame .lab { font-weight: 800; color: var(--red); }
+  .note { font-size: 12.5px; color: var(--muted); }
+  footer { margin-top: 22px; padding-top: 10px; border-top: 2px solid var(--ink); font-size: 11px; color: var(--muted); }
+  .printbtn { float: right; font: inherit; font-size: 13px; font-weight: 700; padding: 7px 14px; border: 2px solid var(--ink); background: #fff; border-radius: 99px; cursor: pointer; }
+  @media (max-width: 640px) {
+    main { padding: 18px 16px 28px; }
+    .facts { grid-template-columns: 1fr 1fr; }
+    .grid, .traps { grid-template-columns: 1fr; }
+    h1 { font-size: 22px; }
+  }
+  @page { size: letter; margin: 0.4in 0.45in; }
+  @media print {
+    body { background: #fff; font-size: 11.5px; line-height: 1.38; }
+    main { max-width: none; padding: 0; }
+    .printbtn { display: none; }
+    header { padding-bottom: 8px; margin-bottom: 8px; }
+    h1 { font-size: 22px; margin: 3px 0 2px; }
+    .sub { font-size: 11.5px; }
+    h2 { font-size: 13.5px; margin: 10px 0 6px; padding: 3px 9px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    h3 { font-size: 11px; margin-bottom: 3px; }
+    .fact { padding: 5px 9px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .fact .v { font-size: 14px; }
+    .traps li::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card { padding: 6px 10px 7px; }
+    .card li, .traps li, .frame p { font-size: 11px; }
+    li { margin-bottom: 1.5px; }
+    .grid { gap: 7px; }
+    .traps { gap: 2px 14px; }
+    .traps li { padding-top: 3px; padding-bottom: 3px; }
+    table { font-size: 11.5px; margin-bottom: 4px; }
+    th, td { padding: 3px 8px; }
+    p { margin-bottom: 5px; }
+    footer { margin-top: 10px; padding-top: 6px; font-size: 9.5px; }
+  }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <button class="printbtn" onclick="window.print()">Print or save as PDF</button>
+  <div class="brand">OneLove Exam Prep</div>
+  <h1>CST Mathematics (222): Night-Before Study Guide</h1>
+  <p class="sub">NYSTCE Multi-Subject: Teachers of Childhood (Grade 1 to Grade 6), Part Two. Read this once tonight and once in the morning.</p>
+</header>
+
+<h2>1. The test in one minute</h2>
+<div class="facts">
+  <div class="fact"><div class="k">Format</div><div class="v">40 questions + 1 written task</div></div>
+  <div class="fact"><div class="k">Time</div><div class="v">2 hours 15 minutes</div></div>
+  <div class="fact"><div class="k">Scoring</div><div class="v">Questions 80%, written 20%</div></div>
+  <div class="fact"><div class="k">Passing score</div><div class="v">520</div></div>
+</div>
+<ul>
+  <li>An <b>on-screen four-function calculator</b> is provided. It adds, subtracts, multiplies, and divides. It does not do order of operations, exponents, or fractions for you.</li>
+  <li>Every question counts the same. <b>Answer every question</b>; never leave one blank.</li>
+  <li>The test is designed for about <b>75 minutes on the 40 questions</b> and <b>60 minutes on the written task</b>.</li>
+</ul>
+
+<h2>2. Where the points are</h2>
+<table>
+  <tr><th>Area</th><th>Questions</th><th>Share of score</th><th>What it covers</th></tr>
+  <tr><td>Algebra, measurement, geometry, data</td><td class="n">about 17</td><td class="n">35%</td><td>Equations, functions, area and volume, Pythagorean theorem, statistics, probability</td></tr>
+  <tr><td>Ratios, proportions, number systems</td><td class="n">about 15</td><td class="n">30%</td><td>Unit rates, percent, slope, exponents, roots, rational and irrational numbers</td></tr>
+  <tr><td>Written task</td><td class="n">1</td><td class="n">20%</td><td>Analyze a student's work and plan instruction</td></tr>
+  <tr><td>Teaching mathematics</td><td class="n">about 5</td><td class="n">10%</td><td>Misconceptions, models, instructional choices</td></tr>
+  <tr><td>Number and operations</td><td class="n">about 3</td><td class="n">5%</td><td>Place value, properties, order of operations, factors</td></tr>
+</table>
+<p class="note">If time is short tonight, spend it on the first three rows. Together they are 85% of the score.</p>
+
+<h2>3. Pacing plan</h2>
+<ul>
+  <li><b>Questions:</b> under 2 minutes each. If one is taking longer, pick your best answer, flag it, and move on.</li>
+  <li><b>Written task:</b> protect at least 45 minutes for it, 60 if you can. It is worth as much as 10 questions.</li>
+  <li><b>On every question:</b> reread what is being asked before you choose (the width or the length? the interest or the balance?), estimate first, then confirm with the calculator.</li>
+  <li><b>Wrong answers are built from common mistakes.</b> Finding your number among the choices does not prove it is right.</li>
+</ul>
+
+<h2>4. Must-know facts</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Number and operations</h3>
+    <ul>
+      <li>Each place is <b>10 times</b> the place to its right. Compare two digits by dividing their values.</li>
+      <li>Order of operations: parentheses, exponents, then <b>multiply and divide left to right</b>, then <b>add and subtract left to right</b>.</li>
+      <li><b>GCF</b> = largest equal groups with nothing left over. <b>LCM</b> = when two repeating cycles line up again.</li>
+      <li>Distributive property: <span class="m">a(b + c) = ab + ac</span>. It is the reason <span class="m">7 × 98 = 700 − 14</span> works.</li>
+      <li>In word problems, decide what the remainder means (218 students, 45 per bus: 5 buses, not 4).</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Ratios, rates, percent</h3>
+    <ul>
+      <li>Ratio 2:5 means 7 parts in all. Find one part first, then scale.</li>
+      <li>Unit rate = <b>divide</b>. Best buy = lowest price per unit.</li>
+      <li>Proportional: <span class="m">y = kx</span>, a line through the origin. A starting fee makes it <b>not</b> proportional.</li>
+      <li>Percent change = change ÷ <b>original</b>. Percent error = error ÷ <b>actual</b>.</li>
+      <li>Back-to-back percents multiply: 25% off then 8% tax is <span class="m">× 0.75 × 1.08</span>.</li>
+      <li>Original price = sale price ÷ (1 − discount rate).</li>
+      <li>Simple interest: <span class="m">I = Prt</span> (rate as a decimal, time in years).</li>
+      <li>Slope = change in <i>y</i> ÷ change in <i>x</i>.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Rational and real numbers</h3>
+    <ul>
+      <li>Add or subtract fractions: common denominator, combine numerators only.</li>
+      <li>Divide fractions: multiply by the reciprocal of the <b>second</b> fraction.</li>
+      <li>Negatives: farther left is smaller (<span class="m">−0.8 &lt; −0.75</span>). Subtracting is adding the opposite.</li>
+      <li>Exponents: multiply powers, add exponents; divide, subtract; power of a power, multiply.</li>
+      <li><span class="m">a⁰ = 1</span> and <span class="m">a⁻ⁿ = 1/aⁿ</span>, so <span class="m">4⁻² = 1/16</span>.</li>
+      <li>Scientific notation: coefficient at least 1 and less than 10.</li>
+      <li>Perfect squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225.</li>
+      <li>Rational = a ratio of integers (decimal ends or repeats). <span class="m">√2</span>, <span class="m">√12</span>, and π are irrational; 22/7 is rational.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Algebra and functions</h3>
+    <ul>
+      <li>Distribute to <b>every</b> term: <span class="m">3(x − 4) = 3x − 12</span>.</li>
+      <li>Subtracting parentheses changes <b>every</b> sign inside.</li>
+      <li>Fee plus rate (<span class="m">b + rx = total</span>): subtract the fee first, then divide.</li>
+      <li>Inequality: multiply or divide by a negative, <b>flip the symbol</b>.</li>
+      <li>Factor <span class="m">x² + bx + c</span>: two numbers that multiply to <i>c</i> and add to <i>b</i>. Set each factor to zero.</li>
+      <li><span class="m">x² = 25</span> has two solutions, 5 and −5.</li>
+      <li>Function: each input has exactly one output (repeated outputs are fine).</li>
+      <li><span class="m">y = mx + b</span>: <i>m</i> is the rate, <i>b</i> is the starting value.</li>
+      <li>Linear adds the same amount each step. Exponential multiplies by the same factor.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Geometry and measurement</h3>
+    <ul>
+      <li>Rectangle <span class="m">A = lw</span>; triangle <span class="m">A = ½bh</span>; parallelogram <span class="m">A = bh</span>; trapezoid <span class="m">A = ½(b₁ + b₂)h</span>.</li>
+      <li>Circle: <span class="m">C = 2πr</span>, <span class="m">A = πr²</span>. Use the <b>radius</b>, not the diameter.</li>
+      <li>Rectangular prism <span class="m">V = lwh</span>; cube <span class="m">V = s³</span>, <span class="m">SA = 6s²</span>; cylinder <span class="m">V = πr²h</span>.</li>
+      <li>Pythagorean theorem: <span class="m">a² + b² = c²</span>. Triples: 3-4-5, 5-12-13, 8-15-17.</li>
+      <li>Angles: triangle 180°, quadrilateral 360°, complementary 90°, supplementary 180°.</li>
+      <li>Scale factor <i>k</i>: lengths × <i>k</i>, areas × <i>k</i>², volumes × <i>k</i>³.</li>
+      <li>12 in = 1 ft, 3 ft = 1 yd, 5,280 ft = 1 mi, 16 oz = 1 lb, 8 fl oz = 1 c, 4 qt = 1 gal, 1 L = 1,000 cm³.</li>
+      <li>1 square yard = <b>9</b> square feet. Square the factor for area, cube it for volume.</li>
+      <li>Every square is a rectangle and a rhombus. Slides, flips, and turns keep figures congruent; dilations make them similar.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Data and probability</h3>
+    <ul>
+      <li>Mean = sum ÷ count. Median = middle value (average the two middle values when the count is even). Range = max − min.</li>
+      <li>An outlier pulls the <b>mean</b>, not the median.</li>
+      <li>Target mean: multiply the mean by the count to get the total needed.</li>
+      <li>IQR = Q3 − Q1 (the box of a box plot). MAD = average distance from the mean.</li>
+      <li>Probability = favorable ÷ total. <span class="m">P(not A) = 1 − P(A)</span>.</li>
+      <li>Two events both happening: multiply. Without replacement, shrink the second fraction (<span class="m">3/8 × 2/7</span>).</li>
+      <li>Only a <b>random</b> sample supports a conclusion about the whole group.</li>
+      <li>Association is not causation.</li>
+    </ul>
+  </div>
+</div>
+
+<h2>5. Twelve traps that cost the most points</h2>
+<ol class="traps">
+  <li>Doing multiplication before division, or addition before subtraction. <span class="fix">Same rank goes left to right.</span></li>
+  <li>Treating a part-to-part ratio as a fraction of the whole. <span class="fix">Add the parts first.</span></li>
+  <li>Multiplying when a unit rate needs division. <span class="fix">"Per one" means divide.</span></li>
+  <li>Dividing percent change by the new amount. <span class="fix">Divide by the original.</span></li>
+  <li>Adding or subtracting percents that happen one after another. <span class="fix">Multiply them.</span></li>
+  <li>Squaring the diameter in a circle's area. <span class="fix">Halve it first.</span></li>
+  <li>Using a length factor for area or volume. <span class="fix">Square it or cube it.</span></li>
+  <li>Forgetting the ½ in a triangle's area.</li>
+  <li>Not flipping the inequality symbol after dividing by a negative.</li>
+  <li>Reading a negative exponent as a negative number. <span class="fix">It is a reciprocal.</span></li>
+  <li>Taking half of a number instead of its square root (<span class="m">√36 = 6</span>, not 18).</li>
+  <li>Answering with a step along the way: <i>x</i> instead of the larger angle, the commission instead of total pay, the remainder instead of the quotient.</li>
+</ol>
+
+<h2>6. Teaching mathematics: what the right answer usually looks like</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Instructional choices</h3>
+    <ul>
+      <li><b>Concrete, then pictures, then symbols.</b> Move on when students are accurate <b>and</b> can explain. Do not skip the picture stage.</li>
+      <li>Match the tool to the idea: base-ten blocks for place value, fraction bars and area models for fractions, <b>number lines</b> for fractions as numbers, two-color counters for integers.</li>
+      <li>Choose the answer that <b>shows the student why</b> with a model over the one that restates a rule or assigns more practice.</li>
+      <li>Diagrams of the problem's structure (tape diagrams) beat keyword strategies.</li>
+      <li>Understanding and fluency go together. Timed drill comes only after students have efficient strategies.</li>
+      <li>Ask students to explain and to respond to each other's reasoning.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Misconceptions to name on sight</h3>
+    <ul>
+      <li><span class="m">1/4 + 2/4 = 3/8</span>: whole-number thinking applied to fractions.</li>
+      <li>"0.35 is bigger than 0.5": the longer decimal looks larger.</li>
+      <li>"Multiplying always makes a number bigger."</li>
+      <li><span class="m">8 + 4 = __ + 5</span> answered with 12: the equal sign read as "the answer comes next."</li>
+      <li>Subtracting the smaller digit from the larger in every column: a buggy procedure from weak place-value understanding.</li>
+      <li>"Fewer means subtract": a keyword habit in comparison problems.</li>
+      <li>Early addition grows from counting all, to counting on, to derived facts such as making ten, to fluency. Teach the next step.</li>
+    </ul>
+  </div>
+</div>
+
+<h2>7. The written task (20% of the score)</h2>
+<p>You will be given samples of one student's work and asked to analyze the student's thinking and plan instruction. Expect to write about 400 to 600 words. Use four short paragraphs:</p>
+<div class="frame">
+  <p><span class="lab">1. Name it.</span> "The work shows that [student] has a misconception about ___. Specifically, the student ___." Name the underlying idea the student is missing, not only the wrong answers.</p>
+  <p><span class="lab">2. Prove it with evidence.</span> "In Problem 2, the student wrote ___, which shows ___." Cite at least two specific problems or statements. Include what the student <b>does</b> understand ("Problem 1 is correct because ___").</p>
+  <p><span class="lab">3. Teach it.</span> "To address this, the teacher should ___." Give <b>one</b> strategy in enough detail that another teacher could carry it out: the materials, what the student does first, and how it connects to the written math.</p>
+  <p><span class="lab">4. Justify it.</span> "This approach will be effective for this student because ___." Tie the reason to the specific misconception you named.</p>
+</div>
+<ul style="margin-top:8px">
+  <li><b>Time plan:</b> 5 minutes reading the samples, 5 minutes outlining, 40 minutes writing, the rest checking.</li>
+  <li>Answer every part of the prompt. A missing part costs more than a weak part.</li>
+  <li>Check the math in your own response. An arithmetic error in your explanation lowers the score.</li>
+  <li>Plain, correct sentences are enough. No introduction or conclusion paragraph is needed.</li>
+</ul>
+
+<h2>8. Tonight and tomorrow morning</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Tonight (about 75 minutes, then stop)</h3>
+    <ul>
+      <li><b>20 minutes:</b> read sections 4 and 5 of this guide out loud.</li>
+      <li><b>30 minutes:</b> two short practice quizzes, one in ratios and percent, one in algebra or geometry. Read the explanation for every miss.</li>
+      <li><b>15 minutes:</b> outline one written response with the four-paragraph frame. Outline only.</li>
+      <li><b>10 minutes:</b> reread the twelve traps. Then put it away and sleep.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Tomorrow morning</h3>
+    <ul>
+      <li>Check your admission ticket for the required identification, the address, and the arrival time. Plan to be early.</li>
+      <li>Eat something and bring water for before the test.</li>
+      <li>Reread sections 3 and 5 only. No new material.</li>
+      <li>At the start, note the time you will switch to the written task and hold to it.</li>
+      <li>If a question rattles you, flag it and move on. One question is 2% of the score.</li>
+    </ul>
+  </div>
+</div>
+
+<footer>
+  Test facts are from the official NYSTCE assessment design and framework for Multi-Subject: Teachers of Childhood (Grade 1 to Grade 6), Part Two: Mathematics (222), and the official test page at nystce.nesinc.com. OneLove Behavior Analysts, PLLC is not affiliated with, endorsed by, or sponsored by the New York State Education Department or the Evaluation Systems group of Pearson. NYSTCE and CST are registered marks of their respective owners. This guide is for educational purposes and does not guarantee a passing score.
+</footer>
+</main>
+</body>
+</html>
