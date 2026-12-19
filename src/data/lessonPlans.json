@@ -1,0 +1,420 @@
+{
+ "Number Sense & Operations": [
+  {
+   "lead": "Each place is worth 10 times the place to its right, and digit comparisons divide the actual values.",
+   "beats": [
+    [
+     "Each place is 10 times the next.",
+     1
+    ],
+    [
+     "Compare digits by dividing actual values.",
+     1
+    ],
+    [
+     "Read decimals by place value.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Only the distributive property breaks a factor apart, and items ask which property justifies a student's strategy.",
+   "beats": [
+    [
+     "The distributive property breaks a factor apart.",
+     1
+    ],
+    [
+     "Subtraction and division are not commutative.",
+     1
+    ],
+    [
+     "Items ask which property justifies a strategy.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Multiplication and division share one rank, as do addition and subtraction, and each pair is worked left to right.",
+   "beats": [
+    [
+     "Equal-rank operations run left to right.",
+     1
+    ],
+    [
+     "Two ranking traps are tested most.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "GCF finds the largest equal groups, LCM finds when cycles align, and both come from prime factorizations.",
+   "beats": [
+    [
+     "Choose GCF or LCM from the question.",
+     1
+    ],
+    [
+     "Use lowest powers for GCF, highest for LCM.",
+     1
+    ],
+    [
+     "A prime factorization contains only primes.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Estimation items ask which strategy is valid, and valid compensation preserves the sum or the difference.",
+   "beats": [
+    [
+     "Estimates allow quick reasonableness checks.",
+     1
+    ],
+    [
+     "Compensation must preserve the sum or difference.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Standard algorithms are condensed place-value reasoning, and items ask why a method works or where it breaks.",
+   "beats": [
+    [
+     "Algorithms condense place-value reasoning.",
+     1
+    ],
+    [
+     "Items ask you to explain or diagnose.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Ratios, Proportions & the Number System": [
+  {
+   "lead": "Equivalent ratios scale both parts by the same factor, and in part-to-part problems the total is the sum of the parts.",
+   "beats": [
+    [
+     "Ratios compare quantities multiplicatively.",
+     1
+    ],
+    [
+     "The total is the sum of the parts.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "A unit rate is always found by dividing, never by multiplying the two quantities.",
+   "beats": [
+    [
+     "Unit rates come from division.",
+     1
+    ],
+    [
+     "Multiplying instead of dividing is the main error.",
+     1
+    ],
+    [
+     "Comparisons call for unit rates.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "A relationship is proportional only when y/x stays constant, which gives a straight line through the origin.",
+   "beats": [
+    [
+     "Proportional means y/x stays constant.",
+     1
+    ],
+    [
+     "Linear is not always proportional.",
+     1
+    ],
+    [
+     "Check the equation against every row.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Percent change divides by the original amount, and successive percents multiply instead of adding or subtracting.",
+   "beats": [
+    [
+     "Start with part, percent, and whole.",
+     1
+    ],
+    [
+     "Percent change uses the original amount.",
+     1
+    ],
+    [
+     "Divide by one minus the discount rate.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Adding fractions needs common denominators, while dividing fractions means multiplying by the reciprocal of the divisor.",
+   "beats": [
+    [
+     "Add and subtract with common denominators.",
+     1
+    ],
+    [
+     "Divide by multiplying by the divisor's reciprocal.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Fractions, decimals, and percents are forms of the same rational number, so convert to one form before ordering.",
+   "beats": [
+    [
+     "Convert to one form before ordering.",
+     1
+    ],
+    [
+     "Benchmark fractions speed comparisons.",
+     1
+    ],
+    [
+     "Only 2s and 5s give terminating decimals.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "On the number line, the negative number farther left is smaller, whatever its absolute value.",
+   "beats": [
+    [
+     "Farther left means smaller.",
+     1
+    ],
+    [
+     "Subtracting means adding the opposite.",
+     1
+    ],
+    [
+     "Items use signed real-world contexts.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Algebra, Geometry, Measurement & Data": [
+  {
+   "lead": "Distribute fully before collecting like terms, and in fee plus rate problems subtract the fixed part before dividing by the rate.",
+   "beats": [
+    [
+     "Distribute fully, then check by substitution.",
+     1
+    ],
+    [
+     "Subtract the fixed fee before dividing.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "In a table, the constant difference between outputs is the slope of a linear rule.",
+   "beats": [
+    [
+     "Each input gets exactly one output.",
+     1
+    ],
+    [
+     "The constant difference is the slope.",
+     1
+    ],
+    [
+     "Proportional graphs pass through the origin.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Perimeter uses linear units and area uses square units, and circle area squares the radius, not the diameter.",
+   "beats": [
+    [
+     "Perimeter is boundary, area is interior.",
+     1
+    ],
+    [
+     "Each basic figure has its own formula.",
+     1
+    ],
+    [
+     "Square the radius, not the diameter.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Volume uses cubic units, surface area counts all faces, and volume conversions cube the linear factor.",
+   "beats": [
+    [
+     "Volume is base area times height.",
+     1
+    ],
+    [
+     "Surface area counts every face.",
+     1
+    ],
+    [
+     "Volume conversions cube the linear factor.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Distance along a shared y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values.",
+   "beats": [
+    [
+     "Quadrant signs run counterclockwise from Quadrant I.",
+     1
+    ],
+    [
+     "Crossing zero means adding absolute values.",
+     1
+    ],
+    [
+     "Plotted figures combine distances with formulas.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Multiply to go from larger units to smaller, divide to go back, and let dimensional analysis cancel units.",
+   "beats": [
+    [
+     "Larger to smaller units means multiply.",
+     1
+    ],
+    [
+     "Convert numerator and denominator separately.",
+     1
+    ],
+    [
+     "Canceling units prevents most conversion errors.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Outliers pull the mean but not the median, and probability counts objects of each kind, not categories.",
+   "beats": [
+    [
+     "Outliers move the mean, not the median.",
+     1
+    ],
+    [
+     "Backwards mean problems start from total points.",
+     1
+    ],
+    [
+     "Probability counts objects, not categories.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Teaching Mathematics": [
+  {
+   "lead": "CRA moves from objects to drawings to symbols, and students advance on accuracy plus explanation, not elapsed time.",
+   "beats": [
+    [
+     "Never skip the representational stage.",
+     1
+    ],
+    [
+     "Accuracy plus explanation signals readiness.",
+     1
+    ],
+    [
+     "Exam items ask what comes next.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Choose the manipulative that fits the mathematical structure, then explicitly link the action on the tool to written notation.",
+   "beats": [
+    [
+     "Match the tool to the structure.",
+     1
+    ],
+    [
+     "Link the tool to written notation.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Systematic errors reveal misconceptions, and the fix is a model that makes the contradiction visible, not a restated rule.",
+   "beats": [
+    [
+     "Systematic errors signal misconceptions.",
+     1
+    ],
+    [
+     "Confront the misconception with a model.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Teach students to identify and diagram a problem's underlying structure, because keyword strategies routinely mislead.",
+   "beats": [
+    [
+     "Schema instruction diagrams the underlying structure.",
+     1
+    ],
+    [
+     "Keywords routinely mislead students.",
+     1
+    ],
+    [
+     "Looking back includes a reasonableness check.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Concepts and procedures are interwoven, so a student who computes without explaining needs place-value models, not more repetition.",
+   "beats": [
+    [
+     "Understanding and fluency are interwoven strands.",
+     1
+    ],
+    [
+     "Connect the algorithm to place-value models.",
+     1
+    ],
+    [
+     "Timed drill comes after efficient strategies.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Teachers build the mathematical practices through demanding tasks and talk moves, and target the next strategy in the progression.",
+   "beats": [
+    [
+     "Tasks and talk moves cultivate the practices.",
+     1
+    ],
+    [
+     "Target the next strategy in the progression.",
+     1
+    ],
+    [
+     "Student work is formative data.",
+     1
+    ]
+   ]
+  }
+ ]
+}
