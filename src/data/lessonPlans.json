@@ -91,7 +91,7 @@
    ]
   }
  ],
- "Ratios, Proportions & the Number System": [
+ "Ratios & Proportional Relationships": [
   {
    "lead": "Equivalent ratios scale both parts by the same factor, and in part-to-part problems the total is the sum of the parts.",
    "beats": [
@@ -140,6 +140,27 @@
    ]
   },
   {
+   "lead": "Slope is rise over run, the same between any two points on a line, and it is the unit rate of a proportional relationship.",
+   "beats": [
+    [
+     "Slope is change in y over change in x.",
+     1
+    ],
+    [
+     "Similar triangles make slope constant.",
+     1
+    ],
+    [
+     "y = kx is a line through the origin.",
+     1
+    ],
+    [
+     "Watch for inverted ratios and sign flips.",
+     1
+    ]
+   ]
+  },
+  {
    "lead": "Percent change divides by the original amount, and successive percents multiply instead of adding or subtracting.",
    "beats": [
     [
@@ -156,6 +177,29 @@
     ]
    ]
   },
+  {
+   "lead": "Interest, commission, and percent error are each a percent of some base, so name the base first.",
+   "beats": [
+    [
+     "Simple interest is principal × rate × time.",
+     1
+    ],
+    [
+     "Find the base the percent applies to.",
+     1
+    ],
+    [
+     "Percent error divides by the actual value.",
+     1
+    ],
+    [
+     "Label each number before computing.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Rational & Real Numbers": [
   {
    "lead": "Adding fractions needs common denominators, while dividing fractions means multiplying by the reciprocal of the divisor.",
    "beats": [
@@ -202,9 +246,101 @@
      1
     ]
    ]
+  },
+  {
+   "lead": "Exponent rules add, subtract, or multiply exponents, and scientific notation keeps the coefficient at least 1 and less than 10.",
+   "beats": [
+    [
+     "Same base: add, subtract, or multiply exponents.",
+     1
+    ],
+    [
+     "Zero power is 1, and negative means reciprocal.",
+     1
+    ],
+    [
+     "The coefficient is at least 1 and less than 10.",
+     1
+    ],
+    [
+     "Multiply coefficients, add exponents, readjust.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Roots undo powers, equations with squares have two solutions, and other roots are estimated between perfect squares.",
+   "beats": [
+    [
+     "Roots undo squaring and cubing.",
+     1
+    ],
+    [
+     "x² = 25 has two solutions.",
+     1
+    ],
+    [
+     "Estimate between perfect squares.",
+     1
+    ],
+    [
+     "Factor out perfect squares to simplify.",
+     1
+    ],
+    [
+     "Do not halve, and keep the negative solution.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Rational numbers are ratios of integers with terminating or repeating decimals, and irrational numbers are neither.",
+   "beats": [
+    [
+     "Rational decimals terminate or repeat.",
+     1
+    ],
+    [
+     "Other square roots and π are irrational.",
+     1
+    ],
+    [
+     "Convert repeating decimals with algebra.",
+     1
+    ],
+    [
+     "Approximate irrationals on the number line.",
+     1
+    ]
+   ]
   }
  ],
- "Algebra, Geometry, Measurement & Data": [
+ "Algebra & Functions": [
+  {
+   "lead": "Expressions are built from terms, coefficients, and factors, and polynomials combine only like terms.",
+   "beats": [
+    [
+     "Name terms, coefficients, and factors.",
+     1
+    ],
+    [
+     "Combine only like terms.",
+     1
+    ],
+    [
+     "Subtracting changes every sign.",
+     1
+    ],
+    [
+     "Multiply binomials by distributing twice.",
+     1
+    ],
+    [
+     "Watch signs and unlike terms.",
+     1
+    ]
+   ]
+  },
   {
    "lead": "Distribute fully before collecting like terms, and in fee plus rate problems subtract the fixed part before dividing by the rate.",
    "beats": [
@@ -214,6 +350,56 @@
     ],
     [
      "Subtract the fixed fee before dividing.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Dividing an inequality by a negative reverses the symbol, and a system's solution satisfies both equations.",
+   "beats": [
+    [
+     "A negative multiplier reverses the symbol.",
+     1
+    ],
+    [
+     "A system's solution is the intersection.",
+     1
+    ],
+    [
+     "Solve by substitution or elimination.",
+     1
+    ],
+    [
+     "Two unknowns, two conditions, two equations.",
+     1
+    ],
+    [
+     "Check the pair in both equations.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Factoring rewrites a quadratic as a product, and setting each factor to zero gives its solutions.",
+   "beats": [
+    [
+     "Find two numbers: product c, sum b.",
+     1
+    ],
+    [
+     "Set each factor equal to zero.",
+     1
+    ],
+    [
+     "Solutions are the zeros of the graph.",
+     1
+    ],
+    [
+     "x² = 25 has two solutions.",
+     1
+    ],
+    [
+     "Check by multiplying back.",
      1
     ]
    ]
@@ -231,6 +417,83 @@
     ],
     [
      "Proportional graphs pass through the origin.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "f(x) is the output for the input x, the domain holds the inputs, and the range holds the outputs.",
+   "beats": [
+    [
+     "f(x) names an output, not a product.",
+     1
+    ],
+    [
+     "Substitute the input for every x.",
+     1
+    ],
+    [
+     "Domain is inputs, and range is outputs.",
+     1
+    ],
+    [
+     "Read intercepts, intervals, and extremes.",
+     1
+    ],
+    [
+     "f(0) is the y-intercept.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Linear change adds a constant amount, exponential change multiplies by a constant factor, and quadratics turn once.",
+   "beats": [
+    [
+     "Linear: constant differences.",
+     1
+    ],
+    [
+     "Exponential: constant ratios.",
+     1
+    ],
+    [
+     "Quadratic: one turning point.",
+     1
+    ],
+    [
+     "Ask: add the same or multiply the same?",
+     1
+    ],
+    [
+     "Exponential growth overtakes linear.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Geometry & Measurement": [
+  {
+   "lead": "Shape categories nest, angle sums are fixed, and regular polygons have as many symmetry lines as sides.",
+   "beats": [
+    [
+     "Categories nest: every square is a rectangle.",
+     1
+    ],
+    [
+     "Triangle 180°, quadrilateral 360°.",
+     1
+    ],
+    [
+     "Complementary, supplementary, vertical.",
+     1
+    ],
+    [
+     "Line symmetry: the halves match.",
+     1
+    ],
+    [
+     "Answer the question that was asked.",
      1
     ]
    ]
@@ -270,23 +533,6 @@
    ]
   },
   {
-   "lead": "Distance along a shared y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values.",
-   "beats": [
-    [
-     "Quadrant signs run counterclockwise from Quadrant I.",
-     1
-    ],
-    [
-     "Crossing zero means adding absolute values.",
-     1
-    ],
-    [
-     "Plotted figures combine distances with formulas.",
-     1
-    ]
-   ]
-  },
-  {
    "lead": "Multiply to go from larger units to smaller, divide to go back, and let dimensional analysis cancel units.",
    "beats": [
     [
@@ -304,6 +550,75 @@
    ]
   },
   {
+   "lead": "Distance along a shared y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values.",
+   "beats": [
+    [
+     "Quadrant signs run counterclockwise from Quadrant I.",
+     1
+    ],
+    [
+     "Crossing zero means adding absolute values.",
+     1
+    ],
+    [
+     "Plotted figures combine distances with formulas.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "The squares of the legs sum to the square of the hypotenuse, which also gives distance on the coordinate plane.",
+   "beats": [
+    [
+     "a² + b² = c², and c is the hypotenuse.",
+     1
+    ],
+    [
+     "Hypotenuse: add squares, take the root.",
+     1
+    ],
+    [
+     "Missing leg: subtract the squares.",
+     1
+    ],
+    [
+     "Distance is a hypotenuse on the plane.",
+     1
+    ],
+    [
+     "Square first, and finish with the root.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Rigid motions keep figures congruent, dilations make them similar, and areas scale by the square of the factor.",
+   "beats": [
+    [
+     "Slides, flips, and turns keep congruence.",
+     1
+    ],
+    [
+     "Reflections change one coordinate's sign.",
+     1
+    ],
+    [
+     "Dilations produce similar figures.",
+     1
+    ],
+    [
+     "Corresponding sides are proportional.",
+     1
+    ],
+    [
+     "Area scales by the factor squared.",
+     1
+    ]
+   ]
+  }
+ ],
+ "Data, Statistics & Probability": [
+  {
    "lead": "Outliers pull the mean but not the median, and probability counts objects of each kind, not categories.",
    "beats": [
     [
@@ -316,6 +631,110 @@
     ],
     [
      "Probability counts objects, not categories.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Displays show the shape of data, and the range, interquartile range, and mean absolute deviation measure its spread.",
+   "beats": [
+    [
+     "Match the display to the data.",
+     1
+    ],
+    [
+     "A box plot shows five numbers.",
+     1
+    ],
+    [
+     "Range covers all, and IQR the middle half.",
+     1
+    ],
+    [
+     "MAD: average distance from the mean.",
+     1
+    ],
+    [
+     "More spread, not larger values.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Only a random, representative sample supports conclusions about a population, and comparisons need both center and spread.",
+   "beats": [
+    [
+     "Population is all, and a sample is part.",
+     1
+    ],
+    [
+     "Random samples are representative.",
+     1
+    ],
+    [
+     "Convenience samples are biased.",
+     1
+    ],
+    [
+     "Larger random samples vary less.",
+     1
+    ],
+    [
+     "Compare centers and spreads together.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Multiply probabilities when both events must happen, adjusting the second when the first outcome changes what remains.",
+   "beats": [
+    [
+     "A model's probabilities sum to 1.",
+     1
+    ],
+    [
+     "Independent events: multiply.",
+     1
+    ],
+    [
+     "Without replacement: adjust, then multiply.",
+     1
+    ],
+    [
+     "Lists and tree diagrams show all outcomes.",
+     1
+    ],
+    [
+     "A streak does not change the next trial.",
+     1
+    ]
+   ]
+  },
+  {
+   "lead": "Scatter plots show association between two numerical variables, and two-way tables do the same for categories.",
+   "beats": [
+    [
+     "One point per individual.",
+     1
+    ],
+    [
+     "Direction and strength of association.",
+     1
+    ],
+    [
+     "A line of fit predicts within the data.",
+     1
+    ],
+    [
+     "Spot outliers and clusters.",
+     1
+    ],
+    [
+     "Compare percentages in two-way tables.",
+     1
+    ],
+    [
+     "Association is not causation.",
      1
     ]
    ]

@@ -92,7 +92,7 @@ export const LESSONS = {
    ]
   }
  ],
- "Ratios, Proportions & the Number System": [
+ "Ratios & Proportional Relationships": [
   {
    "lead": "Equivalent ratios scale both parts by the same factor, and in part-to-part problems the total is the sum of the parts.",
    "beats": [
@@ -141,6 +141,27 @@ export const LESSONS = {
    ]
   },
   {
+   "lead": "Slope is rise over run, the same between any two points on a line, and it is the unit rate of a proportional relationship.",
+   "beats": [
+    {
+     "head": "Slope is change in y over change in x.",
+     "text": "Slope is the constant rate of change of a non-vertical line: the change in y divided by the change in x between any two of its points; a horizontal line has a slope of 0, and a vertical line has no defined slope."
+    },
+    {
+     "head": "Similar triangles make slope constant.",
+     "text": "The ratio is the same for every pair of points because the right triangles drawn between points on a line are similar, so their vertical and horizontal legs are proportional."
+    },
+    {
+     "head": "y = kx is a line through the origin.",
+     "text": "A proportional relationship y = kx is a line through the origin whose slope is the unit rate k, and y = mx + b shifts that line so it crosses the y-axis at b."
+    },
+    {
+     "head": "Watch for inverted ratios and sign flips.",
+     "text": "Tested errors include inverting the ratio (run over rise) and subtracting the coordinates in different orders in the numerator and denominator, which flips the sign."
+    }
+   ]
+  },
+  {
    "lead": "Percent change divides by the original amount, and successive percents multiply instead of adding or subtracting.",
    "beats": [
     {
@@ -157,6 +178,29 @@ export const LESSONS = {
     }
    ]
   },
+  {
+   "lead": "Interest, commission, and percent error are each a percent of some base, so name the base first.",
+   "beats": [
+    {
+     "head": "Simple interest is principal × rate × time.",
+     "text": "Simple interest is I = Prt, with the rate written as a decimal and the time in years, so $1,200 at 3.5% for 4 years earns 1,200 × 0.035 × 4 = $168."
+    },
+    {
+     "head": "Find the base the percent applies to.",
+     "text": "A commission, tip, tax, or markup is a percent of a base amount, and the first question is always which amount the percent is taken of."
+    },
+    {
+     "head": "Percent error divides by the actual value.",
+     "text": "Percent error compares the size of a mistake with the true value: |estimate - actual| ÷ actual."
+    },
+    {
+     "head": "Label each number before computing.",
+     "text": "In multistep problems, label what each number represents before computing, because the usual distractors report an intermediate result (the interest instead of the balance, or the commission instead of total pay)."
+    }
+   ]
+  }
+ ],
+ "Rational & Real Numbers": [
   {
    "lead": "Adding fractions needs common denominators, while dividing fractions means multiplying by the reciprocal of the divisor.",
    "beats": [
@@ -203,9 +247,101 @@ export const LESSONS = {
      "text": "NYSTCE wraps these skills in signed real-world contexts: temperature changes, elevation above and below sea level, and account balances."
     }
    ]
+  },
+  {
+   "lead": "Exponent rules add, subtract, or multiply exponents, and scientific notation keeps the coefficient at least 1 and less than 10.",
+   "beats": [
+    {
+     "head": "Same base: add, subtract, or multiply exponents.",
+     "text": "Powers with the same base combine by simple rules: multiplying adds the exponents, dividing subtracts them, and raising a power to a power multiplies them."
+    },
+    {
+     "head": "Zero power is 1, and negative means reciprocal.",
+     "text": "Any nonzero number to the zero power is 1, and a negative exponent means a reciprocal, so 4⁻² = 1/16, not -16."
+    },
+    {
+     "head": "The coefficient is at least 1 and less than 10.",
+     "text": "Scientific notation writes a number as a coefficient of at least 1 and less than 10 times a power of 10, as in 0.00052 = 5.2 × 10⁻⁴."
+    },
+    {
+     "head": "Multiply coefficients, add exponents, readjust.",
+     "text": "To multiply numbers in scientific notation, multiply the coefficients and add the exponents, then readjust if the coefficient has left the 1-to-10 range: (3 × 10⁴)(5 × 10⁻⁷) = 15 × 10⁻³ = 1.5 × 10⁻²."
+    }
+   ]
+  },
+  {
+   "lead": "Roots undo powers, equations with squares have two solutions, and other roots are estimated between perfect squares.",
+   "beats": [
+    {
+     "head": "Roots undo squaring and cubing.",
+     "text": "A square root undoes squaring and a cube root undoes cubing: √49 = 7 because 7² = 49, and the cube root of 64 is 4 because 4³ = 64."
+    },
+    {
+     "head": "x² = 25 has two solutions.",
+     "text": "The equation x² = 25 has two solutions, 5 and -5, while the symbol √25 names only the positive root."
+    },
+    {
+     "head": "Estimate between perfect squares.",
+     "text": "To estimate a root that is not a whole number, bracket it between perfect squares: √50 lies between 7 and 8 because 49 < 50 < 64, and just above 7 because 50 is only 1 more than 49."
+    },
+    {
+     "head": "Factor out perfect squares to simplify.",
+     "text": "Radicals simplify by factoring out perfect squares, so √12 = √4 × √3 = 2√3, and a root can be written as a fractional exponent, with √x equal to x raised to the 1/2 power."
+    },
+    {
+     "head": "Do not halve, and keep the negative solution.",
+     "text": "The signature errors are halving a number instead of taking its root and forgetting the negative solution of an equation."
+    }
+   ]
+  },
+  {
+   "lead": "Rational numbers are ratios of integers with terminating or repeating decimals, and irrational numbers are neither.",
+   "beats": [
+    {
+     "head": "Rational decimals terminate or repeat.",
+     "text": "A rational number can be written as a ratio of two integers with a nonzero denominator, and its decimal form either terminates or repeats; an irrational number cannot, and its decimal goes on forever without repeating."
+    },
+    {
+     "head": "Other square roots and π are irrational.",
+     "text": "Square roots of whole numbers that are not perfect squares, such as √2 and √12, are irrational, and so is π; the common stand-ins 3.14 and 22/7 are rational approximations, not π itself."
+    },
+    {
+     "head": "Convert repeating decimals with algebra.",
+     "text": "A repeating decimal converts to a fraction with algebra: if x = 0.3636..., then 100x = 36.3636..., and subtracting gives 99x = 36, so x = 36/99 = 4/11."
+    },
+    {
+     "head": "Approximate irrationals on the number line.",
+     "text": "Rational approximations place irrational numbers on the number line: √10 is a little more than 3 because 3² = 9, and since 3.1² = 9.61 and 3.2² = 10.24, √10 is between 3.1 and 3.2."
+    }
+   ]
   }
  ],
- "Algebra, Geometry, Measurement & Data": [
+ "Algebra & Functions": [
+  {
+   "lead": "Expressions are built from terms, coefficients, and factors, and polynomials combine only like terms.",
+   "beats": [
+    {
+     "head": "Name terms, coefficients, and factors.",
+     "text": "In the expression 3x² - 2x + 5 there are three terms; 3 and -2 are coefficients, 5 is a constant, and within the term 3x² the 3 and the x² are factors."
+    },
+    {
+     "head": "Combine only like terms.",
+     "text": "Only like terms, which have the same variables raised to the same powers, can be combined, so 3x² + 2x cannot be simplified further."
+    },
+    {
+     "head": "Subtracting changes every sign.",
+     "text": "Subtracting a polynomial changes the sign of every one of its terms: (3x² - 2x + 5) - (x² + 4x - 1) = 2x² - 6x + 6."
+    },
+    {
+     "head": "Multiply binomials by distributing twice.",
+     "text": "Multiplying two binomials uses the distributive property twice, so (x + 3)(x - 5) = x² - 5x + 3x - 15 = x² - 2x - 15."
+    },
+    {
+     "head": "Watch signs and unlike terms.",
+     "text": "The most common errors are subtracting only the first term of the second polynomial and combining unlike terms."
+    }
+   ]
+  },
   {
    "lead": "Distribute fully before collecting like terms, and in fee plus rate problems subtract the fixed part before dividing by the rate.",
    "beats": [
@@ -216,6 +352,56 @@ export const LESSONS = {
     {
      "head": "Subtract the fixed fee before dividing.",
      "text": "Two-step word problems with a fixed fee plus a rate translate to b + rx = total: subtract the fixed part FIRST, then divide by the rate; dividing the whole total by the rate is the signature error."
+    }
+   ]
+  },
+  {
+   "lead": "Dividing an inequality by a negative reverses the symbol, and a system's solution satisfies both equations.",
+   "beats": [
+    {
+     "head": "A negative multiplier reverses the symbol.",
+     "text": "Inequalities are solved like equations with one exception: multiplying or dividing both sides by a negative number reverses the inequality symbol, so -3x > 15 becomes x < -5."
+    },
+    {
+     "head": "A system's solution is the intersection.",
+     "text": "A system of two linear equations asks for the values that make both equations true at once, and its solution is the point where the two lines intersect; parallel lines give no solution, and two equations for the same line give infinitely many."
+    },
+    {
+     "head": "Solve by substitution or elimination.",
+     "text": "Substitution replaces one variable with an equivalent expression, while elimination adds or subtracts the equations so that one variable drops out."
+    },
+    {
+     "head": "Two unknowns, two conditions, two equations.",
+     "text": "Word problems with two unknowns and two conditions, such as 20 tickets sold for $124 in all, with adult tickets at $8 and child tickets at $5, translate into a system: a + c = 20 and 8a + 5c = 124."
+    },
+    {
+     "head": "Check the pair in both equations.",
+     "text": "Check a solution in both equations, because a pair that satisfies only one of them is the classic distractor."
+    }
+   ]
+  },
+  {
+   "lead": "Factoring rewrites a quadratic as a product, and setting each factor to zero gives its solutions.",
+   "beats": [
+    {
+     "head": "Find two numbers: product c, sum b.",
+     "text": "To factor x² + bx + c, find two numbers that multiply to c and add to b: x² - 5x - 14 = (x - 7)(x + 2) because -7 × 2 = -14 and -7 + 2 = -5."
+    },
+    {
+     "head": "Set each factor equal to zero.",
+     "text": "By the zero product property, a product equals zero only when at least one of its factors is zero, so the solutions of (x - 7)(x + 2) = 0 are x = 7 and x = -2."
+    },
+    {
+     "head": "Solutions are the zeros of the graph.",
+     "text": "Those solutions are the zeros of the quadratic function, the x-values where its U-shaped graph, a parabola, meets the x-axis."
+    },
+    {
+     "head": "x² = 25 has two solutions.",
+     "text": "An equation such as x² = 25 is solved by taking square roots and has two solutions, 5 and -5."
+    },
+    {
+     "head": "Check by multiplying back.",
+     "text": "Always check a factorization by multiplying it back out, since distractors typically have the right numbers with the wrong signs."
     }
    ]
   },
@@ -233,6 +419,83 @@ export const LESSONS = {
     {
      "head": "Proportional graphs pass through the origin.",
      "text": "Proportional functions are the special case b = 0, whose graphs pass through the origin."
+    }
+   ]
+  },
+  {
+   "lead": "f(x) is the output for the input x, the domain holds the inputs, and the range holds the outputs.",
+   "beats": [
+    {
+     "head": "f(x) names an output, not a product.",
+     "text": "The notation f(x) names the output of function f for the input x; it does not mean f times x."
+    },
+    {
+     "head": "Substitute the input for every x.",
+     "text": "To evaluate, substitute the input everywhere x appears: if f(x) = 2x² - 3x, then f(-2) = 2(4) - 3(-2) = 14."
+    },
+    {
+     "head": "Domain is inputs, and range is outputs.",
+     "text": "The domain is the set of all allowable inputs and the range is the set of resulting outputs, and a context can restrict them; a function for the cost of n tickets has only whole-number inputs."
+    },
+    {
+     "head": "Read intercepts, intervals, and extremes.",
+     "text": "Key features of a graph describe behavior: the intercepts, where the function is increasing or decreasing, and any maximum or minimum values."
+    },
+    {
+     "head": "f(0) is the y-intercept.",
+     "text": "The y-intercept is f(0), and the zeros are the inputs where f(x) = 0."
+    }
+   ]
+  },
+  {
+   "lead": "Linear change adds a constant amount, exponential change multiplies by a constant factor, and quadratics turn once.",
+   "beats": [
+    {
+     "head": "Linear: constant differences.",
+     "text": "A linear function changes by a constant amount over equal intervals, so its table shows constant differences and its graph is a line."
+    },
+    {
+     "head": "Exponential: constant ratios.",
+     "text": "An exponential function changes by a constant factor over equal intervals, so its table shows constant ratios: 3, 6, 12, 24 doubles at every step."
+    },
+    {
+     "head": "Quadratic: one turning point.",
+     "text": "A quadratic function has constant second differences and a graph that rises and falls, or falls and rises, around a single turning point."
+    },
+    {
+     "head": "Ask: add the same or multiply the same?",
+     "text": "To choose a model, ask whether the situation adds the same amount each time (linear, like $50 saved per month) or multiplies by the same factor (exponential, like a population that doubles each hour)."
+    },
+    {
+     "head": "Exponential growth overtakes linear.",
+     "text": "Over time, exponential growth overtakes any linear growth, however slowly it starts."
+    }
+   ]
+  }
+ ],
+ "Geometry & Measurement": [
+  {
+   "lead": "Shape categories nest, angle sums are fixed, and regular polygons have as many symmetry lines as sides.",
+   "beats": [
+    {
+     "head": "Categories nest: every square is a rectangle.",
+     "text": "Shapes are classified by their attributes, and the categories nest: every square is both a rectangle and a rhombus, and every rectangle and rhombus is a parallelogram, but none of those statements reverses."
+    },
+    {
+     "head": "Triangle 180°, quadrilateral 360°.",
+     "text": "The angles of a triangle sum to 180° and the angles of a quadrilateral sum to 360°."
+    },
+    {
+     "head": "Complementary, supplementary, vertical.",
+     "text": "Complementary angles sum to 90°, supplementary angles sum to 180°, and vertical angles, formed opposite each other by intersecting lines, are equal."
+    },
+    {
+     "head": "Line symmetry: the halves match.",
+     "text": "A figure has line symmetry if a fold along the line makes its halves match, and a regular polygon with n sides has n lines of symmetry."
+    },
+    {
+     "head": "Answer the question that was asked.",
+     "text": "Items may ask for one specific angle, such as the larger of two, so reread the question after solving for x."
     }
    ]
   },
@@ -271,23 +534,6 @@ export const LESSONS = {
    ]
   },
   {
-   "lead": "Distance along a shared y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values.",
-   "beats": [
-    {
-     "head": "Quadrant signs run counterclockwise from Quadrant I.",
-     "text": "Points are ordered pairs (x, y), with quadrant sign patterns (+,+), (-,+), (-,-), (+,-) moving counterclockwise from Quadrant I."
-    },
-    {
-     "head": "Crossing zero means adding absolute values.",
-     "text": "The distance between two points that share a y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values: from x = -2 to x = 4 is 6 units, not 2."
-    },
-    {
-     "head": "Plotted figures combine distances with formulas.",
-     "text": "Areas and perimeters of figures plotted on the plane combine these distances with the standard geometry formulas."
-    }
-   ]
-  },
-  {
    "lead": "Multiply to go from larger units to smaller, divide to go back, and let dimensional analysis cancel units.",
    "beats": [
     {
@@ -305,6 +551,75 @@ export const LESSONS = {
    ]
   },
   {
+   "lead": "Distance along a shared y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values.",
+   "beats": [
+    {
+     "head": "Quadrant signs run counterclockwise from Quadrant I.",
+     "text": "Points are ordered pairs (x, y), with quadrant sign patterns (+,+), (-,+), (-,-), (+,-) moving counterclockwise from Quadrant I."
+    },
+    {
+     "head": "Crossing zero means adding absolute values.",
+     "text": "The distance between two points that share a y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values: from x = -2 to x = 4 is 6 units, not 2."
+    },
+    {
+     "head": "Plotted figures combine distances with formulas.",
+     "text": "Areas and perimeters of figures plotted on the plane combine these distances with the standard geometry formulas."
+    }
+   ]
+  },
+  {
+   "lead": "The squares of the legs sum to the square of the hypotenuse, which also gives distance on the coordinate plane.",
+   "beats": [
+    {
+     "head": "a² + b² = c², and c is the hypotenuse.",
+     "text": "In a right triangle with legs a and b and hypotenuse c, a² + b² = c², where the hypotenuse is the longest side, opposite the right angle; conversely, a triangle whose sides satisfy the equation is a right triangle."
+    },
+    {
+     "head": "Hypotenuse: add squares, take the root.",
+     "text": "To find the hypotenuse, add the squares of the legs and take the square root: legs of 6 and 8 give √100 = 10."
+    },
+    {
+     "head": "Missing leg: subtract the squares.",
+     "text": "To find a missing leg, subtract instead: a 17-foot ladder with its base 8 feet from a wall reaches √(289 - 64) = 15 feet."
+    },
+    {
+     "head": "Distance is a hypotenuse on the plane.",
+     "text": "The distance between two points on the coordinate plane is the hypotenuse of a right triangle whose legs are the horizontal and vertical changes, so (1, 2) and (6, 14) are √(5² + 12²) = 13 units apart."
+    },
+    {
+     "head": "Square first, and finish with the root.",
+     "text": "The standard errors are adding the legs without squaring, forgetting the square root, and adding the squares when the unknown side is a leg."
+    }
+   ]
+  },
+  {
+   "lead": "Rigid motions keep figures congruent, dilations make them similar, and areas scale by the square of the factor.",
+   "beats": [
+    {
+     "head": "Slides, flips, and turns keep congruence.",
+     "text": "Translations (slides), reflections (flips), and rotations (turns) are rigid motions: they preserve side lengths and angle measures, so the image is congruent to the original."
+    },
+    {
+     "head": "Reflections change one coordinate's sign.",
+     "text": "On the coordinate plane, reflecting across the x-axis changes the sign of the y-coordinate, and reflecting across the y-axis changes the sign of the x-coordinate."
+    },
+    {
+     "head": "Dilations produce similar figures.",
+     "text": "A dilation multiplies every length by a scale factor and keeps every angle, producing a figure that is similar but, unless the factor is 1, not congruent."
+    },
+    {
+     "head": "Corresponding sides are proportional.",
+     "text": "In similar figures, corresponding sides are proportional: a 4-by-6 photo enlarged to a width of 10 has a scale factor of 2.5 and a length of 15."
+    },
+    {
+     "head": "Area scales by the factor squared.",
+     "text": "Lengths scale by the factor, but areas scale by its square, so doubling the sides of a figure multiplies its area by 4."
+    }
+   ]
+  }
+ ],
+ "Data, Statistics & Probability": [
+  {
    "lead": "Outliers pull the mean but not the median, and probability counts objects of each kind, not categories.",
    "beats": [
     {
@@ -318,6 +633,110 @@ export const LESSONS = {
     {
      "head": "Probability counts objects, not categories.",
      "text": "Probability is favorable outcomes ÷ total equally likely outcomes, with P(not A) = 1 - P(A); outcomes are weighted by how many objects of each kind exist, not by how many categories there are."
+    }
+   ]
+  },
+  {
+   "lead": "Displays show the shape of data, and the range, interquartile range, and mean absolute deviation measure its spread.",
+   "beats": [
+    {
+     "head": "Match the display to the data.",
+     "text": "Bar graphs and picture graphs compare counts across categories, while line plots (dot plots), histograms, and box plots show how numerical data are distributed."
+    },
+    {
+     "head": "A box plot shows five numbers.",
+     "text": "A box plot is drawn from the five-number summary: minimum, first quartile, median, third quartile, and maximum."
+    },
+    {
+     "head": "Range covers all, and IQR the middle half.",
+     "text": "The range, maximum minus minimum, describes the spread of all the data, while the interquartile range, Q3 - Q1, describes the spread of the middle half and resists outliers."
+    },
+    {
+     "head": "MAD: average distance from the mean.",
+     "text": "The mean absolute deviation is the average distance of the data values from the mean: for 2, 4, 6, 8, 10 the mean is 6, the distances are 4, 2, 0, 2, 4, and the MAD is 12 ÷ 5 = 2.4."
+    },
+    {
+     "head": "More spread, not larger values.",
+     "text": "A larger IQR or MAD means the data are more spread out, not that the values are larger."
+    }
+   ]
+  },
+  {
+   "lead": "Only a random, representative sample supports conclusions about a population, and comparisons need both center and spread.",
+   "beats": [
+    {
+     "head": "Population is all, and a sample is part.",
+     "text": "A population is the whole group of interest, and a sample is the part actually measured."
+    },
+    {
+     "head": "Random samples are representative.",
+     "text": "A sample supports inferences about the population only if it is representative, and random sampling, in which every member has an equal chance of being chosen, is the best way to get one."
+    },
+    {
+     "head": "Convenience samples are biased.",
+     "text": "Convenience samples, such as the first students to arrive or the members of one club, are likely to be biased because they overrepresent some groups."
+    },
+    {
+     "head": "Larger random samples vary less.",
+     "text": "Larger random samples give more reliable estimates, and repeated samples from the same population vary somewhat from one to the next."
+    },
+    {
+     "head": "Compare centers and spreads together.",
+     "text": "To compare two populations, compare both their centers and their spreads: a difference in means matters more when each group's values cluster tightly than when the distributions overlap heavily."
+    }
+   ]
+  },
+  {
+   "lead": "Multiply probabilities when both events must happen, adjusting the second when the first outcome changes what remains.",
+   "beats": [
+    {
+     "head": "A model's probabilities sum to 1.",
+     "text": "A probability model lists every outcome in the sample space with its probability, and the probabilities sum to 1."
+    },
+    {
+     "head": "Independent events: multiply.",
+     "text": "For independent events, where one outcome does not affect the other, multiply: the probability of heads on a coin and a number greater than 4 on a number cube is 1/2 × 2/6 = 1/6."
+    },
+    {
+     "head": "Without replacement: adjust, then multiply.",
+     "text": "Events are dependent when the first outcome changes the second, as in drawing without replacement: from a bag of 3 red and 5 blue marbles, the probability of two reds is 3/8 × 2/7 = 3/28."
+    },
+    {
+     "head": "Lists and tree diagrams show all outcomes.",
+     "text": "Organized lists, tables, and tree diagrams display all the outcomes of a compound event."
+    },
+    {
+     "head": "A streak does not change the next trial.",
+     "text": "Experimental probability comes from observed trials and tends toward the theoretical value as the number of trials grows, so a short run of results does not make any outcome more likely on the next trial."
+    }
+   ]
+  },
+  {
+   "lead": "Scatter plots show association between two numerical variables, and two-way tables do the same for categories.",
+   "beats": [
+    {
+     "head": "One point per individual.",
+     "text": "A scatter plot graphs paired numerical data, one point for each individual, to show whether two variables are associated."
+    },
+    {
+     "head": "Direction and strength of association.",
+     "text": "The association is positive if the variables tend to increase together and negative if one tends to decrease as the other increases, and it is stronger the more closely the points follow a pattern."
+    },
+    {
+     "head": "A line of fit predicts within the data.",
+     "text": "When the pattern is roughly linear, a line of fit summarizes it: the slope estimates the change in y for each one-unit change in x, and the line supports predictions within the range of the data."
+    },
+    {
+     "head": "Spot outliers and clusters.",
+     "text": "Outliers are points far from the overall pattern, and clusters are groups of points close together."
+    },
+    {
+     "head": "Compare percentages in two-way tables.",
+     "text": "A two-way table organizes counts for two categorical variables, and comparing row or column percentages, not raw counts, shows whether the variables are associated."
+    },
+    {
+     "head": "Association is not causation.",
+     "text": "Association does not establish causation."
     }
    ]
   }

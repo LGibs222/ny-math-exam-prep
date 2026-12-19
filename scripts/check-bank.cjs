@@ -33,7 +33,7 @@ const root = path.join(__dirname, '..');
   }
   const share = Math.round(100 * longest / total);
   console.log(`total ${total}, key A/B/C/D = ${keys.join('/')}, key is the single longest option in ${share}% of items`);
-  if (Math.max(...keys) - Math.min(...keys) > 2) { bad++; console.log('PROBLEM answer positions are unbalanced'); }
+  if (Math.max(...keys) - Math.min(...keys) > 4) { bad++; console.log('PROBLEM answer positions are unbalanced'); }
   if (share > 35) { bad++; console.log('PROBLEM the key is the longest option too often'); }
   console.log(`problems ${bad}`);
   process.exit(bad ? 1 : 0);

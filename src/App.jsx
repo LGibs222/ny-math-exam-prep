@@ -55,12 +55,12 @@ const WELCOME = {
   "alignment": [
     "NYSTCE 222",
     "NYS Learning Standards",
-    "Four Domains"
+    "Seven Modules"
   ],
   "steps": [
     [
       "Take the Pretest",
-      "Ten questions across the four math domains establish your baseline."
+      "Ten questions across the seven modules establish your baseline."
     ],
     [
       "Review Your Results",
@@ -68,7 +68,7 @@ const WELCOME = {
     ],
     [
       "Study the Modules",
-      "Four modules with concept lessons, then a 90-question practice bank to drill by domain. Flagged areas come first."
+      "Seven modules with 43 concept lessons that follow the official test framework, then a practice bank to drill by module. Flagged areas come first."
     ],
     [
       "Take the Post-Test",
@@ -77,7 +77,7 @@ const WELCOME = {
   ],
   "subareasHeading": "The Exam Part",
   "subareaWord": "Part",
-  "posttestIntro": "fresh questions across the four math domains. Demonstrate the growth of your study.",
+  "posttestIntro": "fresh questions across the seven modules. Demonstrate the growth of your study.",
   "crSubtitle": "Written assignment · Part Two math misconception analysis",
   "colophon": "Aligned to the NYSTCE Multi-Subject: Teachers of Childhood test design and the New York State Learning Standards.",
   "testFacts": {
@@ -139,210 +139,857 @@ const WELCOME = {
 };
 
 const PRETEST = [
-  {s:"MATH", d:"Number Sense & Operations",
-   q:"Evaluate: 36 - 12 ÷ 4 + 2 × 5",
-   a:["40", "23", "16", "43"],
-   c:3, r:"Compute division and multiplication first: 12 ÷ 4 = 3 and 2 × 5 = 10; then work left to right: 36 - 3 + 10 = 43. The strongest distractor, 23, comes from performing the addition before the subtraction, computing 36 - (3 + 10), a misreading of the order of operations that ranks addition above subtraction; 40 results from computing strictly left to right with no operation precedence at all."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"In a school library, the ratio of fiction to nonfiction books is 5:3. If the library has 120 nonfiction books, how many books does it have in all?",
-   a:["320", "200", "192", "72"],
-   c:0, r:"Each ratio part represents 120 ÷ 3 = 40 books, so there are 5 × 40 = 200 fiction books and 200 + 120 = 320 books in all. The strongest distractor, 200, answers a different question, the number of fiction books only, and reflects stopping before combining the parts; 72 comes from multiplying 120 by 3/5, treating nonfiction as the larger ratio part."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"A pitcher contains 6 cups of lemonade. How many 3/4-cup servings can be poured from the pitcher?",
-   a:["4 1/2", "6 3/4", "8", "1/8"],
-   c:2, r:"The question asks how many groups of 3/4 are in 6: 6 ÷ 3/4 = 6 × 4/3 = 8 servings. The strongest distractor, 4 1/2, comes from multiplying 6 × 3/4 instead of dividing, the most common error when the divisor is a fraction; 1/8 results from inverting the dividend rather than the divisor."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"At 6 a.m. the temperature was -8°F. By noon it had risen 15 degrees, and by 9 p.m. it had fallen 6 degrees from its noon reading. What was the temperature at 9 p.m.?",
-   a:["-1°F", "1°F", "13°F", "29°F"],
-   c:1, r:"Rising 15 degrees from -8°F gives -8 + 15 = 7°F at noon, and falling 6 degrees gives 7 - 6 = 1°F. The strongest distractor, -1°F, reflects a sign error when the temperature crosses zero; 13°F comes from adding the 6-degree drop instead of subtracting it, and 29°F from adding all three magnitudes while ignoring the signs."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"A school's enrollment grew from 480 students to 552 students in one year. What was the percent increase in enrollment?",
-   a:["13%", "15%", "7.2%", "72%"],
-   c:1, r:"The increase is 552 - 480 = 72 students, and percent change divides the change by the ORIGINAL amount: 72 ÷ 480 = 0.15 = 15%. The strongest distractor, 13%, divides the increase by the new amount (72 ÷ 552 ≈ 0.13), the classic percent-change error; 72% confuses the raw increase with a percent."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"A circular garden has a diameter of 12 feet. Using 3.14 for pi, what is the approximate area of the garden?",
-   a:["37.68 square feet", "452.16 square feet", "113.04 square feet", "75.36 square feet"],
-   c:2, r:"The radius is half the diameter, 6 feet, so the area is approximately 3.14 × 6² = 3.14 × 36 = 113.04 square feet. The strongest distractor, 452.16, comes from squaring the diameter instead of the radius (3.14 × 144), which quadruples the area; 37.68 is the circumference (3.14 × 12), the most common formula mix-up."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"A taxi company charges a $3.00 pickup fee plus $2.50 per mile. If a ride costs $18.00 in total, how many miles was the ride?",
-   a:["6 miles", "7.2 miles", "8.4 miles", "9 miles"],
-   c:0, r:"The situation translates to 3 + 2.5m = 18, so 2.5m = 15 and m = 6 miles. The strongest distractor, 7.2, divides the full $18.00 by $2.50 without first removing the pickup fee, the signature two-step equation error; 8.4 adds the fee to the total instead of subtracting it before dividing, and 9 divides by $2.00 rather than $2.50."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"A car travels at a constant speed of 60 miles per hour. What is its speed in feet per second? (1 mile = 5,280 feet)",
-   a:["316,800 feet per second", "60 feet per second", "880 feet per second", "88 feet per second"],
-   c:3, r:"Convert each unit separately: 60 miles per hour × 5,280 feet per mile = 316,800 feet per hour, and dividing by 3,600 seconds per hour gives 88 feet per second. The strongest distractor, 880, results from dividing by 360 instead of 3,600, a place-value slip; 316,800 converts the distance but never converts hours to seconds."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"A bag contains 4 red, 5 blue, and 6 green marbles. If one marble is drawn at random, what is the probability that it is NOT green?",
-   a:["2/5", "1/3", "3/5", "9/14"],
-   c:2, r:"There are 15 marbles in all, and 4 + 5 = 9 of them are not green, so P(not green) = 9/15 = 3/5; equivalently, 1 - 6/15 = 3/5. The strongest distractor, 2/5, is the probability that the marble IS green; 1/3 reflects the misconception that each of the three colors is equally likely regardless of how many marbles of each color the bag contains."},
-  {s:"MATH", d:"Teaching Mathematics",
-   q:"A first-grade teacher observes that when adding 5 + 3, several students count out five counters, count out three counters, and then recount the entire group starting from one. Which instructional focus is the most appropriate next step?",
-   a:["Teach students to count on from the larger addend ('five... six, seven, eight')", "Begin daily timed fact drills so students commit the sums to memory", "Introduce the vertical written algorithm for adding one-digit numbers", "Have students repeat the counting-all procedure with larger sets of counters"],
-   c:0, r:"Counting all is a normal early stage in the addition strategy progression; the developmentally next strategy is counting on from the larger addend, which is more efficient and supports later derived-fact strategies. Timed drills, the strongest distractor, push memorization before students have an efficient strategy to build on, which research on early number development, including the IES practice guides, cautions against."},
+  {
+    "s": "MATH",
+    "d": "Number Sense & Operations",
+    "q": "Evaluate: 36 - 12 ÷ 4 + 2 × 5",
+    "a": [
+      "40",
+      "23",
+      "16",
+      "43"
+    ],
+    "c": 3,
+    "r": "Compute division and multiplication first: 12 ÷ 4 = 3 and 2 × 5 = 10; then work left to right: 36 - 3 + 10 = 43. The strongest distractor, 23, comes from performing the addition before the subtraction, computing 36 - (3 + 10), a misreading of the order of operations that ranks addition above subtraction; 40 results from computing strictly left to right with no operation precedence at all."
+  },
+  {
+    "s": "MATH",
+    "d": "Ratios & Proportional Relationships",
+    "q": "In a school library, the ratio of fiction to nonfiction books is 5:3. If the library has 120 nonfiction books, how many books does it have in all?",
+    "a": [
+      "320",
+      "200",
+      "192",
+      "72"
+    ],
+    "c": 0,
+    "r": "Each ratio part represents 120 ÷ 3 = 40 books, so there are 5 × 40 = 200 fiction books and 200 + 120 = 320 books in all. The strongest distractor, 200, answers a different question, the number of fiction books only, and reflects stopping before combining the parts; 72 comes from multiplying 120 by 3/5, treating nonfiction as the larger ratio part."
+  },
+  {
+    "s": "MATH",
+    "d": "Rational & Real Numbers",
+    "q": "A pitcher contains 6 cups of lemonade. How many 3/4-cup servings can be poured from the pitcher?",
+    "a": [
+      "4 1/2",
+      "6 3/4",
+      "8",
+      "1/8"
+    ],
+    "c": 2,
+    "r": "The question asks how many groups of 3/4 are in 6: 6 ÷ 3/4 = 6 × 4/3 = 8 servings. The strongest distractor, 4 1/2, comes from multiplying 6 × 3/4 instead of dividing, the most common error when the divisor is a fraction; 1/8 results from inverting the dividend rather than the divisor."
+  },
+  {
+    "s": "MATH",
+    "d": "Rational & Real Numbers",
+    "q": "At 6 a.m. the temperature was -8°F. By noon it had risen 15 degrees, and by 9 p.m. it had fallen 6 degrees from its noon reading. What was the temperature at 9 p.m.?",
+    "a": [
+      "-1°F",
+      "1°F",
+      "13°F",
+      "29°F"
+    ],
+    "c": 1,
+    "r": "Rising 15 degrees from -8°F gives -8 + 15 = 7°F at noon, and falling 6 degrees gives 7 - 6 = 1°F. The strongest distractor, -1°F, reflects a sign error when the temperature crosses zero; 13°F comes from adding the 6-degree drop instead of subtracting it, and 29°F from adding all three magnitudes while ignoring the signs."
+  },
+  {
+    "s": "MATH",
+    "d": "Ratios & Proportional Relationships",
+    "q": "A school's enrollment grew from 480 students to 552 students in one year. What was the percent increase in enrollment?",
+    "a": [
+      "13%",
+      "15%",
+      "7.2%",
+      "72%"
+    ],
+    "c": 1,
+    "r": "The increase is 552 - 480 = 72 students, and percent change divides the change by the ORIGINAL amount: 72 ÷ 480 = 0.15 = 15%. The strongest distractor, 13%, divides the increase by the new amount (72 ÷ 552 ≈ 0.13), the classic percent-change error; 72% confuses the raw increase with a percent."
+  },
+  {
+    "s": "MATH",
+    "d": "Geometry & Measurement",
+    "q": "A circular garden has a diameter of 12 feet. Using 3.14 for pi, what is the approximate area of the garden?",
+    "a": [
+      "37.68 square feet",
+      "452.16 square feet",
+      "113.04 square feet",
+      "75.36 square feet"
+    ],
+    "c": 2,
+    "r": "The radius is half the diameter, 6 feet, so the area is approximately 3.14 × 6² = 3.14 × 36 = 113.04 square feet. The strongest distractor, 452.16, comes from squaring the diameter instead of the radius (3.14 × 144), which quadruples the area; 37.68 is the circumference (3.14 × 12), the most common formula mix-up."
+  },
+  {
+    "s": "MATH",
+    "d": "Algebra & Functions",
+    "q": "A taxi company charges a $3.00 pickup fee plus $2.50 per mile. If a ride costs $18.00 in total, how many miles was the ride?",
+    "a": [
+      "6 miles",
+      "7.2 miles",
+      "8.4 miles",
+      "9 miles"
+    ],
+    "c": 0,
+    "r": "The situation translates to 3 + 2.5m = 18, so 2.5m = 15 and m = 6 miles. The strongest distractor, 7.2, divides the full $18.00 by $2.50 without first removing the pickup fee, the signature two-step equation error; 8.4 adds the fee to the total instead of subtracting it before dividing, and 9 divides by $2.00 rather than $2.50."
+  },
+  {
+    "s": "MATH",
+    "d": "Geometry & Measurement",
+    "q": "A car travels at a constant speed of 60 miles per hour. What is its speed in feet per second? (1 mile = 5,280 feet)",
+    "a": [
+      "316,800 feet per second",
+      "60 feet per second",
+      "880 feet per second",
+      "88 feet per second"
+    ],
+    "c": 3,
+    "r": "Convert each unit separately: 60 miles per hour × 5,280 feet per mile = 316,800 feet per hour, and dividing by 3,600 seconds per hour gives 88 feet per second. The strongest distractor, 880, results from dividing by 360 instead of 3,600, a place-value slip; 316,800 converts the distance but never converts hours to seconds."
+  },
+  {
+    "s": "MATH",
+    "d": "Data, Statistics & Probability",
+    "q": "A bag contains 4 red, 5 blue, and 6 green marbles. If one marble is drawn at random, what is the probability that it is NOT green?",
+    "a": [
+      "2/5",
+      "1/3",
+      "3/5",
+      "9/14"
+    ],
+    "c": 2,
+    "r": "There are 15 marbles in all, and 4 + 5 = 9 of them are not green, so P(not green) = 9/15 = 3/5; equivalently, 1 - 6/15 = 3/5. The strongest distractor, 2/5, is the probability that the marble IS green; 1/3 reflects the misconception that each of the three colors is equally likely regardless of how many marbles of each color the bag contains."
+  },
+  {
+    "s": "MATH",
+    "d": "Teaching Mathematics",
+    "q": "A first-grade teacher observes that when adding 5 + 3, several students count out five counters, count out three counters, and then recount the entire group starting from one. Which instructional focus is the most appropriate next step?",
+    "a": [
+      "Teach students to count on from the larger addend ('five... six, seven, eight')",
+      "Begin daily timed fact drills so students commit the sums to memory",
+      "Introduce the vertical written algorithm for adding one-digit numbers",
+      "Have students repeat the counting-all procedure with larger sets of counters"
+    ],
+    "c": 0,
+    "r": "Counting all is a normal early stage in the addition strategy progression; the developmentally next strategy is counting on from the larger addend, which is more efficient and supports later derived-fact strategies. Timed drills, the strongest distractor, push memorization before students have an efficient strategy to build on, which research on early number development, including the IES practice guides, cautions against."
+  }
 ];
 
 const POSTTEST = [
-  {s:"MATH", d:"Number Sense & Operations",
-   q:"Which expression shows the prime factorization of 360?",
-   a:["2² × 3² × 10", "2³ × 3² × 5", "2³ × 3 × 5", "2² × 3³ × 5"],
-   c:1, r:"Factoring completely gives 360 = 8 × 45 = 2³ × 3² × 5, which checks because 8 × 9 × 5 = 360 and every factor is prime. The strongest distractor, 2² × 3² × 10, also equals 360, but it is not a prime factorization because 10 is composite; 2³ × 3 × 5 equals only 120, and 2² × 3³ × 5 equals 540."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"On a map, 1.5 inches represents 20 miles. Two towns are 5.25 inches apart on the map. What is the actual distance between the towns?",
-   a:["105 miles", "13 1/3 miles", "70 miles", "157.5 miles"],
-   c:2, r:"The map distance is 5.25 ÷ 1.5 = 3.5 scale units, and 3.5 × 20 = 70 miles; equivalently, the unit rate is 20 ÷ 1.5 = 13 1/3 miles per inch, and 5.25 × 13 1/3 = 70. The strongest distractor, 105, treats the scale as 1 inch = 20 miles and ignores the 1.5; 13 1/3 stops at the unit rate without applying it to the 5.25-inch distance."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"Compute: 4 1/3 - 1 3/4",
-   a:["2 7/12", "3 5/12", "2 5/12", "3 7/12"],
-   c:0, r:"Using twelfths, 4 1/3 = 4 4/12 and 1 3/4 = 1 9/12; since 4/12 is less than 9/12, regroup: 3 16/12 - 1 9/12 = 2 7/12. The strongest distractor, 3 5/12, comes from subtracting the smaller fraction from the larger regardless of order (3/4 - 1/3 = 5/12) while subtracting the whole numbers, the classic smaller-from-larger error carried over from whole-number subtraction."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"A tablet is on sale for $156 after a 35% discount. What was the original price?",
-   a:["$210.60", "$191.00", "$445.71", "$240.00"],
-   c:3, r:"The sale price represents 65% of the original, so the original price is 156 ÷ 0.65 = $240, which checks because 35% of 240 is 84 and 240 - 84 = 156. The strongest distractor, $210.60, adds 35% of the SALE price back (156 × 1.35), which fails because the discount was taken from the larger original price; $445.71 divides by the discount rate 0.35 instead of the remaining 0.65."},
-  {s:"MATH", d:"Ratios, Proportions & the Number System",
-   q:"Evaluate: -5 - (-9) + (-3)",
-   a:["-17", "7", "1", "-1"],
-   c:2, r:"Subtracting a negative adds its opposite: -5 - (-9) + (-3) = -5 + 9 - 3 = 1. The strongest distractor, -17, treats -(-9) as -9 and computes -5 - 9 - 3, the most common double-negative error; 7 comes from additionally changing the final -3 to +3."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"The angles of a triangle measure (2x)°, (3x)°, and (4x)°. What is the measure of the largest angle?",
-   a:["80°", "20°", "40°", "60°"],
-   c:0, r:"The angle sum of a triangle is 180°, so 2x + 3x + 4x = 9x = 180 and x = 20; the largest angle is 4x = 80°. The strongest distractor, 20°, stops after solving for x without answering the question asked, the most common multi-step algebra error; 40° and 60° are the measures of the other two angles."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"A cube-shaped storage box has edges of 5 inches. How many square inches of cardboard are needed to cover all of its faces with no overlap?",
-   a:["125 square inches", "25 square inches", "100 square inches", "150 square inches"],
-   c:3, r:"Covering the box requires its surface area, which for a cube is 6 times the area of one face: 6 × (5 × 5) = 150 square inches. The strongest distractor, 125, is the volume (5³), the classic surface area-volume confusion cued by the repeated edge length; 100 counts only the four lateral faces, omitting the top and bottom."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"A student scored 78, 85, 92, and 81 on four tests. What must the student score on the fifth test to have a mean of exactly 85 for all five tests?",
-   a:["85", "89", "84", "90"],
-   c:1, r:"A mean of 85 across five tests requires 5 × 85 = 425 total points; the first four tests total 78 + 85 + 92 + 81 = 336, so the fifth score must be 425 - 336 = 89. The strongest distractor, 85, assumes that scoring the desired mean is sufficient, ignoring that the current mean (336 ÷ 4 = 84) sits below the target and must be pulled up by a score above 85."},
-  {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-   q:"A function table shows that when x = 1, y = 7; when x = 2, y = 11; when x = 3, y = 15; and when x = 4, y = 19. Which rule describes the function?",
-   a:["y = x + 6", "y = 4x + 3", "y = 3x + 4", "y = 7x"],
-   c:1, r:"The outputs increase by 4 for each increase of 1 in x, so the rate of change is 4; since 4(1) + 3 = 7, the rule is y = 4x + 3, which checks for all four pairs. The strongest distractors, y = x + 6 and y = 3x + 4, each fit only the first pair (1 + 6 = 7 and 3 + 4 = 7) and fail at x = 2; a rule must be verified against every row of the table."},
-  {s:"MATH", d:"Teaching Mathematics",
-   q:"A fifth grader insists that 'multiplying always makes a number bigger' and concludes that 8 × 1/2 = 4 must be wrong. Which instructional response most directly addresses the misconception?",
-   a:["State the rule that multiplying by a number less than one produces a smaller product", "Return to whole-number multiplication practice until the basic facts are more secure", "Demonstrate the standard algorithm for multiplying a whole number by a fraction", "Use an area or grouping model to show 8 × 1/2 as taking one-half of a group of 8"],
-   c:3, r:"The belief comes from overgeneralizing whole-number multiplication, so the student needs a conceptual model in which multiplication acts as scaling or taking part of a group; an area or grouping model makes visible why 8 × 1/2 = 4 is reasonable. Simply stating the rule, the strongest distractor, replaces one memorized claim with another without rebuilding the meaning of the operation, leaving the underlying whole-number model of multiplication untouched."},
+  {
+    "s": "MATH",
+    "d": "Number Sense & Operations",
+    "q": "Which expression shows the prime factorization of 360?",
+    "a": [
+      "2² × 3² × 10",
+      "2³ × 3² × 5",
+      "2³ × 3 × 5",
+      "2² × 3³ × 5"
+    ],
+    "c": 1,
+    "r": "Factoring completely gives 360 = 8 × 45 = 2³ × 3² × 5, which checks because 8 × 9 × 5 = 360 and every factor is prime. The strongest distractor, 2² × 3² × 10, also equals 360, but it is not a prime factorization because 10 is composite; 2³ × 3 × 5 equals only 120, and 2² × 3³ × 5 equals 540."
+  },
+  {
+    "s": "MATH",
+    "d": "Ratios & Proportional Relationships",
+    "q": "On a map, 1.5 inches represents 20 miles. Two towns are 5.25 inches apart on the map. What is the actual distance between the towns?",
+    "a": [
+      "105 miles",
+      "13 1/3 miles",
+      "70 miles",
+      "157.5 miles"
+    ],
+    "c": 2,
+    "r": "The map distance is 5.25 ÷ 1.5 = 3.5 scale units, and 3.5 × 20 = 70 miles; equivalently, the unit rate is 20 ÷ 1.5 = 13 1/3 miles per inch, and 5.25 × 13 1/3 = 70. The strongest distractor, 105, treats the scale as 1 inch = 20 miles and ignores the 1.5; 13 1/3 stops at the unit rate without applying it to the 5.25-inch distance."
+  },
+  {
+    "s": "MATH",
+    "d": "Rational & Real Numbers",
+    "q": "Compute: 4 1/3 - 1 3/4",
+    "a": [
+      "2 7/12",
+      "3 5/12",
+      "2 5/12",
+      "3 7/12"
+    ],
+    "c": 0,
+    "r": "Using twelfths, 4 1/3 = 4 4/12 and 1 3/4 = 1 9/12; since 4/12 is less than 9/12, regroup: 3 16/12 - 1 9/12 = 2 7/12. The strongest distractor, 3 5/12, comes from subtracting the smaller fraction from the larger regardless of order (3/4 - 1/3 = 5/12) while subtracting the whole numbers, the classic smaller-from-larger error carried over from whole-number subtraction."
+  },
+  {
+    "s": "MATH",
+    "d": "Ratios & Proportional Relationships",
+    "q": "A tablet is on sale for $156 after a 35% discount. What was the original price?",
+    "a": [
+      "$210.60",
+      "$191.00",
+      "$445.71",
+      "$240.00"
+    ],
+    "c": 3,
+    "r": "The sale price represents 65% of the original, so the original price is 156 ÷ 0.65 = $240, which checks because 35% of 240 is 84 and 240 - 84 = 156. The strongest distractor, $210.60, adds 35% of the SALE price back (156 × 1.35), which fails because the discount was taken from the larger original price; $445.71 divides by the discount rate 0.35 instead of the remaining 0.65."
+  },
+  {
+    "s": "MATH",
+    "d": "Rational & Real Numbers",
+    "q": "Evaluate: -5 - (-9) + (-3)",
+    "a": [
+      "-17",
+      "7",
+      "1",
+      "-1"
+    ],
+    "c": 2,
+    "r": "Subtracting a negative adds its opposite: -5 - (-9) + (-3) = -5 + 9 - 3 = 1. The strongest distractor, -17, treats -(-9) as -9 and computes -5 - 9 - 3, the most common double-negative error; 7 comes from additionally changing the final -3 to +3."
+  },
+  {
+    "s": "MATH",
+    "d": "Geometry & Measurement",
+    "q": "The angles of a triangle measure (2x)°, (3x)°, and (4x)°. What is the measure of the largest angle?",
+    "a": [
+      "80°",
+      "20°",
+      "40°",
+      "60°"
+    ],
+    "c": 0,
+    "r": "The angle sum of a triangle is 180°, so 2x + 3x + 4x = 9x = 180 and x = 20; the largest angle is 4x = 80°. The strongest distractor, 20°, stops after solving for x without answering the question asked, the most common multi-step algebra error; 40° and 60° are the measures of the other two angles."
+  },
+  {
+    "s": "MATH",
+    "d": "Geometry & Measurement",
+    "q": "A cube-shaped storage box has edges of 5 inches. How many square inches of cardboard are needed to cover all of its faces with no overlap?",
+    "a": [
+      "125 square inches",
+      "25 square inches",
+      "100 square inches",
+      "150 square inches"
+    ],
+    "c": 3,
+    "r": "Covering the box requires its surface area, which for a cube is 6 times the area of one face: 6 × (5 × 5) = 150 square inches. The strongest distractor, 125, is the volume (5³), the classic surface area-volume confusion cued by the repeated edge length; 100 counts only the four lateral faces, omitting the top and bottom."
+  },
+  {
+    "s": "MATH",
+    "d": "Data, Statistics & Probability",
+    "q": "A student scored 78, 85, 92, and 81 on four tests. What must the student score on the fifth test to have a mean of exactly 85 for all five tests?",
+    "a": [
+      "85",
+      "89",
+      "84",
+      "90"
+    ],
+    "c": 1,
+    "r": "A mean of 85 across five tests requires 5 × 85 = 425 total points; the first four tests total 78 + 85 + 92 + 81 = 336, so the fifth score must be 425 - 336 = 89. The strongest distractor, 85, assumes that scoring the desired mean is sufficient, ignoring that the current mean (336 ÷ 4 = 84) sits below the target and must be pulled up by a score above 85."
+  },
+  {
+    "s": "MATH",
+    "d": "Algebra & Functions",
+    "q": "A function table shows that when x = 1, y = 7; when x = 2, y = 11; when x = 3, y = 15; and when x = 4, y = 19. Which rule describes the function?",
+    "a": [
+      "y = x + 6",
+      "y = 4x + 3",
+      "y = 3x + 4",
+      "y = 7x"
+    ],
+    "c": 1,
+    "r": "The outputs increase by 4 for each increase of 1 in x, so the rate of change is 4; since 4(1) + 3 = 7, the rule is y = 4x + 3, which checks for all four pairs. The strongest distractors, y = x + 6 and y = 3x + 4, each fit only the first pair (1 + 6 = 7 and 3 + 4 = 7) and fail at x = 2; a rule must be verified against every row of the table."
+  },
+  {
+    "s": "MATH",
+    "d": "Teaching Mathematics",
+    "q": "A fifth grader insists that 'multiplying always makes a number bigger' and concludes that 8 × 1/2 = 4 must be wrong. Which instructional response most directly addresses the misconception?",
+    "a": [
+      "State the rule that multiplying by a number less than one produces a smaller product",
+      "Return to whole-number multiplication practice until the basic facts are more secure",
+      "Demonstrate the standard algorithm for multiplying a whole number by a fraction",
+      "Use an area or grouping model to show 8 × 1/2 as taking one-half of a group of 8"
+    ],
+    "c": 3,
+    "r": "The belief comes from overgeneralizing whole-number multiplication, so the student needs a conceptual model in which multiplication acts as scaling or taking part of a group; an area or grouping model makes visible why 8 × 1/2 = 4 is reasonable. Simply stating the rule, the strongest distractor, replaces one memorized claim with another without rebuilding the meaning of the operation, leaving the underlying whole-number model of multiplication untouched."
+  }
 ];
 
 const MODULES = {
   "Number Sense & Operations": {
-    icon: "🔢",
-    concepts: [
-      { title: "Place Value in the Base-Ten System", body: "Each place in a base-ten numeral is worth 10 times the place to its right and one-tenth of the place to its left, and this relationship extends symmetrically across the decimal point. Expect items comparing the values of the same digit in different positions: a 5 in the thousands place (5,000) is 100 times a 5 in the tens place (50), found by dividing the actual values, not by counting digits in the numeral. Reading decimals by place value (0.084 = 84 thousandths) and writing numbers in expanded form are also tested." },
-      { title: "Properties of Operations", body: "The commutative (a + b = b + a) and associative ((a + b) + c = a + (b + c)) properties reorder and regroup; the distributive property a(b + c) = ab + ac is the only one that breaks a factor apart, and it underlies mental-math strategies like 7 × 98 = 7 × 100 - 7 × 2 as well as the partial products in the standard multiplication algorithm. Identity elements are 0 for addition and 1 for multiplication; subtraction and division are neither commutative nor associative. Exam items typically show a student's computation strategy and ask which property justifies it." },
-      { title: "Order of Operations", body: "Evaluate grouping symbols first, then exponents, then multiplication AND division together from left to right, then addition AND subtraction together from left to right. The two most-tested traps are treating multiplication as outranking division (48 ÷ 6 × 2 equals 16, not 4) and performing addition before subtraction (36 - 3 + 10 equals 43, not 23); also watch for 3² misread as 3 × 2." },
-      { title: "Factors, Multiples, and Primes", body: "The greatest common factor (GCF) answers 'largest equal groups with nothing left over,' while the least common multiple (LCM) answers 'when do two repeating cycles align again'; GCF/LCM word problems hinge on choosing the right one. Find both from prime factorizations: the GCF takes the lowest power of each shared prime, the LCM the highest power of every prime that appears. A prime factorization must contain only primes; an expression like 2² × 3² × 10 can equal the target number and still be wrong because 10 is composite." },
-      { title: "Estimation and Mental Computation", body: "Front-end estimation, rounding, and compatible numbers (25 × 16 = 25 × 4 × 4 = 400) allow quick reasonableness checks, and NYSTCE items often ask which estimate or strategy is valid rather than for an exact answer. Compensation strategies preserve structure: in addition, adding to one addend while subtracting the same amount from the other preserves the sum; in subtraction, adding the same amount to BOTH numbers preserves the difference." },
-      { title: "Understanding Standard Algorithms", body: "The standard algorithms are condensed place-value reasoning: 'carrying' records a regrouped ten, the partial products in multi-digit multiplication are the distributive property written vertically, and long division repeatedly subtracts place-value chunks (the logic made visible by partial quotients). Items may present a nonstandard but valid student algorithm and ask why it works, or present a buggy algorithm (such as always subtracting the smaller digit from the larger regardless of position) and ask the candidate to diagnose the flaw." },
+    "icon": "🔢",
+    "concepts": [
+      {
+        "title": "Place Value in the Base-Ten System",
+        "body": "Each place in a base-ten numeral is worth 10 times the place to its right and one-tenth of the place to its left, and this relationship extends symmetrically across the decimal point. Expect items comparing the values of the same digit in different positions: a 5 in the thousands place (5,000) is 100 times a 5 in the tens place (50), found by dividing the actual values, not by counting digits in the numeral. Reading decimals by place value (0.084 = 84 thousandths) and writing numbers in expanded form are also tested."
+      },
+      {
+        "title": "Properties of Operations",
+        "body": "The commutative (a + b = b + a) and associative ((a + b) + c = a + (b + c)) properties reorder and regroup; the distributive property a(b + c) = ab + ac is the only one that breaks a factor apart, and it underlies mental-math strategies like 7 × 98 = 7 × 100 - 7 × 2 as well as the partial products in the standard multiplication algorithm. Identity elements are 0 for addition and 1 for multiplication; subtraction and division are neither commutative nor associative. Exam items typically show a student's computation strategy and ask which property justifies it."
+      },
+      {
+        "title": "Order of Operations",
+        "body": "Evaluate grouping symbols first, then exponents, then multiplication AND division together from left to right, then addition AND subtraction together from left to right. The two most-tested traps are treating multiplication as outranking division (48 ÷ 6 × 2 equals 16, not 4) and performing addition before subtraction (36 - 3 + 10 equals 43, not 23); also watch for 3² misread as 3 × 2."
+      },
+      {
+        "title": "Factors, Multiples, and Primes",
+        "body": "The greatest common factor (GCF) answers 'largest equal groups with nothing left over,' while the least common multiple (LCM) answers 'when do two repeating cycles align again'; GCF/LCM word problems hinge on choosing the right one. Find both from prime factorizations: the GCF takes the lowest power of each shared prime, the LCM the highest power of every prime that appears. A prime factorization must contain only primes; an expression like 2² × 3² × 10 can equal the target number and still be wrong because 10 is composite."
+      },
+      {
+        "title": "Estimation and Mental Computation",
+        "body": "Front-end estimation, rounding, and compatible numbers (25 × 16 = 25 × 4 × 4 = 400) allow quick reasonableness checks, and NYSTCE items often ask which estimate or strategy is valid rather than for an exact answer. Compensation strategies preserve structure: in addition, adding to one addend while subtracting the same amount from the other preserves the sum; in subtraction, adding the same amount to BOTH numbers preserves the difference."
+      },
+      {
+        "title": "Understanding Standard Algorithms",
+        "body": "The standard algorithms are condensed place-value reasoning: 'carrying' records a regrouped ten, the partial products in multi-digit multiplication are the distributive property written vertically, and long division repeatedly subtracts place-value chunks (the logic made visible by partial quotients). Items may present a nonstandard but valid student algorithm and ask why it works, or present a buggy algorithm (such as always subtracting the smaller digit from the larger regardless of position) and ask the candidate to diagnose the flaw."
+      }
     ],
-    practice: [
-      {s:"MATH", d:"Number Sense & Operations",
-       q:"The value of the digit 5 in 35,842 is how many times as great as the value of the digit 5 in 12,358?",
-       a:["100 times as great", "1,000 times as great", "10 times as great", "10,000 times as great"],
-       c:0, r:"In 35,842 the 5 is in the thousands place, with a value of 5,000; in 12,358 it is in the tens place, with a value of 50. Since 5,000 ÷ 50 = 100, the first 5 is 100 times as great. Candidates who choose 1,000 are typically counting digit positions in the numerals rather than comparing the actual place values by division."},
-      {s:"MATH", d:"Number Sense & Operations",
-       q:"A third-grade student computes 7 × 98 mentally by finding (7 × 100) - (7 × 2). Which property of operations justifies this strategy?",
-       a:["The associative property, which regroups the factors", "The distributive property, which multiplies across a difference", "The commutative property, which reorders the factors", "The identity property, which multiplies a number by one"],
-       c:1, r:"Rewriting 98 as (100 - 2) and multiplying each part by 7 applies the distributive property: 7 × (100 - 2) = 7 × 100 - 7 × 2. The associative property is the strongest distractor, but it only regroups factors within a product, as in (25 × 4) × 7; it never breaks one factor into a sum or difference."},
-      {s:"MATH", d:"Number Sense & Operations",
-       q:"A PTA volunteer has 36 pencils and 48 stickers to assemble into identical goody bags with nothing left over. What is the greatest number of bags she can make?",
-       a:["6 bags", "4 bags", "144 bags", "12 bags"],
-       c:3, r:"The greatest number of identical bags is the greatest common factor of 36 and 48. Since 36 = 2² × 3² and 48 = 2⁴ × 3, the GCF is 2² × 3 = 12, giving bags of 3 pencils and 4 stickers each. Choosing 144 reflects the most common error, computing the least common multiple instead of the GCF; 6 and 4 are common factors but not the greatest one."},
-      {s:"MATH", d:"Number Sense & Operations",
-       q:"Evaluate: 48 ÷ 6 × 2 + 3²",
-       a:["13", "22", "25", "19"],
-       c:2, r:"Division and multiplication are performed left to right: 48 ÷ 6 = 8, then 8 × 2 = 16; adding 3² = 9 gives 25. The strongest distractor, 13, comes from multiplying 6 × 2 first (48 ÷ 12 = 4, plus 9), a classic misreading of the order of operations that treats multiplication as outranking division; 22 results from computing 3² as 3 × 2 = 6."},
-    ],
+    "practice": [
+      {
+        "s": "MATH",
+        "d": "Number Sense & Operations",
+        "q": "The value of the digit 5 in 35,842 is how many times as great as the value of the digit 5 in 12,358?",
+        "a": [
+          "100 times as great",
+          "1,000 times as great",
+          "10 times as great",
+          "10,000 times as great"
+        ],
+        "c": 0,
+        "r": "In 35,842 the 5 is in the thousands place, with a value of 5,000; in 12,358 it is in the tens place, with a value of 50. Since 5,000 ÷ 50 = 100, the first 5 is 100 times as great. Candidates who choose 1,000 are typically counting digit positions in the numerals rather than comparing the actual place values by division."
+      },
+      {
+        "s": "MATH",
+        "d": "Number Sense & Operations",
+        "q": "A third-grade student computes 7 × 98 mentally by finding (7 × 100) - (7 × 2). Which property of operations justifies this strategy?",
+        "a": [
+          "The associative property, which regroups the factors",
+          "The distributive property, which multiplies across a difference",
+          "The commutative property, which reorders the factors",
+          "The identity property, which multiplies a number by one"
+        ],
+        "c": 1,
+        "r": "Rewriting 98 as (100 - 2) and multiplying each part by 7 applies the distributive property: 7 × (100 - 2) = 7 × 100 - 7 × 2. The associative property is the strongest distractor, but it only regroups factors within a product, as in (25 × 4) × 7; it never breaks one factor into a sum or difference."
+      },
+      {
+        "s": "MATH",
+        "d": "Number Sense & Operations",
+        "q": "A PTA volunteer has 36 pencils and 48 stickers to assemble into identical goody bags with nothing left over. What is the greatest number of bags she can make?",
+        "a": [
+          "6 bags",
+          "4 bags",
+          "144 bags",
+          "12 bags"
+        ],
+        "c": 3,
+        "r": "The greatest number of identical bags is the greatest common factor of 36 and 48. Since 36 = 2² × 3² and 48 = 2⁴ × 3, the GCF is 2² × 3 = 12, giving bags of 3 pencils and 4 stickers each. Choosing 144 reflects the most common error, computing the least common multiple instead of the GCF; 6 and 4 are common factors but not the greatest one."
+      },
+      {
+        "s": "MATH",
+        "d": "Number Sense & Operations",
+        "q": "Evaluate: 48 ÷ 6 × 2 + 3²",
+        "a": [
+          "13",
+          "22",
+          "25",
+          "19"
+        ],
+        "c": 2,
+        "r": "Division and multiplication are performed left to right: 48 ÷ 6 = 8, then 8 × 2 = 16; adding 3² = 9 gives 25. The strongest distractor, 13, comes from multiplying 6 × 2 first (48 ÷ 12 = 4, plus 9), a classic misreading of the order of operations that treats multiplication as outranking division; 22 results from computing 3² as 3 × 2 = 6."
+      }
+    ]
   },
-  "Ratios, Proportions & the Number System": {
-    icon: "⚖️",
-    concepts: [
-      { title: "Ratio Reasoning and Equivalent Ratios", body: "A ratio a:b compares two quantities multiplicatively, and equivalent ratios come from multiplying or dividing both parts by the same factor, often organized in ratio tables or tape diagrams. In part-to-part problems (fiction:nonfiction = 5:3), first find the value of one part, then scale up; the total corresponds to the SUM of the parts (8 parts here), a step candidates frequently skip when the question asks for the whole." },
-      { title: "Unit Rates and Complex Fractions", body: "A unit rate is the amount per one unit of the second quantity and is always found by division; with fractional quantities the computation is a complex fraction, as in 2 1/2 miles in 3/4 hour = 5/2 ÷ 3/4 = 10/3 miles per hour. The dominant error is multiplying the two quantities instead of dividing. Comparing prices, speeds, or recipe strengths almost always means computing and comparing unit rates." },
-      { title: "Proportional Relationships", body: "A relationship is proportional only if y/x is the same constant for every pair, equivalently y = kx where k is the constant of proportionality; its graph is a straight line through the origin. Relationships of the form y = kx + b with b ≠ 0 are linear but NOT proportional. Always verify a candidate equation against every row of a table, since distractors are built to fit only the first row." },
-      { title: "Percent Problems", body: "Translate percent situations into part = percent × whole and identify which piece is unknown. Percent change always divides the change by the ORIGINAL amount, and successive percents multiply (25% off then 8% tax means × 0.75 then × 1.08), never simply add or subtract. To recover an original price after a discount, divide the sale price by (1 - discount rate); dividing by the discount rate itself is a heavily tested error." },
-      { title: "Fraction Operations and Number Sense", body: "Addition and subtraction require common denominators, and only the numerators combine; mixed-number subtraction often requires regrouping, as in 4 1/3 = 3 16/12. Multiplication multiplies straight across, while division multiplies by the reciprocal of the DIVISOR and answers 'how many groups of the divisor fit in the dividend?' The smaller-from-larger bug and adding both numerators and denominators (1/4 + 2/4 = 3/8) are documented misconceptions that appear as distractors." },
-      { title: "Fractions, Decimals, and Percents as One System", body: "Every rational number has fraction, decimal, and percent forms (3/5 = 0.6 = 60%), and ordering a mixed set requires converting to one common form first. Benchmark fractions (1/4, 1/2, 3/4) speed comparisons. A fraction in lowest terms produces a terminating decimal exactly when its denominator's prime factors are only 2s and 5s; all other denominators produce repeating decimals." },
-      { title: "Integers and the Rational Number System", body: "Negative numbers are ordered by position on the number line, not by absolute value: -0.8 < -3/4 because -0.8 lies farther left. Subtracting a number is adding its opposite, so -5 - (-9) = 4, and absolute value gives distance from zero. NYSTCE wraps these skills in signed real-world contexts: temperature changes, elevation above and below sea level, and account balances." },
+  "Ratios & Proportional Relationships": {
+    "icon": "⚖️",
+    "concepts": [
+      {
+        "title": "Ratio Reasoning and Equivalent Ratios",
+        "body": "A ratio a:b compares two quantities multiplicatively, and equivalent ratios come from multiplying or dividing both parts by the same factor, often organized in ratio tables or tape diagrams. In part-to-part problems (fiction:nonfiction = 5:3), first find the value of one part, then scale up; the total corresponds to the SUM of the parts (8 parts here), a step candidates frequently skip when the question asks for the whole."
+      },
+      {
+        "title": "Unit Rates and Complex Fractions",
+        "body": "A unit rate is the amount per one unit of the second quantity and is always found by division; with fractional quantities the computation is a complex fraction, as in 2 1/2 miles in 3/4 hour = 5/2 ÷ 3/4 = 10/3 miles per hour. The dominant error is multiplying the two quantities instead of dividing. Comparing prices, speeds, or recipe strengths almost always means computing and comparing unit rates."
+      },
+      {
+        "title": "Proportional Relationships",
+        "body": "A relationship is proportional only if y/x is the same constant for every pair, equivalently y = kx where k is the constant of proportionality; its graph is a straight line through the origin. Relationships of the form y = kx + b with b ≠ 0 are linear but NOT proportional. Always verify a candidate equation against every row of a table, since distractors are built to fit only the first row."
+      },
+      {
+        "title": "Slope and Linear Equations",
+        "body": "Slope is the constant rate of change of a non-vertical line: the change in y divided by the change in x between any two of its points; a horizontal line has a slope of 0, and a vertical line has no defined slope. The ratio is the same for every pair of points because the right triangles drawn between points on a line are similar, so their vertical and horizontal legs are proportional. A proportional relationship y = kx is a line through the origin whose slope is the unit rate k, and y = mx + b shifts that line so it crosses the y-axis at b. Tested errors include inverting the ratio (run over rise) and subtracting the coordinates in different orders in the numerator and denominator, which flips the sign."
+      },
+      {
+        "title": "Percent Problems",
+        "body": "Translate percent situations into part = percent × whole and identify which piece is unknown. Percent change always divides the change by the ORIGINAL amount, and successive percents multiply (25% off then 8% tax means × 0.75 then × 1.08), never simply add or subtract. To recover an original price after a discount, divide the sale price by (1 - discount rate); dividing by the discount rate itself is a heavily tested error."
+      },
+      {
+        "title": "Multistep Percent Applications",
+        "body": "Simple interest is I = Prt, with the rate written as a decimal and the time in years, so $1,200 at 3.5% for 4 years earns 1,200 × 0.035 × 4 = $168. A commission, tip, tax, or markup is a percent of a base amount, and the first question is always which amount the percent is taken of. Percent error compares the size of a mistake with the true value: |estimate - actual| ÷ actual. In multistep problems, label what each number represents before computing, because the usual distractors report an intermediate result (the interest instead of the balance, or the commission instead of total pay)."
+      }
     ],
-    practice: [
-      {s:"MATH", d:"Ratios, Proportions & the Number System",
-       q:"Maria walks 2 1/2 miles in 3/4 of an hour. At this rate, what is her speed in miles per hour?",
-       a:["1 7/8 miles per hour", "3 1/4 miles per hour", "1 3/4 miles per hour", "3 1/3 miles per hour"],
-       c:3, r:"A unit rate divides distance by time: 2 1/2 ÷ 3/4 = 5/2 × 4/3 = 10/3 = 3 1/3 miles per hour. The strongest distractor, 1 7/8, comes from multiplying 5/2 × 3/4 instead of dividing, the most common complex-fraction error; 3 1/4 results from adding the two quantities and 1 3/4 from subtracting them."},
-      {s:"MATH", d:"Ratios, Proportions & the Number System",
-       q:"A jacket priced at $80 is marked 25% off. An 8% sales tax is then applied to the discounted price. What is the total cost of the jacket?",
-       a:["$64.80", "$60.00", "$66.40", "$55.20"],
-       c:0, r:"The discounted price is 80 × 0.75 = $60.00, and applying 8% tax to that amount gives 60 × 1.08 = $64.80. The strongest distractor, $66.40, computes the tax on the original $80 price ($6.40) instead of the discounted price; $60.00 omits the tax entirely, and $55.20 subtracts the tax rather than adding it. Successive percents must be applied multiplicatively, each to the running total."},
-      {s:"MATH", d:"Ratios, Proportions & the Number System",
-       q:"Which list orders -3/4, 0.6, -0.8, and 2/5 from least to greatest?",
-       a:["-3/4, -0.8, 2/5, 0.6", "2/5, 0.6, -3/4, -0.8", "-0.8, -3/4, 2/5, 0.6", "-0.8, -3/4, 0.6, 2/5"],
-       c:2, r:"Converting to decimals gives -0.75, 0.6, -0.8, and 0.4, so the correct order is -0.8 < -0.75 < 0.4 < 0.6. The strongest distractor places -3/4 before -0.8, the documented misconception of ordering negative numbers by absolute value as if they were positive; the last option correctly orders the negatives but treats 2/5 (0.4) as greater than 0.6."},
-      {s:"MATH", d:"Ratios, Proportions & the Number System",
-       q:"A table shows that y = 5 when x = 2, y = 10 when x = 4, and y = 15 when x = 6. Which equation represents the relationship between x and y?",
-       a:["y = x + 3", "y = 2.5x", "y = 5x", "y = x + 2.5"],
-       c:1, r:"Each y-value is 2.5 times its x-value (5 ÷ 2 = 10 ÷ 4 = 15 ÷ 6 = 2.5), so the constant of proportionality is 2.5 and the equation is y = 2.5x. The strongest distractor, y = x + 3, fits only the first pair (2 + 3 = 5) and fails at x = 4, where it gives 7 rather than 10; a rule must be checked against every row of the table, not just the first."},
-    ],
+    "practice": [
+      {
+        "s": "MATH",
+        "d": "Ratios & Proportional Relationships",
+        "q": "Maria walks 2 1/2 miles in 3/4 of an hour. At this rate, what is her speed in miles per hour?",
+        "a": [
+          "1 7/8 miles per hour",
+          "3 1/4 miles per hour",
+          "1 3/4 miles per hour",
+          "3 1/3 miles per hour"
+        ],
+        "c": 3,
+        "r": "A unit rate divides distance by time: 2 1/2 ÷ 3/4 = 5/2 × 4/3 = 10/3 = 3 1/3 miles per hour. The strongest distractor, 1 7/8, comes from multiplying 5/2 × 3/4 instead of dividing, the most common complex-fraction error; 3 1/4 results from adding the two quantities and 1 3/4 from subtracting them."
+      },
+      {
+        "s": "MATH",
+        "d": "Ratios & Proportional Relationships",
+        "q": "A jacket priced at $80 is marked 25% off. An 8% sales tax is then applied to the discounted price. What is the total cost of the jacket?",
+        "a": [
+          "$64.80",
+          "$60.00",
+          "$66.40",
+          "$55.20"
+        ],
+        "c": 0,
+        "r": "The discounted price is 80 × 0.75 = $60.00, and applying 8% tax to that amount gives 60 × 1.08 = $64.80. The strongest distractor, $66.40, computes the tax on the original $80 price ($6.40) instead of the discounted price; $60.00 omits the tax entirely, and $55.20 subtracts the tax rather than adding it. Successive percents must be applied multiplicatively, each to the running total."
+      },
+      {
+        "s": "MATH",
+        "d": "Ratios & Proportional Relationships",
+        "q": "A table shows that y = 5 when x = 2, y = 10 when x = 4, and y = 15 when x = 6. Which equation represents the relationship between x and y?",
+        "a": [
+          "y = x + 3",
+          "y = 2.5x",
+          "y = 5x",
+          "y = x + 2.5"
+        ],
+        "c": 1,
+        "r": "Each y-value is 2.5 times its x-value (5 ÷ 2 = 10 ÷ 4 = 15 ÷ 6 = 2.5), so the constant of proportionality is 2.5 and the equation is y = 2.5x. The strongest distractor, y = x + 3, fits only the first pair (2 + 3 = 5) and fails at x = 4, where it gives 7 rather than 10; a rule must be checked against every row of the table, not just the first."
+      },
+      {
+        "s": "MATH",
+        "d": "Ratios & Proportional Relationships",
+        "q": "A paint color is made by mixing blue and yellow paint in a ratio of 2:5. How many quarts of blue paint are needed to make 21 quarts of the mixture?",
+        "a": [
+          "6 quarts",
+          "8.4 quarts",
+          "15 quarts",
+          "10.5 quarts"
+        ],
+        "c": 0,
+        "r": "The mixture has 2 + 5 = 7 equal parts, so each part is 21 ÷ 7 = 3 quarts and the blue paint is 2 × 3 = 6 quarts. The strongest distractor, 8.4 quarts, takes 2/5 of 21, treating the part-to-part ratio as if it were a part-to-whole fraction. 15 quarts is the amount of yellow paint, and 10.5 quarts simply halves the total."
+      }
+    ]
   },
-  "Algebra, Geometry, Measurement & Data": {
-    icon: "📐",
-    concepts: [
-      { title: "Expressions and Linear Equations", body: "Solving linear equations relies on inverse operations applied to both sides; when parentheses appear, distribute fully (3(x - 4) = 3x - 12, not 3x - 4) before collecting like terms, then check the solution by substitution. Two-step word problems with a fixed fee plus a rate translate to b + rx = total: subtract the fixed part FIRST, then divide by the rate; dividing the whole total by the rate is the signature error." },
-      { title: "Functions and Linear Patterns", body: "A function assigns exactly one output to each input. In a table with constant input steps, the constant difference between outputs is the rate of change (slope), so the rule has the form y = mx + b; find b by substituting any known pair, then verify against every row. Proportional functions are the special case b = 0, whose graphs pass through the origin." },
-      { title: "Perimeter, Area, and Circles", body: "Perimeter measures the boundary in linear units while area measures the interior in square units, and confusing the two is itself a tested error. Key formulas: rectangle A = lw, triangle A = (1/2)bh, parallelogram A = bh, circle A = πr² and C = πd. The dominant circle trap is squaring the diameter instead of the radius, which quadruples the area; composite figures are decomposed into these basic pieces." },
-      { title: "Surface Area and Volume", body: "Volume fills a solid and uses cubic units: prisms and cylinders use V = Bh where B is the base area, and a cube is V = s³. Surface area totals the areas of ALL faces: a cube has SA = 6s², and unfolding a prism into a net prevents missed faces. Three-dimensional unit conversions cube the linear factor: 1 liter = 1,000 cm³ and 1 m³ = 1,000,000 cm³, so applying a linear conversion factor to a volume is a classic error." },
-      { title: "The Coordinate Plane", body: "Points are ordered pairs (x, y), with quadrant sign patterns (+,+), (-,+), (-,-), (+,-) moving counterclockwise from Quadrant I. The distance between two points that share a y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values: from x = -2 to x = 4 is 6 units, not 2. Areas and perimeters of figures plotted on the plane combine these distances with the standard geometry formulas." },
-      { title: "Measurement and Unit Conversion", body: "Multiply when converting from larger units to smaller and divide in the other direction; customary anchors include 12 in = 1 ft, 3 ft = 1 yd, 5,280 ft = 1 mi, 16 oz = 1 lb, 8 fl oz = 1 c, 4 qt = 1 gal, while metric conversions move the decimal point. Rate conversions handle numerator and denominator separately: 60 mi/h × 5,280 ft/mi = 316,800 ft/h, then ÷ 3,600 s/h = 88 ft/s. Dimensional analysis, canceling units like common factors, prevents most conversion errors." },
-      { title: "Statistics and Probability", body: "The mean (sum ÷ count) is sensitive to outliers, while the median (middle of the ordered data) and mode are resistant, so a single low outlier drags the mean below the median. Backwards mean problems work from total points: a target mean of 85 on five tests requires 425 total points. Probability is favorable outcomes ÷ total equally likely outcomes, with P(not A) = 1 - P(A); outcomes are weighted by how many objects of each kind exist, not by how many categories there are." },
+  "Rational & Real Numbers": {
+    "icon": "➗",
+    "concepts": [
+      {
+        "title": "Fraction Operations and Number Sense",
+        "body": "Addition and subtraction require common denominators, and only the numerators combine; mixed-number subtraction often requires regrouping, as in 4 1/3 = 3 16/12. Multiplication multiplies straight across, while division multiplies by the reciprocal of the DIVISOR and answers 'how many groups of the divisor fit in the dividend?' The smaller-from-larger bug and adding both numerators and denominators (1/4 + 2/4 = 3/8) are documented misconceptions that appear as distractors."
+      },
+      {
+        "title": "Fractions, Decimals, and Percents as One System",
+        "body": "Every rational number has fraction, decimal, and percent forms (3/5 = 0.6 = 60%), and ordering a mixed set requires converting to one common form first. Benchmark fractions (1/4, 1/2, 3/4) speed comparisons. A fraction in lowest terms produces a terminating decimal exactly when its denominator's prime factors are only 2s and 5s; all other denominators produce repeating decimals."
+      },
+      {
+        "title": "Integers and the Rational Number System",
+        "body": "Negative numbers are ordered by position on the number line, not by absolute value: -0.8 < -3/4 because -0.8 lies farther left. Subtracting a number is adding its opposite, so -5 - (-9) = 4, and absolute value gives distance from zero. NYSTCE wraps these skills in signed real-world contexts: temperature changes, elevation above and below sea level, and account balances."
+      },
+      {
+        "title": "Integer Exponents and Scientific Notation",
+        "body": "Powers with the same base combine by simple rules: multiplying adds the exponents, dividing subtracts them, and raising a power to a power multiplies them. Any nonzero number to the zero power is 1, and a negative exponent means a reciprocal, so 4⁻² = 1/16, not -16. Scientific notation writes a number as a coefficient of at least 1 and less than 10 times a power of 10, as in 0.00052 = 5.2 × 10⁻⁴. To multiply numbers in scientific notation, multiply the coefficients and add the exponents, then readjust if the coefficient has left the 1-to-10 range: (3 × 10⁴)(5 × 10⁻⁷) = 15 × 10⁻³ = 1.5 × 10⁻²."
+      },
+      {
+        "title": "Square Roots, Cube Roots, and Radicals",
+        "body": "A square root undoes squaring and a cube root undoes cubing: √49 = 7 because 7² = 49, and the cube root of 64 is 4 because 4³ = 64. The equation x² = 25 has two solutions, 5 and -5, while the symbol √25 names only the positive root. To estimate a root that is not a whole number, bracket it between perfect squares: √50 lies between 7 and 8 because 49 < 50 < 64, and just above 7 because 50 is only 1 more than 49. Radicals simplify by factoring out perfect squares, so √12 = √4 × √3 = 2√3, and a root can be written as a fractional exponent, with √x equal to x raised to the 1/2 power. The signature errors are halving a number instead of taking its root and forgetting the negative solution of an equation."
+      },
+      {
+        "title": "Rational and Irrational Numbers",
+        "body": "A rational number can be written as a ratio of two integers with a nonzero denominator, and its decimal form either terminates or repeats; an irrational number cannot, and its decimal goes on forever without repeating. Square roots of whole numbers that are not perfect squares, such as √2 and √12, are irrational, and so is π; the common stand-ins 3.14 and 22/7 are rational approximations, not π itself. A repeating decimal converts to a fraction with algebra: if x = 0.3636..., then 100x = 36.3636..., and subtracting gives 99x = 36, so x = 36/99 = 4/11. Rational approximations place irrational numbers on the number line: √10 is a little more than 3 because 3² = 9, and since 3.1² = 9.61 and 3.2² = 10.24, √10 is between 3.1 and 3.2."
+      }
     ],
-    practice: [
-      {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-       q:"Solve for x: 3(x - 4) = 2x + 5",
-       a:["x = 9", "x = 17", "x = -7", "x = 17/5"],
-       c:1, r:"Distribute first: 3x - 12 = 2x + 5; subtracting 2x and adding 12 to both sides gives x = 17, which checks because 3(17 - 4) = 39 and 2(17) + 5 = 39. The strongest distractor, x = 9, comes from distributing the 3 to x but not to the -4 (writing 3x - 4 = 2x + 5), the most common distribution error; x = -7 reflects a sign error when collecting the constants."},
-      {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-       q:"A rectangular aquarium measures 60 cm long, 30 cm wide, and 40 cm deep. How many liters of water does it hold when completely full? (1 liter = 1,000 cubic centimeters)",
-       a:["7.2 liters", "720 liters", "72 liters", "7,200 liters"],
-       c:2, r:"The volume is 60 × 30 × 40 = 72,000 cubic centimeters, and dividing by 1,000 cm³ per liter gives 72 liters. The other options are all place-value errors in the conversion: 720 divides by only 100 and 7.2 divides by 10,000. Cubic-unit conversions are a frequent error source because candidates apply linear conversion factors to three-dimensional measures."},
-      {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-       q:"A class's quiz scores are 82, 85, 88, 90, and 35. Which statement correctly compares the mean and the median of this data set?",
-       a:["The median (85) is greater than the mean (76) because the low outlier pulls the mean down", "The mean (85) is greater than the median (76) because the low outlier pulls the median down", "The mean and the median both equal 76 because the data are evenly distributed", "The median (85) is less than the mean (88) because outliers do not affect the mean"],
-       c:0, r:"The sum is 82 + 85 + 88 + 90 + 35 = 380, so the mean is 380 ÷ 5 = 76; ordering the data (35, 82, 85, 88, 90) gives a median of 85. A single low outlier pulls the mean toward itself while leaving the median, a resistant measure, essentially unchanged, so the median exceeds the mean. The strongest distractor simply swaps the two measures, the most common confusion about which statistic outliers affect."},
-      {s:"MATH", d:"Algebra, Geometry, Measurement & Data",
-       q:"A rectangle on the coordinate plane has vertices at (-2, 3), (4, 3), (4, -1), and (-2, -1). What is its area in square units?",
-       a:["10", "20", "12", "24"],
-       c:3, r:"The width is the horizontal distance 4 - (-2) = 6 units, and the height is the vertical distance 3 - (-1) = 4 units, so the area is 6 × 4 = 24 square units. The strongest distractor, 20, is the perimeter, 2(6 + 4); 12 results from computing the height as 3 - 1 = 2, ignoring the negative sign when measuring distance across the x-axis."},
+    "practice": [
+      {
+        "s": "MATH",
+        "d": "Rational & Real Numbers",
+        "q": "Which list orders -3/4, 0.6, -0.8, and 2/5 from least to greatest?",
+        "a": [
+          "-3/4, -0.8, 2/5, 0.6",
+          "2/5, 0.6, -3/4, -0.8",
+          "-0.8, -3/4, 2/5, 0.6",
+          "-0.8, -3/4, 0.6, 2/5"
+        ],
+        "c": 2,
+        "r": "Converting to decimals gives -0.75, 0.6, -0.8, and 0.4, so the correct order is -0.8 < -0.75 < 0.4 < 0.6. The strongest distractor places -3/4 before -0.8, the documented misconception of ordering negative numbers by absolute value as if they were positive; the last option correctly orders the negatives but treats 2/5 (0.4) as greater than 0.6."
+      },
+      {
+        "s": "MATH",
+        "d": "Rational & Real Numbers",
+        "q": "A recipe calls for 2 2/3 cups of flour. A baker makes 1 1/2 times the recipe. How many cups of flour does the baker need?",
+        "a": [
+          "4 1/6 cups",
+          "2 1/3 cups",
+          "1 7/9 cups",
+          "4 cups"
+        ],
+        "c": 3,
+        "r": "Convert to improper fractions and multiply: 8/3 × 3/2 = 24/6 = 4 cups. The strongest distractor, 2 1/3, multiplies the whole numbers and the fractions separately (2 × 1 = 2 and 2/3 × 1/2 = 1/3), which leaves out two of the four partial products. 4 1/6 adds the two mixed numbers, and 1 7/9 divides instead of multiplying."
+      },
+      {
+        "s": "MATH",
+        "d": "Rational & Real Numbers",
+        "q": "Compute: 2/3 + 3/4 - 1/6",
+        "a": [
+          "1 1/4",
+          "1 5/12",
+          "4",
+          "7/12"
+        ],
+        "c": 0,
+        "r": "With a common denominator of 12, the expression is 8/12 + 9/12 - 2/12 = 15/12 = 1 1/4. The strongest distractor, 4, combines numerators and denominators separately: (2 + 3 - 1)/(3 + 4 - 6) = 4/1, which treats each fraction as two unrelated whole numbers. 1 5/12 stops after the addition, and 7/12 leaves out the first term."
+      },
+      {
+        "s": "MATH",
+        "d": "Rational & Real Numbers",
+        "q": "Which fraction is closest to 1/2?",
+        "a": [
+          "3/8",
+          "2/3",
+          "5/9",
+          "7/10"
+        ],
+        "c": 2,
+        "r": "Half of 9 is 4.5, so 5/9 is only half of a ninth (1/18) away from 1/2. The other fractions are farther: 3/8 is 1/8 below 1/2, 2/3 is 1/6 above, and 7/10 is 1/5 above. The strongest distractor, 3/8, has a numerator just under half of its denominator, but one-half of an eighth is a larger gap than one-half of a ninth."
+      }
+    ]
+  },
+  "Algebra & Functions": {
+    "icon": "📈",
+    "concepts": [
+      {
+        "title": "The Structure of Expressions and Polynomials",
+        "body": "In the expression 3x² - 2x + 5 there are three terms; 3 and -2 are coefficients, 5 is a constant, and within the term 3x² the 3 and the x² are factors. Only like terms, which have the same variables raised to the same powers, can be combined, so 3x² + 2x cannot be simplified further. Subtracting a polynomial changes the sign of every one of its terms: (3x² - 2x + 5) - (x² + 4x - 1) = 2x² - 6x + 6. Multiplying two binomials uses the distributive property twice, so (x + 3)(x - 5) = x² - 5x + 3x - 15 = x² - 2x - 15. The most common errors are subtracting only the first term of the second polynomial and combining unlike terms."
+      },
+      {
+        "title": "Expressions and Linear Equations",
+        "body": "Solving linear equations relies on inverse operations applied to both sides; when parentheses appear, distribute fully (3(x - 4) = 3x - 12, not 3x - 4) before collecting like terms, then check the solution by substitution. Two-step word problems with a fixed fee plus a rate translate to b + rx = total: subtract the fixed part FIRST, then divide by the rate; dividing the whole total by the rate is the signature error."
+      },
+      {
+        "title": "Inequalities and Systems of Equations",
+        "body": "Inequalities are solved like equations with one exception: multiplying or dividing both sides by a negative number reverses the inequality symbol, so -3x > 15 becomes x < -5. A system of two linear equations asks for the values that make both equations true at once, and its solution is the point where the two lines intersect; parallel lines give no solution, and two equations for the same line give infinitely many. Substitution replaces one variable with an equivalent expression, while elimination adds or subtracts the equations so that one variable drops out. Word problems with two unknowns and two conditions, such as 20 tickets sold for $124 in all, with adult tickets at $8 and child tickets at $5, translate into a system: a + c = 20 and 8a + 5c = 124. Check a solution in both equations, because a pair that satisfies only one of them is the classic distractor."
+      },
+      {
+        "title": "Quadratic Expressions and Equations",
+        "body": "To factor x² + bx + c, find two numbers that multiply to c and add to b: x² - 5x - 14 = (x - 7)(x + 2) because -7 × 2 = -14 and -7 + 2 = -5. By the zero product property, a product equals zero only when at least one of its factors is zero, so the solutions of (x - 7)(x + 2) = 0 are x = 7 and x = -2. Those solutions are the zeros of the quadratic function, the x-values where its U-shaped graph, a parabola, meets the x-axis. An equation such as x² = 25 is solved by taking square roots and has two solutions, 5 and -5. Always check a factorization by multiplying it back out, since distractors typically have the right numbers with the wrong signs."
+      },
+      {
+        "title": "Functions and Linear Patterns",
+        "body": "A function assigns exactly one output to each input. In a table with constant input steps, the constant difference between outputs is the rate of change (slope), so the rule has the form y = mx + b; find b by substituting any known pair, then verify against every row. Proportional functions are the special case b = 0, whose graphs pass through the origin."
+      },
+      {
+        "title": "Function Notation, Domain, and Range",
+        "body": "The notation f(x) names the output of function f for the input x; it does not mean f times x. To evaluate, substitute the input everywhere x appears: if f(x) = 2x² - 3x, then f(-2) = 2(4) - 3(-2) = 14. The domain is the set of all allowable inputs and the range is the set of resulting outputs, and a context can restrict them; a function for the cost of n tickets has only whole-number inputs. Key features of a graph describe behavior: the intercepts, where the function is increasing or decreasing, and any maximum or minimum values. The y-intercept is f(0), and the zeros are the inputs where f(x) = 0."
+      },
+      {
+        "title": "Linear, Quadratic, and Exponential Models",
+        "body": "A linear function changes by a constant amount over equal intervals, so its table shows constant differences and its graph is a line. An exponential function changes by a constant factor over equal intervals, so its table shows constant ratios: 3, 6, 12, 24 doubles at every step. A quadratic function has constant second differences and a graph that rises and falls, or falls and rises, around a single turning point. To choose a model, ask whether the situation adds the same amount each time (linear, like $50 saved per month) or multiplies by the same factor (exponential, like a population that doubles each hour). Over time, exponential growth overtakes any linear growth, however slowly it starts."
+      }
     ],
+    "practice": [
+      {
+        "s": "MATH",
+        "d": "Algebra & Functions",
+        "q": "Solve for x: 3(x - 4) = 2x + 5",
+        "a": [
+          "x = 9",
+          "x = 17",
+          "x = -7",
+          "x = 17/5"
+        ],
+        "c": 1,
+        "r": "Distribute first: 3x - 12 = 2x + 5; subtracting 2x and adding 12 to both sides gives x = 17, which checks because 3(17 - 4) = 39 and 2(17) + 5 = 39. The strongest distractor, x = 9, comes from distributing the 3 to x but not to the -4 (writing 3x - 4 = 2x + 5), the most common distribution error; x = -7 reflects a sign error when collecting the constants."
+      },
+      {
+        "s": "MATH",
+        "d": "Algebra & Functions",
+        "q": "What is the value of 3x² - 2y when x = -4 and y = 5?",
+        "a": [
+          "-58",
+          "38",
+          "134",
+          "-34"
+        ],
+        "c": 1,
+        "r": "Square first: (-4)² = 16. Then 3 × 16 = 48 and 48 - 2(5) = 38. The strongest distractor, -58, treats (-4)² as -16. The answer 134 multiplies 3 × (-4) before squaring, and -34 treats the exponent as multiplication by 2."
+      },
+      {
+        "s": "MATH",
+        "d": "Algebra & Functions",
+        "q": "Which expression is equivalent to 4(2x - 3) - (x - 5)?",
+        "a": [
+          "7x - 17",
+          "7x - 7",
+          "9x - 17",
+          "7x + 2"
+        ],
+        "c": 1,
+        "r": "Distribute the 4 and the subtraction: 8x - 12 - x + 5 = 7x - 7. The strongest distractor, 7x - 17, subtracts x but fails to distribute the negative to the -5. The answer 9x - 17 ignores the subtraction sign for both terms, and 7x + 2 does not distribute the 4 to the -3."
+      },
+      {
+        "s": "MATH",
+        "d": "Algebra & Functions",
+        "q": "Which inequality gives all solutions of -3x + 7 > 22?",
+        "a": [
+          "x < -5",
+          "x > -5",
+          "x < 5",
+          "x > 5"
+        ],
+        "c": 0,
+        "r": "Subtract 7 from both sides to get -3x > 15, then divide by -3 and reverse the inequality symbol: x < -5. A check with x = -6 gives 18 + 7 = 25, which is greater than 22. The strongest distractor, x > -5, divides correctly but does not reverse the symbol. The other two options also lose the negative sign."
+      }
+    ]
+  },
+  "Geometry & Measurement": {
+    "icon": "📐",
+    "concepts": [
+      {
+        "title": "Shapes, Angles, and Symmetry",
+        "body": "Shapes are classified by their attributes, and the categories nest: every square is both a rectangle and a rhombus, and every rectangle and rhombus is a parallelogram, but none of those statements reverses. The angles of a triangle sum to 180° and the angles of a quadrilateral sum to 360°. Complementary angles sum to 90°, supplementary angles sum to 180°, and vertical angles, formed opposite each other by intersecting lines, are equal. A figure has line symmetry if a fold along the line makes its halves match, and a regular polygon with n sides has n lines of symmetry. Items may ask for one specific angle, such as the larger of two, so reread the question after solving for x."
+      },
+      {
+        "title": "Perimeter, Area, and Circles",
+        "body": "Perimeter measures the boundary in linear units while area measures the interior in square units, and confusing the two is itself a tested error. Key formulas: rectangle A = lw, triangle A = (1/2)bh, parallelogram A = bh, circle A = πr² and C = πd. The dominant circle trap is squaring the diameter instead of the radius, which quadruples the area; composite figures are decomposed into these basic pieces."
+      },
+      {
+        "title": "Surface Area and Volume",
+        "body": "Volume fills a solid and uses cubic units: prisms and cylinders use V = Bh where B is the base area, and a cube is V = s³. Surface area totals the areas of ALL faces: a cube has SA = 6s², and unfolding a prism into a net prevents missed faces. Three-dimensional unit conversions cube the linear factor: 1 liter = 1,000 cm³ and 1 m³ = 1,000,000 cm³, so applying a linear conversion factor to a volume is a classic error."
+      },
+      {
+        "title": "Measurement and Unit Conversion",
+        "body": "Multiply when converting from larger units to smaller and divide in the other direction; customary anchors include 12 in = 1 ft, 3 ft = 1 yd, 5,280 ft = 1 mi, 16 oz = 1 lb, 8 fl oz = 1 c, 4 qt = 1 gal, while metric conversions move the decimal point. Rate conversions handle numerator and denominator separately: 60 mi/h × 5,280 ft/mi = 316,800 ft/h, then ÷ 3,600 s/h = 88 ft/s. Dimensional analysis, canceling units like common factors, prevents most conversion errors."
+      },
+      {
+        "title": "The Coordinate Plane",
+        "body": "Points are ordered pairs (x, y), with quadrant sign patterns (+,+), (-,+), (-,-), (+,-) moving counterclockwise from Quadrant I. The distance between two points that share a y-coordinate is the difference of the x-coordinates, and crossing zero means adding absolute values: from x = -2 to x = 4 is 6 units, not 2. Areas and perimeters of figures plotted on the plane combine these distances with the standard geometry formulas."
+      },
+      {
+        "title": "The Pythagorean Theorem and Distance",
+        "body": "In a right triangle with legs a and b and hypotenuse c, a² + b² = c², where the hypotenuse is the longest side, opposite the right angle; conversely, a triangle whose sides satisfy the equation is a right triangle. To find the hypotenuse, add the squares of the legs and take the square root: legs of 6 and 8 give √100 = 10. To find a missing leg, subtract instead: a 17-foot ladder with its base 8 feet from a wall reaches √(289 - 64) = 15 feet. The distance between two points on the coordinate plane is the hypotenuse of a right triangle whose legs are the horizontal and vertical changes, so (1, 2) and (6, 14) are √(5² + 12²) = 13 units apart. The standard errors are adding the legs without squaring, forgetting the square root, and adding the squares when the unknown side is a leg."
+      },
+      {
+        "title": "Transformations, Congruence, and Similarity",
+        "body": "Translations (slides), reflections (flips), and rotations (turns) are rigid motions: they preserve side lengths and angle measures, so the image is congruent to the original. On the coordinate plane, reflecting across the x-axis changes the sign of the y-coordinate, and reflecting across the y-axis changes the sign of the x-coordinate. A dilation multiplies every length by a scale factor and keeps every angle, producing a figure that is similar but, unless the factor is 1, not congruent. In similar figures, corresponding sides are proportional: a 4-by-6 photo enlarged to a width of 10 has a scale factor of 2.5 and a length of 15. Lengths scale by the factor, but areas scale by its square, so doubling the sides of a figure multiplies its area by 4."
+      }
+    ],
+    "practice": [
+      {
+        "s": "MATH",
+        "d": "Geometry & Measurement",
+        "q": "A rectangular aquarium measures 60 cm long, 30 cm wide, and 40 cm deep. How many liters of water does it hold when completely full? (1 liter = 1,000 cubic centimeters)",
+        "a": [
+          "7.2 liters",
+          "720 liters",
+          "72 liters",
+          "7,200 liters"
+        ],
+        "c": 2,
+        "r": "The volume is 60 × 30 × 40 = 72,000 cubic centimeters, and dividing by 1,000 cm³ per liter gives 72 liters. The other options are all place-value errors in the conversion: 720 divides by only 100 and 7.2 divides by 10,000. Cubic-unit conversions are a frequent error source because candidates apply linear conversion factors to three-dimensional measures."
+      },
+      {
+        "s": "MATH",
+        "d": "Geometry & Measurement",
+        "q": "A rectangle on the coordinate plane has vertices at (-2, 3), (4, 3), (4, -1), and (-2, -1). What is its area in square units?",
+        "a": [
+          "10",
+          "20",
+          "12",
+          "24"
+        ],
+        "c": 3,
+        "r": "The width is the horizontal distance 4 - (-2) = 6 units, and the height is the vertical distance 3 - (-1) = 4 units, so the area is 6 × 4 = 24 square units. The strongest distractor, 20, is the perimeter, 2(6 + 4); 12 results from computing the height as 3 - 1 = 2, ignoring the negative sign when measuring distance across the x-axis."
+      },
+      {
+        "s": "MATH",
+        "d": "Geometry & Measurement",
+        "q": "A figure is formed by a rectangle that is 10 feet by 6 feet and a right triangle with legs of 4 feet and 6 feet attached along the rectangle's 6-foot side. What is the total area of the figure?",
+        "a": [
+          "84 square feet",
+          "64 square feet",
+          "96 square feet",
+          "72 square feet"
+        ],
+        "c": 3,
+        "r": "The rectangle's area is 10 × 6 = 60 square feet and the triangle's area is (1/2)(4)(6) = 12 square feet, for a total of 72 square feet. The strongest distractor, 84, omits the 1/2 in the triangle formula and adds 24. The answer 64 adds the 4-foot leg rather than an area, and 96 treats the whole figure as a 16-by-6 rectangle."
+      },
+      {
+        "s": "MATH",
+        "d": "Geometry & Measurement",
+        "q": "A bicycle wheel has a radius of 14 inches. About how far does the bicycle travel in one full rotation of the wheel? (Use 22/7 for π.)",
+        "a": [
+          "28 inches",
+          "44 inches",
+          "88 inches",
+          "616 inches"
+        ],
+        "c": 2,
+        "r": "One rotation covers the circumference: C = 2πr = 2 × 22/7 × 14 = 88 inches. The strongest distractor, 44 inches, multiplies π by the radius instead of the diameter. 616 is the area of the wheel in square inches (πr²), a different measure, and 28 inches is only the diameter."
+      }
+    ]
+  },
+  "Data, Statistics & Probability": {
+    "icon": "📊",
+    "concepts": [
+      {
+        "title": "Center, Outliers, and Simple Probability",
+        "body": "The mean (sum ÷ count) is sensitive to outliers, while the median (middle of the ordered data) and mode are resistant, so a single low outlier drags the mean below the median. Backwards mean problems work from total points: a target mean of 85 on five tests requires 425 total points. Probability is favorable outcomes ÷ total equally likely outcomes, with P(not A) = 1 - P(A); outcomes are weighted by how many objects of each kind exist, not by how many categories there are."
+      },
+      {
+        "title": "Data Displays and Variability",
+        "body": "Bar graphs and picture graphs compare counts across categories, while line plots (dot plots), histograms, and box plots show how numerical data are distributed. A box plot is drawn from the five-number summary: minimum, first quartile, median, third quartile, and maximum. The range, maximum minus minimum, describes the spread of all the data, while the interquartile range, Q3 - Q1, describes the spread of the middle half and resists outliers. The mean absolute deviation is the average distance of the data values from the mean: for 2, 4, 6, 8, 10 the mean is 6, the distances are 4, 2, 0, 2, 4, and the MAD is 12 ÷ 5 = 2.4. A larger IQR or MAD means the data are more spread out, not that the values are larger."
+      },
+      {
+        "title": "Sampling and Comparing Populations",
+        "body": "A population is the whole group of interest, and a sample is the part actually measured. A sample supports inferences about the population only if it is representative, and random sampling, in which every member has an equal chance of being chosen, is the best way to get one. Convenience samples, such as the first students to arrive or the members of one club, are likely to be biased because they overrepresent some groups. Larger random samples give more reliable estimates, and repeated samples from the same population vary somewhat from one to the next. To compare two populations, compare both their centers and their spreads: a difference in means matters more when each group's values cluster tightly than when the distributions overlap heavily."
+      },
+      {
+        "title": "Compound Events and Probability Models",
+        "body": "A probability model lists every outcome in the sample space with its probability, and the probabilities sum to 1. For independent events, where one outcome does not affect the other, multiply: the probability of heads on a coin and a number greater than 4 on a number cube is 1/2 × 2/6 = 1/6. Events are dependent when the first outcome changes the second, as in drawing without replacement: from a bag of 3 red and 5 blue marbles, the probability of two reds is 3/8 × 2/7 = 3/28. Organized lists, tables, and tree diagrams display all the outcomes of a compound event. Experimental probability comes from observed trials and tends toward the theoretical value as the number of trials grows, so a short run of results does not make any outcome more likely on the next trial."
+      },
+      {
+        "title": "Scatter Plots and Two-Way Tables",
+        "body": "A scatter plot graphs paired numerical data, one point for each individual, to show whether two variables are associated. The association is positive if the variables tend to increase together and negative if one tends to decrease as the other increases, and it is stronger the more closely the points follow a pattern. When the pattern is roughly linear, a line of fit summarizes it: the slope estimates the change in y for each one-unit change in x, and the line supports predictions within the range of the data. Outliers are points far from the overall pattern, and clusters are groups of points close together. A two-way table organizes counts for two categorical variables, and comparing row or column percentages, not raw counts, shows whether the variables are associated. Association does not establish causation."
+      }
+    ],
+    "practice": [
+      {
+        "s": "MATH",
+        "d": "Data, Statistics & Probability",
+        "q": "A class's quiz scores are 82, 85, 88, 90, and 35. Which statement correctly compares the mean and the median of this data set?",
+        "a": [
+          "The median (85) is greater than the mean (76) because the low outlier pulls the mean down",
+          "The mean (85) is greater than the median (76) because the low outlier pulls the median down",
+          "The mean and the median both equal 76 because the data are evenly distributed",
+          "The median (85) is less than the mean (88) because outliers do not affect the mean"
+        ],
+        "c": 0,
+        "r": "The sum is 82 + 85 + 88 + 90 + 35 = 380, so the mean is 380 ÷ 5 = 76; ordering the data (35, 82, 85, 88, 90) gives a median of 85. A single low outlier pulls the mean toward itself while leaving the median, a resistant measure, essentially unchanged, so the median exceeds the mean. The strongest distractor simply swaps the two measures, the most common confusion about which statistic outliers affect."
+      },
+      {
+        "s": "MATH",
+        "d": "Data, Statistics & Probability",
+        "q": "For the data set 3, 8, 8, 10, 11, 14, which statement is true?",
+        "a": [
+          "The mean and the median are equal.",
+          "The mode is greater than the median.",
+          "The range of the data set is 14.",
+          "The median of the data set is 8."
+        ],
+        "c": 0,
+        "r": "The sum is 54, so the mean is 54 ÷ 6 = 9. With six ordered values, the median is the average of the third and fourth: (8 + 10) ÷ 2 = 9. The strongest distractor gives the median as 8, taking the third value instead of averaging the two middle values. The mode (8) is less than the median, and the range is 14 - 3 = 11."
+      },
+      {
+        "s": "MATH",
+        "d": "Data, Statistics & Probability",
+        "q": "A fair coin is flipped and a fair number cube with faces numbered 1 through 6 is rolled. What is the probability of getting heads and a number greater than 4?",
+        "a": [
+          "5/6",
+          "1/6",
+          "1/12",
+          "1/3"
+        ],
+        "c": 1,
+        "r": "The events are independent, so multiply: P(heads) = 1/2 and P(5 or 6) = 2/6 = 1/3, giving 1/2 × 1/3 = 1/6. The strongest distractor, 1/12, counts only one face as greater than 4. The answer 5/6 adds the two probabilities, and 1/3 ignores the coin."
+      },
+      {
+        "s": "MATH",
+        "d": "Data, Statistics & Probability",
+        "q": "A data set has a minimum of 10, a first quartile of 18, a median of 25, a third quartile of 30, and a maximum of 41. What is the interquartile range?",
+        "a": [
+          "12",
+          "7",
+          "25",
+          "31"
+        ],
+        "c": 0,
+        "r": "The interquartile range is the third quartile minus the first quartile: 30 - 18 = 12. It measures the spread of the middle half of the data and is the length of the box in a box plot. The strongest distractor, 31, is the range (41 - 10), which measures the spread of all the data. The answer 7 subtracts the first quartile from the median, and 25 is the median."
+      }
+    ]
   },
   "Teaching Mathematics": {
-    icon: "🧮",
-    concepts: [
-      { title: "The CRA Instructional Sequence", body: "Concrete-Representational-Abstract instruction moves from manipulating physical objects, to drawings and diagrams that mirror the objects, to symbols alone, and the representational stage must not be skipped. CRA has strong evidence for students with mathematics difficulties, and the cue that a class is ready to advance is accuracy plus explanation at the current stage, not elapsed time. Exam items typically describe a class succeeding at one stage and ask what comes next." },
-      { title: "Manipulatives and Representations", body: "Match the tool to the mathematical structure: base-ten blocks for place value and regrouping, fraction bars and area models for equivalence and fraction operations, number lines for magnitude, integers, and fractions-as-numbers, and two-color counters for operations with signed numbers. Manipulatives are bridges, not ends in themselves: instruction must explicitly link the action on the tool to the written notation, or transfer to symbolic work fails." },
-      { title: "Error and Misconception Analysis", body: "Systematic errors signal misconceptions, not carelessness: adding numerators and denominators (1/4 + 2/4 = 3/8) is whole-number thinking applied to fractions; 'multiplication always makes bigger' and 'the longer decimal is larger' are overgeneralizations from whole numbers; always subtracting the smaller digit from the larger is a buggy algorithm. The effective response confronts the misconception with a model that makes the contradiction visible, rather than restating the rule." },
-      { title: "Problem-Solving Instruction", body: "Schema-based instruction teaches students to identify a problem's underlying structure (compare, combine/total, equal groups) and represent it with a diagram before computing, and it carries strong support in the IES practice guide on mathematical problem solving. Keyword strategies ('altogether means add') are explicitly cautioned against because keywords routinely mislead and train students to skip the situation. Polya's phases (understand, plan, solve, look back) frame instruction, with 'look back' including a reasonableness check." },
-      { title: "Conceptual Understanding and Procedural Fluency", body: "The National Research Council's Adding It Up and NCTM describe conceptual understanding and procedural fluency as interwoven strands: procedures without meaning are brittle and do not transfer, while concepts without fluency stall problem solving. A student who executes long division accurately but cannot estimate or explain needs the algorithm connected to place-value models such as partial quotients, not more repetitions of the same procedure. Timed drill is appropriate only after efficient strategies are in place." },
-      { title: "Discourse, Practices, and Developmental Progressions", body: "The Standards for Mathematical Practice emphasize sense-making, perseverance, constructing arguments, and modeling; teachers cultivate them through high-cognitive-demand tasks, productive struggle, and talk moves such as revoicing, asking for agreement or disagreement, and wait time. Early addition follows a documented progression from counting all, to counting on from the larger addend, to derived facts, to fluency, and instruction should target the next strategy in the sequence. Student work and error patterns serve as formative data for choosing the next instructional move." },
+    "icon": "🧮",
+    "concepts": [
+      {
+        "title": "The CRA Instructional Sequence",
+        "body": "Concrete-Representational-Abstract instruction moves from manipulating physical objects, to drawings and diagrams that mirror the objects, to symbols alone, and the representational stage must not be skipped. CRA has strong evidence for students with mathematics difficulties, and the cue that a class is ready to advance is accuracy plus explanation at the current stage, not elapsed time. Exam items typically describe a class succeeding at one stage and ask what comes next."
+      },
+      {
+        "title": "Manipulatives and Representations",
+        "body": "Match the tool to the mathematical structure: base-ten blocks for place value and regrouping, fraction bars and area models for equivalence and fraction operations, number lines for magnitude, integers, and fractions-as-numbers, and two-color counters for operations with signed numbers. Manipulatives are bridges, not ends in themselves: instruction must explicitly link the action on the tool to the written notation, or transfer to symbolic work fails."
+      },
+      {
+        "title": "Error and Misconception Analysis",
+        "body": "Systematic errors signal misconceptions, not carelessness: adding numerators and denominators (1/4 + 2/4 = 3/8) is whole-number thinking applied to fractions; 'multiplication always makes bigger' and 'the longer decimal is larger' are overgeneralizations from whole numbers; always subtracting the smaller digit from the larger is a buggy algorithm. The effective response confronts the misconception with a model that makes the contradiction visible, rather than restating the rule."
+      },
+      {
+        "title": "Problem-Solving Instruction",
+        "body": "Schema-based instruction teaches students to identify a problem's underlying structure (compare, combine/total, equal groups) and represent it with a diagram before computing, and it carries strong support in the IES practice guide on mathematical problem solving. Keyword strategies ('altogether means add') are explicitly cautioned against because keywords routinely mislead and train students to skip the situation. Polya's phases (understand, plan, solve, look back) frame instruction, with 'look back' including a reasonableness check."
+      },
+      {
+        "title": "Conceptual Understanding and Procedural Fluency",
+        "body": "The National Research Council's Adding It Up and NCTM describe conceptual understanding and procedural fluency as interwoven strands: procedures without meaning are brittle and do not transfer, while concepts without fluency stall problem solving. A student who executes long division accurately but cannot estimate or explain needs the algorithm connected to place-value models such as partial quotients, not more repetitions of the same procedure. Timed drill is appropriate only after efficient strategies are in place."
+      },
+      {
+        "title": "Discourse, Practices, and Developmental Progressions",
+        "body": "The Standards for Mathematical Practice emphasize sense-making, perseverance, constructing arguments, and modeling; teachers cultivate them through high-cognitive-demand tasks, productive struggle, and talk moves such as revoicing, asking for agreement or disagreement, and wait time. Early addition follows a documented progression from counting all, to counting on from the larger addend, to derived facts, to fluency, and instruction should target the next strategy in the sequence. Student work and error patterns serve as formative data for choosing the next instructional move."
+      }
     ],
-    practice: [
-      {s:"MATH", d:"Teaching Mathematics",
-       q:"A fourth grader consistently writes 1/4 + 2/4 = 3/8. Which misconception most likely explains this error?",
-       a:["The student cannot generate equivalent fractions and is renaming fourths as eighths", "The student does not understand how to find a common denominator before adding", "The student is treating numerators and denominators as separate whole numbers and adding both", "The student is applying the fraction multiplication procedure to an addition problem"],
-       c:2, r:"Adding both the numerators (1 + 2 = 3) and the denominators (4 + 4 = 8) reflects whole-number thinking, in which the student operates on the parts of a fraction as two independent whole numbers; this is one of the most heavily documented fraction misconceptions. The common-denominator distractor fails because the addends already share a denominator, so no conversion was required. Area models or fraction bars showing that fourths combined with fourths remain fourths directly confront the error."},
-      {s:"MATH", d:"Teaching Mathematics",
-       q:"A second-grade teacher has students model two-digit subtraction with regrouping using base-ten blocks, and most students are now accurate and can explain their trades. Following the concrete-representational-abstract (CRA) sequence, what should the teacher do next?",
-       a:["Have students solve problems by drawing sketches that mirror the base-ten blocks", "Introduce the standard written algorithm and provide guided practice with it", "Assign timed worksheets to build fluency with the written subtraction procedure", "Re-teach the same regrouping lessons using a different physical manipulative"],
-       c:0, r:"In the CRA sequence, the representational (semi-concrete) stage bridges concrete manipulation and abstract symbols, so students who have mastered the blocks should next solve problems with drawings that mirror the block work. Moving straight to the standard algorithm, the strongest distractor, skips the representational stage and is associated with procedure-without-understanding errors; the research support for CRA with students who have mathematics difficulties depends on progressing through all three stages."},
-      {s:"MATH", d:"Teaching Mathematics",
-       q:"While solving word problems, several sixth graders immediately ask, 'Is this an adding or a multiplying problem?' without reading carefully. Which teacher response best develops their problem-solving ability?",
-       a:["Post an anchor chart linking keywords such as 'altogether' and 'in each' to specific operations", "Model the solution to the first problem aloud so students can imitate the steps on the rest", "Assign one-step problems first and delay multi-step problems until accuracy improves", "Have students diagram each situation and explain how the quantities relate before computing"],
-       c:3, r:"Schema-based instruction, supported by the IES practice guide on mathematical problem solving, teaches students to analyze the underlying problem structure and represent the quantity relationships before selecting an operation. The keyword chart is the strongest distractor: keyword strategies are explicitly cautioned against in the research because words like 'altogether' do not reliably signal a single operation, and they reinforce the very habit of bypassing the problem's meaning."},
-      {s:"MATH", d:"Teaching Mathematics",
-       q:"Fifth graders in an ICT classroom execute the long division algorithm accurately but cannot explain why it works or judge whether their quotients are reasonable. Which instructional move best addresses this profile?",
-       a:["Increase the volume of mixed long-division practice to strengthen retention of the steps", "Connect the algorithm to place-value reasoning using partial quotients and base-ten models", "Build automaticity with multiplication facts so the algorithm runs more smoothly", "Proceed to decimal division because computational accuracy shows the standard is met"],
-       c:1, r:"These students show procedural fluency without conceptual understanding, so instruction should connect the symbolic steps to place-value reasoning, for example through partial quotients and base-ten representations, paired with estimation to judge reasonableness. More practice of the same procedure, the strongest distractor, strengthens what students already do well while leaving the explanatory gap untouched; the National Research Council and NCTM describe the two strands as interwoven and developed together."},
-    ],
-  },
+    "practice": [
+      {
+        "s": "MATH",
+        "d": "Teaching Mathematics",
+        "q": "A fourth grader consistently writes 1/4 + 2/4 = 3/8. Which misconception most likely explains this error?",
+        "a": [
+          "The student cannot generate equivalent fractions and is renaming fourths as eighths",
+          "The student does not understand how to find a common denominator before adding",
+          "The student is treating numerators and denominators as separate whole numbers and adding both",
+          "The student is applying the fraction multiplication procedure to an addition problem"
+        ],
+        "c": 2,
+        "r": "Adding both the numerators (1 + 2 = 3) and the denominators (4 + 4 = 8) reflects whole-number thinking, in which the student operates on the parts of a fraction as two independent whole numbers; this is one of the most heavily documented fraction misconceptions. The common-denominator distractor fails because the addends already share a denominator, so no conversion was required. Area models or fraction bars showing that fourths combined with fourths remain fourths directly confront the error."
+      },
+      {
+        "s": "MATH",
+        "d": "Teaching Mathematics",
+        "q": "A second-grade teacher has students model two-digit subtraction with regrouping using base-ten blocks, and most students are now accurate and can explain their trades. Following the concrete-representational-abstract (CRA) sequence, what should the teacher do next?",
+        "a": [
+          "Have students solve problems by drawing sketches that mirror the base-ten blocks",
+          "Introduce the standard written algorithm and provide guided practice with it",
+          "Assign timed worksheets to build fluency with the written subtraction procedure",
+          "Re-teach the same regrouping lessons using a different physical manipulative"
+        ],
+        "c": 0,
+        "r": "In the CRA sequence, the representational (semi-concrete) stage bridges concrete manipulation and abstract symbols, so students who have mastered the blocks should next solve problems with drawings that mirror the block work. Moving straight to the standard algorithm, the strongest distractor, skips the representational stage and is associated with procedure-without-understanding errors; the research support for CRA with students who have mathematics difficulties depends on progressing through all three stages."
+      },
+      {
+        "s": "MATH",
+        "d": "Teaching Mathematics",
+        "q": "While solving word problems, several sixth graders immediately ask, 'Is this an adding or a multiplying problem?' without reading carefully. Which teacher response best develops their problem-solving ability?",
+        "a": [
+          "Post an anchor chart linking keywords such as 'altogether' and 'in each' to specific operations",
+          "Model the solution to the first problem aloud so students can imitate the steps on the rest",
+          "Assign one-step problems first and delay multi-step problems until accuracy improves",
+          "Have students diagram each situation and explain how the quantities relate before computing"
+        ],
+        "c": 3,
+        "r": "Schema-based instruction, supported by the IES practice guide on mathematical problem solving, teaches students to analyze the underlying problem structure and represent the quantity relationships before selecting an operation. The keyword chart is the strongest distractor: keyword strategies are explicitly cautioned against in the research because words like 'altogether' do not reliably signal a single operation, and they reinforce the very habit of bypassing the problem's meaning."
+      },
+      {
+        "s": "MATH",
+        "d": "Teaching Mathematics",
+        "q": "Fifth graders in an ICT classroom execute the long division algorithm accurately but cannot explain why it works or judge whether their quotients are reasonable. Which instructional move best addresses this profile?",
+        "a": [
+          "Increase the volume of mixed long-division practice to strengthen retention of the steps",
+          "Connect the algorithm to place-value reasoning using partial quotients and base-ten models",
+          "Build automaticity with multiplication facts so the algorithm runs more smoothly",
+          "Proceed to decimal division because computational accuracy shows the standard is met"
+        ],
+        "c": 1,
+        "r": "These students show procedural fluency without conceptual understanding, so instruction should connect the symbolic steps to place-value reasoning, for example through partial quotients and base-ten representations, paired with estimation to judge reasonableness. More practice of the same procedure, the strongest distractor, strengthens what students already do well while leaving the explanatory gap untouched; the National Research Council and NCTM describe the two strands as interwoven and developed together."
+      }
+    ]
+  }
 };
 
 const CR_PROMPTS = [
@@ -1751,8 +2398,8 @@ const MyProgress = ({ st, onNav, onReviewMisses, onOpenModule }) => {
 };
 
 // ─── APP ROOT ──────────────────────────────────────────────
-const STORAGE_KEY = 'math-cst-222-state-v1';
-const OLD_STORAGE_KEYS = [];
+const STORAGE_KEY = 'math-cst-222-state-v2';
+const OLD_STORAGE_KEYS = ['math-cst-222-state-v1'];
 // fields that survive page reload (skip transient quiz session + reset confirmation)
 const PERSIST_FIELDS = ['phase', 'qIndex', 'answers', 'pretestScores', 'pretestAnswers', 'posttestAnswers', 'postScores', 'posttestStarted', 'completedModules', 'conceptProgress', 'moduleScores', 'quizHistory', 'crScored', 'crPromptId', 'theme', 'attempts', 'domainHistory', 'missBank'];
 // transient phases can't resume after a reload (their session state isn't

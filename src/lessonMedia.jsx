@@ -93,8 +93,8 @@ void base, seq, cmp, bars
 //   const LAW = 'Special Education Law & Policy'
 
 const NUM = 'Number Sense & Operations'
-const RAT = 'Ratios, Proportions & the Number System'
-const ALG = 'Algebra, Geometry, Measurement & Data'
+const RPR = 'Ratios & Proportional Relationships'
+const DSP = 'Data, Statistics & Probability'
 const TM = 'Teaching Mathematics'
 
 export const LESSON_MEDIA = {
@@ -114,14 +114,14 @@ export const LESSON_MEDIA = {
     ]),
     steps: [2, 2, null], finalStep: 2,
   },
-  [`${RAT}::Proportional Relationships`]: {
+  [`${RPR}::Proportional Relationships`]: {
     Diagram: cmp([
       ['Proportional', ['y = kx', 'y/x is the same constant for every pair', 'Straight line through the origin']],
       ['Linear, not proportional', ['y = kx + b', 'b is not 0']],
     ]),
     steps: [1, 2, null], finalStep: 2,
   },
-  [`${ALG}::Statistics and Probability`]: {
+  [`${DSP}::Center, Outliers, and Simple Probability`]: {
     Diagram: cmp([
       ['Mean', ['Sum divided by count', 'Sensitive to outliers']],
       ['Median', ['Middle of the ordered data', 'Resistant to outliers']],

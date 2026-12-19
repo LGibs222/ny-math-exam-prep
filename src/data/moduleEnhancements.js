@@ -477,7 +477,7 @@ export const MODULE_ENHANCEMENTS = {
       }
     }
   ],
-  "Ratios, Proportions & the Number System": [
+  "Ratios & Proportional Relationships": [
     {
       "keyTerms": [
         {
@@ -706,6 +706,81 @@ export const MODULE_ENHANCEMENTS = {
     {
       "keyTerms": [
         {
+          "term": "Slope",
+          "def": "The rate of change of a line: change in y divided by change in x between any two points on the line; it is undefined for a vertical line."
+        },
+        {
+          "term": "y-intercept",
+          "def": "The value of y where a line crosses the y-axis, which is the value of the function when x = 0."
+        },
+        {
+          "term": "Slope-intercept form",
+          "def": "The equation y = mx + b, in which m is the slope and b is the y-intercept."
+        },
+        {
+          "term": "Slope triangle",
+          "def": "A right triangle drawn between two points on a line; all slope triangles on one line are similar, so rise ÷ run is constant."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A line passes through (1, 4) and (3, 10). A student computes the slope as (3 - 1) ÷ (10 - 4) = 1/3. Is this correct? Explain the error if there is one.",
+        "answer": "It is not correct. The student divided the change in x by the change in y. Slope is the change in y over the change in x: (10 - 4) ÷ (3 - 1) = 6 ÷ 2 = 3.",
+        "hint": "Which change goes in the numerator: the vertical one or the horizontal one?"
+      },
+      "example": "An eighth-grade class graphs the cost of apples at $2 per pound. Students draw a small right triangle between (1, 2) and (2, 4) and a larger one between (1, 2) and (5, 10), then find that rise ÷ run is 2 in both, connecting the unit rate to the slope of the line.",
+      "categorize": {
+        "title": "Proportional or Not Proportional?",
+        "categories": [
+          {
+            "id": "prop",
+            "label": "Proportional",
+            "color": "#2563eb",
+            "short": "Prop"
+          },
+          {
+            "id": "nonprop",
+            "label": "Not Proportional",
+            "color": "#6f3047",
+            "short": "Not"
+          }
+        ],
+        "items": [
+          {
+            "text": "y = 4x",
+            "correct": "prop",
+            "explanation": "The equation has the form y = kx, so the line passes through the origin."
+          },
+          {
+            "text": "y = 4x + 1",
+            "correct": "nonprop",
+            "explanation": "The y-intercept is 1, so the line is linear but does not pass through the origin."
+          },
+          {
+            "text": "A line through (0, 0) and (3, 12)",
+            "correct": "prop",
+            "explanation": "The line passes through the origin with a constant ratio of 4."
+          },
+          {
+            "text": "A line through (0, 5) and (2, 9)",
+            "correct": "nonprop",
+            "explanation": "The line crosses the y-axis at 5, not at the origin."
+          },
+          {
+            "text": "A taxi fare of $3 plus $2 per mile",
+            "correct": "nonprop",
+            "explanation": "The $3 starting fee means zero miles does not cost zero dollars."
+          },
+          {
+            "text": "Earning $15 for every hour worked",
+            "correct": "prop",
+            "explanation": "Pay is 15 times the hours, and zero hours earns zero dollars."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
           "term": "Percent",
           "def": "A ratio comparing a quantity to 100; used in part = percent × whole."
         },
@@ -778,6 +853,83 @@ export const MODULE_ENHANCEMENTS = {
         ]
       }
     },
+    {
+      "keyTerms": [
+        {
+          "term": "Simple interest",
+          "def": "Interest computed only on the original principal: I = Prt, with the rate as a decimal and the time in years."
+        },
+        {
+          "term": "Principal",
+          "def": "The original amount of money deposited or borrowed, before any interest is added."
+        },
+        {
+          "term": "Commission",
+          "def": "Pay calculated as a percent of the sales a person makes, often added to a base salary."
+        },
+        {
+          "term": "Percent error",
+          "def": "The size of an error compared with the true value: |estimate - actual| ÷ actual, written as a percent."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A salesperson earns $500 per week plus a 4% commission on sales. In a week with $6,000 in sales, a student reports the pay as $240. Is this correct? Explain the error if there is one.",
+        "answer": "It is not correct. $240 is only the commission (0.04 × 6,000). Total pay adds the base salary: 500 + 240 = $740. The student stopped at an intermediate result.",
+        "hint": "List every amount that makes up the week's pay before you compute."
+      },
+      "example": "A seventh-grade teacher measures the classroom door as 78 inches after a student estimated 72 inches. The class computes the percent error as 6 ÷ 78, about 7.7%, and discusses why the actual measurement, not the estimate, belongs in the denominator.",
+      "categorize": {
+        "title": "Percent Setups: Correct or Common Error?",
+        "categories": [
+          {
+            "id": "correct",
+            "label": "Correct Setup",
+            "color": "#3d6b3d",
+            "short": "OK"
+          },
+          {
+            "id": "error",
+            "label": "Common Error",
+            "color": "#9a2929",
+            "short": "Err"
+          }
+        ],
+        "items": [
+          {
+            "text": "Interest on $800 at 5% for 3 years computed as 800 × 0.05 × 3",
+            "correct": "correct",
+            "explanation": "Principal × rate as a decimal × time in years gives $120 of simple interest."
+          },
+          {
+            "text": "Interest on $800 at 5% for 3 years computed as 800 × 5 × 3",
+            "correct": "error",
+            "explanation": "The rate must be converted to a decimal first; 5% is 0.05, not 5."
+          },
+          {
+            "text": "Percent error for an estimate of 45 when the actual value is 50, computed as 5 ÷ 50",
+            "correct": "correct",
+            "explanation": "The error of 5 is divided by the actual value, giving 10%."
+          },
+          {
+            "text": "Percent error for an estimate of 45 when the actual value is 50, computed as 5 ÷ 45",
+            "correct": "error",
+            "explanation": "Percent error divides by the actual value (50), not by the estimate."
+          },
+          {
+            "text": "Total pay with a $300 base and a 10% commission on $2,000 in sales, computed as 300 + 200",
+            "correct": "correct",
+            "explanation": "The commission is 10% of the sales ($200), and it is added to the base pay."
+          },
+          {
+            "text": "A 15% tip on a $40 meal computed as 40 ÷ 0.15",
+            "correct": "error",
+            "explanation": "A percent of an amount is found by multiplying: 40 × 0.15 = $6."
+          }
+        ]
+      }
+    }
+  ],
+  "Rational & Real Numbers": [
     {
       "keyTerms": [
         {
@@ -1008,9 +1160,309 @@ export const MODULE_ENHANCEMENTS = {
           }
         ]
       }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Exponent",
+          "def": "For a positive whole-number exponent, the number of times the base is used as a factor, as the 3 in 2³ = 2 × 2 × 2; zero and negative exponents are defined so that the same rules keep working."
+        },
+        {
+          "term": "Negative exponent",
+          "def": "An exponent that indicates a reciprocal: a⁻ⁿ = 1/aⁿ for any nonzero a."
+        },
+        {
+          "term": "Zero exponent",
+          "def": "Any nonzero number raised to the zero power equals 1."
+        },
+        {
+          "term": "Scientific notation",
+          "def": "A number written as a coefficient of at least 1 and less than 10 multiplied by a power of 10."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A student simplifies 2³ × 2⁴ as 2¹². Is this correct? Explain the error if there is one.",
+        "answer": "It is not correct. Multiplying powers of the same base adds the exponents: 2³ × 2⁴ = 2⁷ = 128. Exponents are multiplied only when a power is raised to a power, as in (2³)⁴ = 2¹².",
+        "hint": "Write out the repeated factors. How many 2s are being multiplied in all?"
+      },
+      "example": "An eighth-grade science class compares the width of a human hair, about 7 × 10⁻⁵ meters, with the width of a red blood cell, about 7 × 10⁻⁶ meters. The teacher asks which is larger and by what factor, and students use the exponents to see that the hair is 10 times as wide.",
+      "categorize": {
+        "title": "Exponent Work: Correct or Common Error?",
+        "categories": [
+          {
+            "id": "correct",
+            "label": "Correct",
+            "color": "#3d6b3d",
+            "short": "OK"
+          },
+          {
+            "id": "error",
+            "label": "Common Error",
+            "color": "#9a2929",
+            "short": "Err"
+          }
+        ],
+        "items": [
+          {
+            "text": "5² × 5³ = 5⁵",
+            "correct": "correct",
+            "explanation": "Multiplying powers of the same base adds the exponents: 2 + 3 = 5."
+          },
+          {
+            "text": "(3²)³ = 3⁵",
+            "correct": "error",
+            "explanation": "A power raised to a power multiplies the exponents: (3²)³ = 3⁶."
+          },
+          {
+            "text": "7⁰ = 1",
+            "correct": "correct",
+            "explanation": "Any nonzero number raised to the zero power is 1."
+          },
+          {
+            "text": "2⁻³ = -8",
+            "correct": "error",
+            "explanation": "A negative exponent means a reciprocal: 2⁻³ = 1/8."
+          },
+          {
+            "text": "6,400,000 = 6.4 × 10⁶",
+            "correct": "correct",
+            "explanation": "The decimal point moves 6 places, and the coefficient 6.4 is between 1 and 10."
+          },
+          {
+            "text": "0.0031 = 3.1 × 10³",
+            "correct": "error",
+            "explanation": "A number less than 1 needs a negative exponent: 0.0031 = 3.1 × 10⁻³."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Square root",
+          "def": "A number that, multiplied by itself, gives the original number; the symbol √ names the nonnegative square root."
+        },
+        {
+          "term": "Cube root",
+          "def": "A number that, used as a factor three times, gives the original number; the cube root of 64 is 4."
+        },
+        {
+          "term": "Perfect square",
+          "def": "The square of a whole number, such as 1, 4, 9, 16, 25, 36, and 49."
+        },
+        {
+          "term": "Radical",
+          "def": "An expression that contains a root symbol, such as √12, which simplifies to 2√3."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A student says √36 = 18 because \"the square root is half.\" How should the claim be corrected?",
+        "answer": "√36 = 6, because 6 × 6 = 36. Halving answers a different question (what number added to itself makes 36). A square root asks what number multiplied by itself gives 36.",
+        "hint": "Check the claim by squaring the proposed answer."
+      },
+      "example": "A teacher gives students 20 square tiles and asks for the largest square they can build. Students build a 4 by 4 square with 4 tiles left over and see that a 5 by 5 square needs 25, so the side of a square with an area of 20 is between 4 and 5, which is the meaning of √20.",
+      "categorize": {
+        "title": "Roots: True or False?",
+        "categories": [
+          {
+            "id": "true",
+            "label": "True",
+            "color": "#3d6b3d",
+            "short": "T"
+          },
+          {
+            "id": "false",
+            "label": "False",
+            "color": "#9a2929",
+            "short": "F"
+          }
+        ],
+        "items": [
+          {
+            "text": "√81 = 9",
+            "correct": "true",
+            "explanation": "9 × 9 = 81, so 9 is the positive square root of 81."
+          },
+          {
+            "text": "√50 = 25",
+            "correct": "false",
+            "explanation": "Halving is not taking a root; √50 is a little more than 7, since 7² = 49."
+          },
+          {
+            "text": "The cube root of 27 is 3",
+            "correct": "true",
+            "explanation": "3 × 3 × 3 = 27."
+          },
+          {
+            "text": "x² = 16 has only one solution, x = 4",
+            "correct": "false",
+            "explanation": "Both 4 and -4 square to 16, so the equation has two solutions."
+          },
+          {
+            "text": "√30 is between 5 and 6",
+            "correct": "true",
+            "explanation": "25 < 30 < 36, so the root lies between 5 and 6."
+          },
+          {
+            "text": "√18 = 9√2",
+            "correct": "false",
+            "explanation": "√18 = √9 × √2 = 3√2; the perfect square 9 comes out as 3."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Rational number",
+          "def": "A number that can be written as a ratio of two integers with a nonzero denominator; its decimal terminates or repeats."
+        },
+        {
+          "term": "Irrational number",
+          "def": "A number that cannot be written as a ratio of two integers; its decimal never terminates and never repeats."
+        },
+        {
+          "term": "Repeating decimal",
+          "def": "A decimal in which a digit or block of digits repeats without end, such as 0.3636...; every repeating decimal is rational."
+        },
+        {
+          "term": "Rational approximation",
+          "def": "A rational number used to estimate an irrational one, such as 3.14 for π or 1.41 for √2."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A student claims that 22/7 is irrational because it equals π. What is wrong with the claim?",
+        "answer": "22/7 is a ratio of two integers, so it is rational; its decimal, 3.142857..., repeats. It is only an approximation of π, which is about 3.14159 and is irrational.",
+        "hint": "Apply the definition directly: can 22/7 be written as a ratio of two integers?"
+      },
+      "example": "An eighth-grade teacher has students divide 1 by 3, 2 by 11, and 5 by 8 on calculators and sort the results into decimals that stop and decimals that repeat. Students then enter √2 and look for a repeating block, which opens the discussion of numbers that are not ratios of integers.",
+      "categorize": {
+        "title": "Rational or Irrational?",
+        "categories": [
+          {
+            "id": "rat",
+            "label": "Rational",
+            "color": "#3d6b3d",
+            "short": "Rat"
+          },
+          {
+            "id": "irr",
+            "label": "Irrational",
+            "color": "#6f3047",
+            "short": "Irr"
+          }
+        ],
+        "items": [
+          {
+            "text": "0.75",
+            "correct": "rat",
+            "explanation": "A terminating decimal; it equals 3/4."
+          },
+          {
+            "text": "√7",
+            "correct": "irr",
+            "explanation": "7 is not a perfect square, so its square root cannot be written as a ratio of integers."
+          },
+          {
+            "text": "0.1666...",
+            "correct": "rat",
+            "explanation": "A repeating decimal; it equals 1/6."
+          },
+          {
+            "text": "π",
+            "correct": "irr",
+            "explanation": "The decimal form of π never terminates and never repeats."
+          },
+          {
+            "text": "√64",
+            "correct": "rat",
+            "explanation": "64 is a perfect square, so √64 = 8."
+          },
+          {
+            "text": "√15",
+            "correct": "irr",
+            "explanation": "15 is not a perfect square, so its square root is irrational."
+          }
+        ]
+      }
     }
   ],
-  "Algebra, Geometry, Measurement & Data": [
+  "Algebra & Functions": [
+    {
+      "keyTerms": [
+        {
+          "term": "Term",
+          "def": "A part of an expression separated from other parts by addition or subtraction, such as 3x², -2x, and 5 in 3x² - 2x + 5."
+        },
+        {
+          "term": "Coefficient",
+          "def": "The numerical factor of a term that contains a variable, such as the 3 in 3x²."
+        },
+        {
+          "term": "Like terms",
+          "def": "Terms that have the same variables raised to the same powers and can therefore be combined; constants are like terms too."
+        },
+        {
+          "term": "Polynomial",
+          "def": "A sum of terms, each a number times a whole-number power of a variable, such as 2x² - 6x + 6."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A student simplifies (5x + 4) - (2x - 3) as 3x + 1. Is this correct? Explain the error if there is one.",
+        "answer": "It is not correct. The subtraction applies to both terms of the second expression: 5x + 4 - 2x + 3 = 3x + 7. The student subtracted 3 instead of subtracting -3.",
+        "hint": "Rewrite the subtraction as adding the opposite of every term in the second set of parentheses."
+      },
+      "example": "A teacher models (x + 3)(x + 2) with algebra tiles arranged as a rectangle with side lengths x + 3 and x + 2. Students count one x² tile, five x tiles, and six unit tiles, and connect each region of the rectangle to a partial product in x² + 5x + 6.",
+      "categorize": {
+        "title": "Equivalent or Not Equivalent?",
+        "categories": [
+          {
+            "id": "eq",
+            "label": "Equivalent",
+            "color": "#3d6b3d",
+            "short": "Eq"
+          },
+          {
+            "id": "not",
+            "label": "Not Equivalent",
+            "color": "#9a2929",
+            "short": "Not"
+          }
+        ],
+        "items": [
+          {
+            "text": "2x + 3x and 5x",
+            "correct": "eq",
+            "explanation": "Both are x-terms, so the coefficients add."
+          },
+          {
+            "text": "2x + 3 and 5x",
+            "correct": "not",
+            "explanation": "2x and 3 are not like terms and cannot be combined."
+          },
+          {
+            "text": "(x + 4)(x + 1) and x² + 5x + 4",
+            "correct": "eq",
+            "explanation": "Distributing gives x² + x + 4x + 4 = x² + 5x + 4."
+          },
+          {
+            "text": "(x + 3)² and x² + 9",
+            "correct": "not",
+            "explanation": "(x + 3)(x + 3) = x² + 6x + 9; the middle term is missing."
+          },
+          {
+            "text": "4(x - 2) - (x - 1) and 3x - 7",
+            "correct": "eq",
+            "explanation": "4x - 8 - x + 1 = 3x - 7."
+          },
+          {
+            "text": "x² + x² and x⁴",
+            "correct": "not",
+            "explanation": "Adding like terms adds the coefficients: x² + x² = 2x²."
+          }
+        ]
+      }
+    },
     {
       "keyTerms": [
         {
@@ -1035,7 +1487,7 @@ export const MODULE_ENHANCEMENTS = {
         "answer": "The student's setup is incorrect. The equation should be 45 + 30x = 135. The student divided the entire total by the hourly rate, skipping the step of subtracting the fixed fee first. The correct solution is 30x = 90, so x = 3 hours.",
         "hint": "Think about the two-step structure: a fixed amount plus a rate times time equals the total. Which part must be removed before you can divide?"
       },
-      "example": "During a lesson on multi-step problems, a 6th-grade teacher writes 3(x - 4) = 15 on the board. A student simplifies to 3x - 4 = 15 — a common distribution error. The teacher has the class check both versions by substituting x = 9 to see which side produces 15, reinforcing that the 3 must multiply every term inside the parentheses.",
+      "example": "During a lesson on multi-step problems, a 6th-grade teacher writes 3(x - 4) = 15 on the board. A student simplifies to 3x - 4 = 15, a common distribution error. The teacher has the class check both versions by substituting x = 9 to see which side produces 15, reinforcing that the 3 must multiply every term inside the parentheses.",
       "categorize": {
         "title": "Solving Steps: Correct or Common Error?",
         "categories": [
@@ -1082,6 +1534,156 @@ export const MODULE_ENHANCEMENTS = {
             "text": "Combining 3x and 7 into 10x because both appear in the same equation",
             "correct": "error",
             "explanation": "3x and 7 are not like terms; only terms with the same variable part can be combined."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Inequality",
+          "def": "A statement that two expressions are related by <, >, ≤, or ≥; its solution is usually a set of values."
+        },
+        {
+          "term": "System of equations",
+          "def": "Two or more equations considered together; a solution must satisfy every equation in the system."
+        },
+        {
+          "term": "Substitution",
+          "def": "Solving a system by replacing one variable with an equivalent expression from the other equation."
+        },
+        {
+          "term": "Elimination",
+          "def": "Solving a system by adding or subtracting the equations so that one variable drops out."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A student solves the system x + y = 10 and x - y = 4 and reports the answer as x = 7. What is missing, and what is the full solution?",
+        "answer": "The solution of a system is a pair of values. Adding the equations gives 2x = 14, so x = 7, and substituting gives y = 3. The solution is (7, 3), which satisfies both equations: 7 + 3 = 10 and 7 - 3 = 4.",
+        "hint": "How many unknowns does the system have?"
+      },
+      "example": "A teacher poses this problem: a farmer has chickens and goats, 12 animals and 34 legs in all. Students first guess and check with a table, then write c + g = 12 and 2c + 4g = 34, and see that the table and the equations lead to the same answer: 7 chickens and 5 goats.",
+      "categorize": {
+        "title": "Reverse the Symbol or Keep It?",
+        "categories": [
+          {
+            "id": "rev",
+            "label": "Reverse the Symbol",
+            "color": "#a14a1f",
+            "short": "Rev"
+          },
+          {
+            "id": "keep",
+            "label": "Keep the Symbol",
+            "color": "#2563eb",
+            "short": "Keep"
+          }
+        ],
+        "items": [
+          {
+            "text": "Dividing both sides of -2x < 8 by -2",
+            "correct": "rev",
+            "explanation": "Dividing by a negative number reverses the symbol: x > -4."
+          },
+          {
+            "text": "Subtracting 5 from both sides of x + 5 > 9",
+            "correct": "keep",
+            "explanation": "Adding or subtracting never changes the direction of an inequality."
+          },
+          {
+            "text": "Multiplying both sides of -x/3 ≥ 2 by -3",
+            "correct": "rev",
+            "explanation": "Multiplying by a negative number reverses the symbol: x ≤ -6."
+          },
+          {
+            "text": "Dividing both sides of 4x ≤ -12 by 4",
+            "correct": "keep",
+            "explanation": "The divisor is positive, so the symbol stays; a negative result does not matter."
+          },
+          {
+            "text": "Adding 7 to both sides of x - 7 < -1",
+            "correct": "keep",
+            "explanation": "Adding the same number to both sides keeps the symbol."
+          },
+          {
+            "text": "Dividing both sides of -5x ≥ -20 by -5",
+            "correct": "rev",
+            "explanation": "Dividing by a negative number reverses the symbol: x ≤ 4."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Quadratic expression",
+          "def": "A polynomial whose highest power of the variable is 2, such as x² - 5x - 14."
+        },
+        {
+          "term": "Factored form",
+          "def": "A quadratic written as a product of two binomials, such as (x - 7)(x + 2)."
+        },
+        {
+          "term": "Zero product property",
+          "def": "If a product equals zero, then at least one of its factors must equal zero."
+        },
+        {
+          "term": "Zeros of a function",
+          "def": "The input values that make the function equal zero; on a graph, the x-values where it meets the x-axis."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A student solves (x - 4)(x + 6) = 0 and writes x = -4 and x = 6. Is this correct? Explain the error if there is one.",
+        "answer": "It is not correct. Each factor is set equal to zero: x - 4 = 0 gives x = 4, and x + 6 = 0 gives x = -6. The student copied the numbers from the factors without solving, which reverses both signs.",
+        "hint": "What value of x makes the first factor equal zero?"
+      },
+      "example": "A teacher asks students to find the dimensions of a rectangular garden with an area of 24 square feet whose length is 2 feet more than its width. Students write w(w + 2) = 24, rewrite it as w² + 2w - 24 = 0, factor to (w + 6)(w - 4) = 0, and discuss why only w = 4 makes sense for a width.",
+      "categorize": {
+        "title": "Factoring: Correct or Common Error?",
+        "categories": [
+          {
+            "id": "correct",
+            "label": "Correct",
+            "color": "#3d6b3d",
+            "short": "OK"
+          },
+          {
+            "id": "error",
+            "label": "Common Error",
+            "color": "#9a2929",
+            "short": "Err"
+          }
+        ],
+        "items": [
+          {
+            "text": "x² + 7x + 12 = (x + 3)(x + 4)",
+            "correct": "correct",
+            "explanation": "3 × 4 = 12 and 3 + 4 = 7."
+          },
+          {
+            "text": "x² - x - 6 = (x - 2)(x + 3)",
+            "correct": "error",
+            "explanation": "This product has +x as its middle term; the correct factors are (x - 3)(x + 2)."
+          },
+          {
+            "text": "x² - 9 = (x - 3)(x + 3)",
+            "correct": "correct",
+            "explanation": "A difference of squares: the middle terms -3x and +3x cancel."
+          },
+          {
+            "text": "x² + 5x + 6 = (x + 1)(x + 6)",
+            "correct": "error",
+            "explanation": "1 and 6 multiply to 6 but add to 7; the correct factors are (x + 2)(x + 3)."
+          },
+          {
+            "text": "x² + 4 = (x + 2)²",
+            "correct": "error",
+            "explanation": "(x + 2)² = x² + 4x + 4; a sum of squares does not factor this way."
+          },
+          {
+            "text": "x² - 8x + 15 = (x - 3)(x - 5)",
+            "correct": "correct",
+            "explanation": "-3 × -5 = 15 and -3 + -5 = -8."
           }
         ]
       }
@@ -1159,6 +1761,233 @@ export const MODULE_ENHANCEMENTS = {
     {
       "keyTerms": [
         {
+          "term": "Function notation",
+          "def": "Writing f(x) for the output of the function f when the input is x; f(3) means the output for the input 3."
+        },
+        {
+          "term": "Domain",
+          "def": "The set of all input values for which a function is defined or makes sense in context."
+        },
+        {
+          "term": "Range",
+          "def": "The set of all output values a function produces from its domain."
+        },
+        {
+          "term": "Intercepts",
+          "def": "The points where a graph meets the axes: the y-intercept is at f(0), and the x-intercepts are at the zeros."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "For g(x) = 5 - x², a student computes g(3) = 5 - 6 = -1. Is this correct? Explain the error if there is one.",
+        "answer": "It is not correct. The student doubled 3 instead of squaring it. g(3) = 5 - 3² = 5 - 9 = -4.",
+        "hint": "What does the exponent 2 tell you to do with the input?"
+      },
+      "example": "A teacher draws a \"function machine\": students drop in 1, 2, and 3 and record the outputs 4, 7, and 10. The class names the rule f(x) = 3x + 1, then discusses what the domain would be if the machine counted the wheels on x tricycles plus one spare wheel.",
+      "categorize": {
+        "title": "Domain or Range?",
+        "categories": [
+          {
+            "id": "dom",
+            "label": "Domain",
+            "color": "#2563eb",
+            "short": "Dom"
+          },
+          {
+            "id": "ran",
+            "label": "Range",
+            "color": "#a14a1f",
+            "short": "Rng"
+          }
+        ],
+        "items": [
+          {
+            "text": "The set of all possible input values",
+            "correct": "dom",
+            "explanation": "Inputs make up the domain."
+          },
+          {
+            "text": "The set of all possible output values",
+            "correct": "ran",
+            "explanation": "Outputs make up the range."
+          },
+          {
+            "text": "For a ticket-cost function C(n), the numbers of tickets that can be bought",
+            "correct": "dom",
+            "explanation": "The number of tickets is the input n."
+          },
+          {
+            "text": "For a ticket-cost function C(n), the total costs that can result",
+            "correct": "ran",
+            "explanation": "The cost is the output C(n)."
+          },
+          {
+            "text": "The x-values a graph covers from left to right",
+            "correct": "dom",
+            "explanation": "x-values are inputs."
+          },
+          {
+            "text": "The y-values a graph covers from bottom to top",
+            "correct": "ran",
+            "explanation": "y-values are outputs."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Linear function",
+          "def": "A function with a constant rate of change; equal steps in x add the same amount to y."
+        },
+        {
+          "term": "Exponential function",
+          "def": "A function that multiplies by a constant factor over equal steps in x, such as doubling each hour."
+        },
+        {
+          "term": "Growth factor",
+          "def": "The constant ratio between successive outputs of an exponential function; a factor of 2 means doubling."
+        },
+        {
+          "term": "Quadratic function",
+          "def": "A function whose highest power is 2; its graph is a parabola with a single turning point."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A table shows x = 0, 1, 2, 3 and y = 5, 10, 20, 40. A student calls the relationship linear \"because y keeps going up.\" Is the student correct?",
+        "answer": "No. The differences are 5, 10, and 20, which are not constant, so the relationship is not linear. Each y-value is 2 times the one before, a constant ratio, so the relationship is exponential, with a starting value of 5 and a growth factor of 2.",
+        "hint": "Compare the differences between successive y-values, then compare their ratios."
+      },
+      "example": "A teacher offers the class two allowance plans for a month: $10 every day, or 1 cent on the first day with the amount doubling each day. Students predict, then build both tables in a spreadsheet and find that the doubling plan passes $10 a day on day 11 and passes the first plan's total before the month ends.",
+      "categorize": {
+        "title": "Linear or Exponential?",
+        "categories": [
+          {
+            "id": "lin",
+            "label": "Linear",
+            "color": "#2563eb",
+            "short": "Lin"
+          },
+          {
+            "id": "exp",
+            "label": "Exponential",
+            "color": "#a14a1f",
+            "short": "Exp"
+          }
+        ],
+        "items": [
+          {
+            "text": "A plant grows 2 cm each week",
+            "correct": "lin",
+            "explanation": "The same amount is added each week."
+          },
+          {
+            "text": "The number of people who know a rumor triples each day",
+            "correct": "exp",
+            "explanation": "The amount is multiplied by the same factor, 3, each day."
+          },
+          {
+            "text": "Outputs of 4, 7, 10, 13 for x = 1, 2, 3, 4",
+            "correct": "lin",
+            "explanation": "The differences are constant: 3 each time."
+          },
+          {
+            "text": "Outputs of 2, 6, 18, 54 for x = 1, 2, 3, 4",
+            "correct": "exp",
+            "explanation": "The ratios are constant: each output is 3 times the one before."
+          },
+          {
+            "text": "A car loses 15% of its value each year",
+            "correct": "exp",
+            "explanation": "Each year the value is multiplied by 0.85, a constant factor."
+          },
+          {
+            "text": "A phone plan costs $30 a month plus $5 per gigabyte",
+            "correct": "lin",
+            "explanation": "Each gigabyte adds the same $5."
+          }
+        ]
+      }
+    }
+  ],
+  "Geometry & Measurement": [
+    {
+      "keyTerms": [
+        {
+          "term": "Parallelogram",
+          "def": "A quadrilateral with two pairs of parallel sides; rectangles, rhombuses, and squares are all parallelograms."
+        },
+        {
+          "term": "Rhombus",
+          "def": "A parallelogram with four congruent sides; a square is a rhombus with four right angles."
+        },
+        {
+          "term": "Supplementary angles",
+          "def": "Two angles whose measures sum to 180°; complementary angles sum to 90°."
+        },
+        {
+          "term": "Line of symmetry",
+          "def": "A line that divides a figure into two halves that match exactly when the figure is folded along it."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A student says, \"A square is not a rectangle because a rectangle has two long sides and two short sides.\" How should a teacher respond?",
+        "answer": "A rectangle is defined as a quadrilateral with four right angles; nothing in the definition requires unequal sides. A square has four right angles, so it is a rectangle, one with the extra property of four equal sides. The student is defining the category by its most familiar example.",
+        "hint": "Start from the definition of a rectangle, not from a typical picture of one."
+      },
+      "example": "Third graders sort a set of quadrilateral cutouts into overlapping hoops labeled \"four right angles\" and \"four equal sides.\" When the squares land in the overlap, the teacher asks what that placement says about whether a square is a rectangle, a rhombus, or both.",
+      "categorize": {
+        "title": "Always True or Not Always True?",
+        "categories": [
+          {
+            "id": "always",
+            "label": "Always True",
+            "color": "#3d6b3d",
+            "short": "Yes"
+          },
+          {
+            "id": "not",
+            "label": "Not Always True",
+            "color": "#9a2929",
+            "short": "No"
+          }
+        ],
+        "items": [
+          {
+            "text": "A square is a rhombus",
+            "correct": "always",
+            "explanation": "Every square has four congruent sides, which is the definition of a rhombus."
+          },
+          {
+            "text": "A rectangle is a square",
+            "correct": "not",
+            "explanation": "A rectangle needs four right angles but not four congruent sides."
+          },
+          {
+            "text": "A parallelogram has two pairs of parallel sides",
+            "correct": "always",
+            "explanation": "That is the definition of a parallelogram."
+          },
+          {
+            "text": "A rhombus has four right angles",
+            "correct": "not",
+            "explanation": "Only a rhombus that is also a square has right angles."
+          },
+          {
+            "text": "Vertical angles are equal",
+            "correct": "always",
+            "explanation": "Angles opposite each other at an intersection always have the same measure."
+          },
+          {
+            "text": "Supplementary angles are equal",
+            "correct": "not",
+            "explanation": "They sum to 180°, and they are equal only when both are 90°."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
           "term": "Perimeter",
           "def": "The total length of a figure's boundary, measured in linear units such as cm or ft."
         },
@@ -1201,7 +2030,7 @@ export const MODULE_ENHANCEMENTS = {
           {
             "text": "The length of fencing needed around a rectangular yard",
             "correct": "linear",
-            "explanation": "Fencing covers the perimeter — a boundary length — measured in linear units like feet."
+            "explanation": "Fencing covers the perimeter, a boundary length, measured in linear units like feet."
           },
           {
             "text": "The amount of carpet needed to cover a classroom floor",
@@ -1211,7 +2040,7 @@ export const MODULE_ENHANCEMENTS = {
           {
             "text": "The circumference of a circular track",
             "correct": "linear",
-            "explanation": "Circumference is the perimeter of a circle — a length — expressed in linear units."
+            "explanation": "Circumference is the perimeter of a circle, a length, expressed in linear units."
           },
           {
             "text": "The space inside a triangular garden plot",
@@ -1221,7 +2050,7 @@ export const MODULE_ENHANCEMENTS = {
           {
             "text": "The border of a bulletin board to be framed with trim",
             "correct": "linear",
-            "explanation": "Trim runs along the perimeter of the board — a one-dimensional boundary measured in linear units."
+            "explanation": "Trim runs along the perimeter of the board, a one-dimensional boundary measured in linear units."
           },
           {
             "text": "The amount of paint needed to cover a parallelogram-shaped wall section",
@@ -1255,7 +2084,7 @@ export const MODULE_ENHANCEMENTS = {
         "answer": "The volume calculation (72,000 cm³) is correct, but the conversion is wrong. Since 1 liter = 1,000 cm³, the student should divide by 1,000, not 100. The correct volume is 72,000 ÷ 1,000 = 72 liters. Applying a linear conversion factor (100 cm = 1 m) directly to a volume measure is the classic unit-conversion error for 3D figures.",
         "hint": "How many cubic centimeters are in one liter? The conversion factor for volume is not the same as the linear conversion factor between centimeters and meters."
       },
-      "example": "A 6th-grade teacher has students build nets of a rectangular box (3 cm × 4 cm × 5 cm) on grid paper before cutting and folding. By counting the squares on each of the six faces and totaling them, students arrive at SA = 94 cm², experiencing concretely why every face must be included and how a missed face produces an undercount — a common test error.",
+      "example": "A 6th-grade teacher has students build nets of a rectangular box (3 cm × 4 cm × 5 cm) on grid paper before cutting and folding. By counting the squares on each of the six faces and totaling them, students arrive at SA = 94 cm², experiencing concretely why every face must be included and how a missed face produces an undercount, a common test error.",
       "categorize": {
         "title": "Surface Area or Volume?",
         "categories": [
@@ -1276,7 +2105,7 @@ export const MODULE_ENHANCEMENTS = {
           {
             "text": "The amount of wrapping paper needed to cover a gift box",
             "correct": "sa",
-            "explanation": "Wrapping paper covers all exterior faces of the box — that is the surface area, in square units."
+            "explanation": "Wrapping paper covers all exterior faces of the box; that is the surface area, in square units."
           },
           {
             "text": "The amount of water a cylindrical tank can hold",
@@ -1297,6 +2126,81 @@ export const MODULE_ENHANCEMENTS = {
             "text": "The total area of the faces revealed when a prism is unfolded into a net",
             "correct": "sa",
             "explanation": "A net displays all faces; their combined area equals the surface area of the solid."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Unit conversion",
+          "def": "The process of rewriting a measurement in different units by multiplying or dividing by a conversion factor."
+        },
+        {
+          "term": "Dimensional analysis",
+          "def": "A method of converting units by writing them as fractions and canceling matching units like common factors."
+        },
+        {
+          "term": "Rate conversion",
+          "def": "Converting a compound rate (e.g., miles per hour) by applying conversion factors to numerator and denominator separately."
+        },
+        {
+          "term": "Metric decimal shift",
+          "def": "Moving the decimal point left or right to convert between metric units, since adjacent prefixes differ by a power of ten."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A car travels at 60 miles per hour. A student converts this to feet per second by calculating 60 × 5,280 = 316,800 ft/h and then announces the answer as 316,800 ft/s. What step did the student omit, and what is the correct answer?",
+        "answer": "The student correctly converted miles to feet in the numerator but forgot to convert hours to seconds in the denominator. Since 1 hour = 3,600 seconds, the student must divide: 316,800 ÷ 3,600 = 88 ft/s. Rate conversions require handling both the numerator unit and the denominator unit separately.",
+        "hint": "The rate has two units: distance on top and time on bottom. Converting miles to feet handles the top. What conversion is still needed for the bottom to change hours into seconds?"
+      },
+      "example": "A 5th-grade teacher presents a dimensional analysis chain on the board for converting 2.5 miles to inches: 2.5 mi × (5,280 ft/1 mi) × (12 in/1 ft). Students draw arrows showing how 'mi' and 'ft' cancel like common factors in a fraction, leaving only 'in' in the result (158,400 inches), building algebraic reasoning while reinforcing the multiply-to-convert-to-smaller-units rule.",
+      "categorize": {
+        "title": "Multiply or Divide to Convert?",
+        "categories": [
+          {
+            "id": "multiply",
+            "label": "Multiply",
+            "color": "#3d6b3d",
+            "short": "×"
+          },
+          {
+            "id": "divide",
+            "label": "Divide",
+            "color": "#8a5a1f",
+            "short": "÷"
+          }
+        ],
+        "items": [
+          {
+            "text": "Converting 4 feet to inches",
+            "correct": "multiply",
+            "explanation": "Feet to inches converts larger to smaller units; multiply by 12 (4 × 12 = 48 inches)."
+          },
+          {
+            "text": "Converting 36 inches to feet",
+            "correct": "divide",
+            "explanation": "Inches to feet converts smaller to larger units; divide by 12 (36 ÷ 12 = 3 feet)."
+          },
+          {
+            "text": "Converting 3 gallons to quarts",
+            "correct": "multiply",
+            "explanation": "Gallons to quarts converts larger to smaller; multiply by 4 (3 × 4 = 12 quarts)."
+          },
+          {
+            "text": "Converting 5,280 feet to miles",
+            "correct": "divide",
+            "explanation": "Feet to miles converts smaller to larger; divide by 5,280 (5,280 ÷ 5,280 = 1 mile)."
+          },
+          {
+            "text": "Converting 2 pounds to ounces",
+            "correct": "multiply",
+            "explanation": "Pounds to ounces converts larger to smaller; multiply by 16 (2 × 16 = 32 ounces)."
+          },
+          {
+            "text": "Converting 500 centimeters to meters",
+            "correct": "divide",
+            "explanation": "Centimeters to meters converts smaller to larger in metric; divide by 100 (500 ÷ 100 = 5 m)."
           }
         ]
       }
@@ -1391,78 +2295,155 @@ export const MODULE_ENHANCEMENTS = {
     {
       "keyTerms": [
         {
-          "term": "Unit conversion",
-          "def": "The process of rewriting a measurement in different units by multiplying or dividing by a conversion factor."
+          "term": "Hypotenuse",
+          "def": "The side of a right triangle opposite the right angle; it is always the longest side."
         },
         {
-          "term": "Dimensional analysis",
-          "def": "A method of converting units by writing them as fractions and canceling matching units like common factors."
+          "term": "Legs",
+          "def": "The two sides of a right triangle that form the right angle."
         },
         {
-          "term": "Rate conversion",
-          "def": "Converting a compound rate (e.g., miles per hour) by applying conversion factors to numerator and denominator separately."
+          "term": "Pythagorean theorem",
+          "def": "In a right triangle, the sum of the squares of the legs equals the square of the hypotenuse: a² + b² = c²."
         },
         {
-          "term": "Metric decimal shift",
-          "def": "Moving the decimal point left or right to convert between metric units, since adjacent prefixes differ by a power of ten."
+          "term": "Pythagorean triple",
+          "def": "Three whole numbers that satisfy a² + b² = c², such as 3-4-5, 5-12-13, and 8-15-17."
         }
       ],
       "quickCheck": {
-        "prompt": "A car travels at 60 miles per hour. A student converts this to feet per second by calculating 60 × 5,280 = 316,800 ft/h and then announces the answer as 316,800 ft/s. What step did the student omit, and what is the correct answer?",
-        "answer": "The student correctly converted miles to feet in the numerator but forgot to convert hours to seconds in the denominator. Since 1 hour = 3,600 seconds, the student must divide: 316,800 ÷ 3,600 = 88 ft/s. Rate conversions require handling both the numerator unit and the denominator unit separately.",
-        "hint": "The rate has two units: distance on top and time on bottom. Converting miles to feet handles the top. What conversion is still needed for the bottom to change hours into seconds?"
+        "prompt": "A right triangle has a hypotenuse of 13 and one leg of 5. A student computes the other leg as √(169 + 25) = √194. Is this correct? Explain the error if there is one.",
+        "answer": "It is not correct. The unknown side is a leg, so the squares are subtracted: √(169 - 25) = √144 = 12. A leg can never be longer than the hypotenuse, and √194 is about 13.9, which is a quick way to catch the error.",
+        "hint": "Which side is the longest in a right triangle? Is the missing side that one?"
       },
-      "example": "A 5th-grade teacher presents a dimensional analysis chain on the board for converting 2.5 miles to inches: 2.5 mi × (5,280 ft/1 mi) × (12 in/1 ft). Students draw arrows showing how 'mi' and 'ft' cancel like common factors in a fraction, leaving only 'in' in the result (158,400 inches), building algebraic reasoning while reinforcing the multiply-to-convert-to-smaller-units rule.",
+      "example": "A teacher asks whether a 10-foot pole can lie flat on the floor of a closet that is 6 feet by 8 feet. Students draw the floor, see that the diagonal is the hypotenuse of a right triangle with legs 6 and 8, and compute √(36 + 64) = 10, so the pole fits exactly along the diagonal.",
       "categorize": {
-        "title": "Multiply or Divide to Convert?",
+        "title": "Right Triangle or Not?",
         "categories": [
           {
-            "id": "multiply",
-            "label": "Multiply",
+            "id": "right",
+            "label": "Right Triangle",
             "color": "#3d6b3d",
-            "short": "×"
+            "short": "Yes"
           },
           {
-            "id": "divide",
-            "label": "Divide",
-            "color": "#8a5a1f",
-            "short": "÷"
+            "id": "not",
+            "label": "Not a Right Triangle",
+            "color": "#9a2929",
+            "short": "No"
           }
         ],
         "items": [
           {
-            "text": "Converting 4 feet to inches",
-            "correct": "multiply",
-            "explanation": "Feet to inches converts larger to smaller units; multiply by 12 (4 × 12 = 48 inches)."
+            "text": "Sides of 3, 4, and 5",
+            "correct": "right",
+            "explanation": "9 + 16 = 25, which is 5²."
           },
           {
-            "text": "Converting 36 inches to feet",
-            "correct": "divide",
-            "explanation": "Inches to feet converts smaller to larger units; divide by 12 (36 ÷ 12 = 3 feet)."
+            "text": "Sides of 5, 12, and 13",
+            "correct": "right",
+            "explanation": "25 + 144 = 169, which is 13²."
           },
           {
-            "text": "Converting 3 gallons to quarts",
-            "correct": "multiply",
-            "explanation": "Gallons to quarts converts larger to smaller; multiply by 4 (3 × 4 = 12 quarts)."
+            "text": "Sides of 4, 5, and 6",
+            "correct": "not",
+            "explanation": "16 + 25 = 41, which is not 6² = 36."
           },
           {
-            "text": "Converting 5,280 feet to miles",
-            "correct": "divide",
-            "explanation": "Feet to miles converts smaller to larger; divide by 5,280 (5,280 ÷ 5,280 = 1 mile)."
+            "text": "Sides of 8, 15, and 17",
+            "correct": "right",
+            "explanation": "64 + 225 = 289, which is 17²."
           },
           {
-            "text": "Converting 2 pounds to ounces",
-            "correct": "multiply",
-            "explanation": "Pounds to ounces converts larger to smaller; multiply by 16 (2 × 16 = 32 ounces)."
+            "text": "Sides of 6, 7, and 10",
+            "correct": "not",
+            "explanation": "36 + 49 = 85, which is not 10² = 100."
           },
           {
-            "text": "Converting 500 centimeters to meters",
-            "correct": "divide",
-            "explanation": "Centimeters to meters converts smaller to larger in metric; divide by 100 (500 ÷ 100 = 5 m)."
+            "text": "Sides of 7, 8, and 11",
+            "correct": "not",
+            "explanation": "49 + 64 = 113, which is not 11² = 121."
           }
         ]
       }
     },
+    {
+      "keyTerms": [
+        {
+          "term": "Rigid motion",
+          "def": "A transformation that preserves lengths and angles: a translation, reflection, or rotation, or any sequence of them."
+        },
+        {
+          "term": "Congruent",
+          "def": "Having the same size and shape; one figure can be moved onto the other by rigid motions."
+        },
+        {
+          "term": "Dilation",
+          "def": "A transformation that enlarges or reduces a figure by a scale factor while keeping its angles."
+        },
+        {
+          "term": "Scale factor",
+          "def": "The ratio of a length in the image to the corresponding length in the original figure."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A rectangle that is 3 cm by 5 cm is enlarged by a scale factor of 2. A student says the area also doubles, from 15 to 30 square centimeters. Is this correct?",
+        "answer": "It is not correct. The new rectangle is 6 cm by 10 cm, with an area of 60 square centimeters, which is 4 times the original. Area scales by the square of the scale factor, because both dimensions are doubled.",
+        "hint": "Find the new length and the new width, then compute the new area."
+      },
+      "example": "Fourth graders trace a paper triangle, then slide it, flip it, and turn it, tracing each new position. The teacher asks what changed and what stayed the same, and students conclude that position and orientation changed while side lengths and angles did not, the idea behind congruence.",
+      "categorize": {
+        "title": "Congruent Image or Similar Only?",
+        "categories": [
+          {
+            "id": "cong",
+            "label": "Congruent",
+            "color": "#3d6b3d",
+            "short": "Con"
+          },
+          {
+            "id": "sim",
+            "label": "Similar Only",
+            "color": "#2563eb",
+            "short": "Sim"
+          }
+        ],
+        "items": [
+          {
+            "text": "A triangle translated 4 units left",
+            "correct": "cong",
+            "explanation": "A translation is a rigid motion, so size and shape are preserved."
+          },
+          {
+            "text": "A square dilated by a scale factor of 3",
+            "correct": "sim",
+            "explanation": "The sides triple, so the shape is kept but the size is not."
+          },
+          {
+            "text": "A trapezoid reflected across the y-axis",
+            "correct": "cong",
+            "explanation": "A reflection is a rigid motion."
+          },
+          {
+            "text": "A photo reduced to half its width and half its length",
+            "correct": "sim",
+            "explanation": "A reduction by a scale factor of 1/2 keeps the shape only."
+          },
+          {
+            "text": "A pentagon rotated 90° about the origin",
+            "correct": "cong",
+            "explanation": "A rotation is a rigid motion."
+          },
+          {
+            "text": "A rectangle enlarged by a scale factor of 1.5",
+            "correct": "sim",
+            "explanation": "Every side is 1.5 times as long, so the figures are similar but not congruent."
+          }
+        ]
+      }
+    }
+  ],
+  "Data, Statistics & Probability": [
     {
       "keyTerms": [
         {
@@ -1487,7 +2468,7 @@ export const MODULE_ENHANCEMENTS = {
         "answer": "The student incorrectly treated each color category as equally likely. Probability is based on the number of individual equally likely outcomes, not the number of categories. There are 12 total marbles and 6 are green, so P(green) = 6/12 = 1/2. The number of marbles of each color determines the probability, not the number of distinct colors.",
         "hint": "Probability uses the count of favorable objects out of all objects, not the count of categories. How many total marbles are there, and how many are green?"
       },
-      "example": "A 4th-grade teacher records students' weekly reading minutes: 40, 45, 50, 55, and 10. Students calculate the mean (40 min) and median (45 min), then discuss why the outlier (10 min) pulled the mean below the median. The teacher asks which measure better represents a 'typical' week, helping students reason about when median is the more meaningful statistic — a key NYS data standard.",
+      "example": "A 4th-grade teacher records students' weekly reading minutes: 40, 45, 50, 55, and 10. Students calculate the mean (40 min) and median (45 min), then discuss why the outlier (10 min) pulled the mean below the median. The teacher asks which measure better represents a 'typical' week, helping students reason about when median is the more meaningful statistic, a key NYS data standard.",
       "categorize": {
         "title": "Mean or Median: Which Measure Is More Appropriate?",
         "categories": [
@@ -1529,6 +2510,312 @@ export const MODULE_ENHANCEMENTS = {
             "text": "Reporting 'average' home prices in a district with a few multi-million-dollar properties",
             "correct": "median",
             "explanation": "Extreme high values inflate the mean; the median is resistant to outliers and better represents a typical home price."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Box plot",
+          "def": "A display built from the minimum, first quartile, median, third quartile, and maximum of a data set."
+        },
+        {
+          "term": "Interquartile range (IQR)",
+          "def": "The third quartile minus the first quartile; the spread of the middle half of the data."
+        },
+        {
+          "term": "Mean absolute deviation (MAD)",
+          "def": "The average distance between each data value and the mean of the data set."
+        },
+        {
+          "term": "Histogram",
+          "def": "A display that groups numerical data into equal intervals and shows the count in each with touching bars."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "Class A's quiz scores have a median of 80 and an IQR of 6. Class B's scores have a median of 80 and an IQR of 20. A student says the two classes performed the same. What is missing from that conclusion?",
+        "answer": "The centers are the same, but the spreads are not. Class A's middle half of scores falls within a 6-point band, so its middle scores are tightly clustered; Class B's middle half spans 20 points, so performance varied much more. Describing a distribution takes both center and variability.",
+        "hint": "The median describes the center. What does the IQR describe?"
+      },
+      "example": "Sixth graders measure their hand spans to the nearest centimeter and place sticky dots on a class line plot. The teacher asks where most of the data cluster, what the smallest and largest values are, and whether any value sits far from the rest, moving students from reading single values to describing the whole distribution.",
+      "categorize": {
+        "title": "Measure of Center or Measure of Variability?",
+        "categories": [
+          {
+            "id": "center",
+            "label": "Center",
+            "color": "#2563eb",
+            "short": "Ctr"
+          },
+          {
+            "id": "spread",
+            "label": "Variability",
+            "color": "#a14a1f",
+            "short": "Var"
+          }
+        ],
+        "items": [
+          {
+            "text": "Mean",
+            "correct": "center",
+            "explanation": "The mean is the balance point of the data, a measure of center."
+          },
+          {
+            "text": "Interquartile range",
+            "correct": "spread",
+            "explanation": "The IQR measures the spread of the middle half of the data."
+          },
+          {
+            "text": "Median",
+            "correct": "center",
+            "explanation": "The median is the middle value, a measure of center."
+          },
+          {
+            "text": "Range",
+            "correct": "spread",
+            "explanation": "The range measures the spread from the minimum to the maximum."
+          },
+          {
+            "text": "Mean absolute deviation",
+            "correct": "spread",
+            "explanation": "The MAD measures how far values typically fall from the mean."
+          },
+          {
+            "text": "Mode",
+            "correct": "center",
+            "explanation": "The mode, the most frequent value, describes a typical value."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Population",
+          "def": "The entire group about which a question is being asked."
+        },
+        {
+          "term": "Random sample",
+          "def": "A sample in which every member of the population has an equal chance of being selected."
+        },
+        {
+          "term": "Bias",
+          "def": "A flaw in how a sample is chosen that makes some outcomes systematically more likely than they are in the population."
+        },
+        {
+          "term": "Inference",
+          "def": "A conclusion about a population that is drawn from data collected on a sample."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "To learn the favorite lunch of all 500 students in a school, a student surveys 40 classmates standing in the cafeteria's pizza line. Why is this a poor sample, and how could it be improved?",
+        "answer": "Students in the pizza line are more likely to prefer pizza, so the sample is biased toward one answer. A better plan is to choose 40 students at random from the whole school roster, so that every student has the same chance of being asked.",
+        "hint": "Does every student in the school have the same chance of being surveyed?"
+      },
+      "example": "A seventh-grade class wants to estimate how many of the 300 beads in a jar are red without counting them all. Each group scoops a sample of 20, records the number of red beads, and returns the beads. The class compares the groups' estimates, notices that they vary but cluster, and discusses why mixing the jar before each scoop matters.",
+      "categorize": {
+        "title": "Random Sample or Biased Sample?",
+        "categories": [
+          {
+            "id": "random",
+            "label": "Random Sample",
+            "color": "#3d6b3d",
+            "short": "Rnd"
+          },
+          {
+            "id": "biased",
+            "label": "Biased Sample",
+            "color": "#9a2929",
+            "short": "Bias"
+          }
+        ],
+        "items": [
+          {
+            "text": "Names drawn from a hat that holds every student's name",
+            "correct": "random",
+            "explanation": "Every student has the same chance of being drawn."
+          },
+          {
+            "text": "The first 30 people to enter the library",
+            "correct": "biased",
+            "explanation": "Early arrivers may differ from everyone else; this is a convenience sample."
+          },
+          {
+            "text": "Students chosen by a random number generator from the school roster",
+            "correct": "random",
+            "explanation": "Each student on the roster is equally likely to be chosen."
+          },
+          {
+            "text": "Volunteers who respond to an online poll",
+            "correct": "biased",
+            "explanation": "People who choose to respond often hold stronger opinions than those who do not."
+          },
+          {
+            "text": "Members of the basketball team asked about funding for school sports",
+            "correct": "biased",
+            "explanation": "Team members have a stake in the answer and do not represent the school."
+          },
+          {
+            "text": "Five students picked at random from each homeroom, where all homerooms are the same size",
+            "correct": "random",
+            "explanation": "With homerooms of equal size, every student has the same chance of being chosen."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Sample space",
+          "def": "The set of all possible outcomes of a chance process."
+        },
+        {
+          "term": "Independent events",
+          "def": "Events for which the outcome of one does not change the probability of the other."
+        },
+        {
+          "term": "Dependent events",
+          "def": "Events for which the outcome of the first changes the probability of the second, as in drawing without replacement."
+        },
+        {
+          "term": "Experimental probability",
+          "def": "The fraction of trials in which an outcome occurred; it tends toward the theoretical probability over many trials."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A fair coin lands heads five times in a row. A student says tails is now \"more likely\" on the next flip. Is the student correct?",
+        "answer": "No. Coin flips are independent, so the probability of tails on the next flip is still 1/2. The belief that an outcome is due after a streak is the gambler's fallacy; over many flips the proportion of tails approaches 1/2 because the early streak is swamped by later flips, not because later flips make up for it.",
+        "hint": "Does the coin have any way of being affected by its earlier flips?"
+      },
+      "example": "A teacher asks students to list every outcome of spinning a spinner with equal red and blue halves twice. Many students first say there are three outcomes: two reds, two blues, and one of each. A tree diagram shows four equally likely outcomes, because red-blue and blue-red are different, so \"one of each\" has a probability of 2/4.",
+      "categorize": {
+        "title": "Independent or Dependent?",
+        "categories": [
+          {
+            "id": "ind",
+            "label": "Independent",
+            "color": "#2563eb",
+            "short": "Ind"
+          },
+          {
+            "id": "dep",
+            "label": "Dependent",
+            "color": "#6f3047",
+            "short": "Dep"
+          }
+        ],
+        "items": [
+          {
+            "text": "Flipping a coin and rolling a number cube",
+            "correct": "ind",
+            "explanation": "The coin has no effect on the number cube."
+          },
+          {
+            "text": "Drawing two cards from a deck without replacing the first",
+            "correct": "dep",
+            "explanation": "The first card is gone, which changes what can be drawn second."
+          },
+          {
+            "text": "Spinning a spinner twice",
+            "correct": "ind",
+            "explanation": "The second spin is not affected by the first."
+          },
+          {
+            "text": "Choosing two students from a class to be line leader and door holder",
+            "correct": "dep",
+            "explanation": "The first student chosen cannot be chosen again."
+          },
+          {
+            "text": "Drawing a marble, putting it back, and drawing again",
+            "correct": "ind",
+            "explanation": "Replacing the marble restores the bag, so the second draw is unaffected."
+          },
+          {
+            "text": "Picking two socks from a drawer, one after the other, and keeping both",
+            "correct": "dep",
+            "explanation": "The first sock is not returned, so the second pick comes from a different set."
+          }
+        ]
+      }
+    },
+    {
+      "keyTerms": [
+        {
+          "term": "Scatter plot",
+          "def": "A graph of paired numerical data in which each point represents one individual."
+        },
+        {
+          "term": "Line of fit",
+          "def": "A line drawn through a roughly linear scatter plot to summarize the pattern and support predictions."
+        },
+        {
+          "term": "Outlier",
+          "def": "A data point that lies far from the overall pattern of the rest of the data."
+        },
+        {
+          "term": "Two-way table",
+          "def": "A table of counts for two categorical variables, with one variable in the rows and the other in the columns."
+        }
+      ],
+      "quickCheck": {
+        "prompt": "A scatter plot shows that students who spend more hours on a phone each day tend to have lower quiz scores. A student concludes that phone use causes low scores. What should the teacher point out?",
+        "answer": "The plot shows a negative association, not a cause. Other explanations are possible: students who are less engaged in school may both use phones more and study less, or a third factor such as sleep may affect both. Establishing cause would take a randomized controlled experiment.",
+        "hint": "What else could explain why the two variables move together?"
+      },
+      "example": "Eighth graders record each classmate's arm span and height, plot the pairs, and stretch a piece of uncooked spaghetti across the plot as a line of fit. They use the line to predict the height of a student with a 160 cm arm span and discuss why it would be risky to use it for a toddler, far outside the data.",
+      "categorize": {
+        "title": "Positive, Negative, or No Association?",
+        "categories": [
+          {
+            "id": "pos",
+            "label": "Positive",
+            "color": "#3d6b3d",
+            "short": "Pos"
+          },
+          {
+            "id": "neg",
+            "label": "Negative",
+            "color": "#9a2929",
+            "short": "Neg"
+          },
+          {
+            "id": "none",
+            "label": "No Association",
+            "color": "#2563eb",
+            "short": "None"
+          }
+        ],
+        "items": [
+          {
+            "text": "Hours studied and test score",
+            "correct": "pos",
+            "explanation": "Both tend to increase together."
+          },
+          {
+            "text": "Outdoor temperature and heating bill",
+            "correct": "neg",
+            "explanation": "As the temperature rises, heating costs tend to fall."
+          },
+          {
+            "text": "Shoe size and number of siblings",
+            "correct": "none",
+            "explanation": "Neither variable tells anything about the other."
+          },
+          {
+            "text": "Height and arm span",
+            "correct": "pos",
+            "explanation": "Taller people tend to have longer arm spans."
+          },
+          {
+            "text": "Miles driven since filling up and gas left in the tank",
+            "correct": "neg",
+            "explanation": "The more miles driven, the less gas remains."
+          },
+          {
+            "text": "Last digit of a phone number and age",
+            "correct": "none",
+            "explanation": "There is no pattern connecting the two."
           }
         ]
       }
